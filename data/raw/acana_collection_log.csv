@@ -1,0 +1,131 @@
+﻿product_id,field_name,original_value,normalized_value,original_unit,condition,nutrition_basis,extraction_method,verified,note
+acana_ap-ds-aca-freshwater-fish,crude_protein,Crude protein (min.) 29%,29.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-freshwater-fish,crude_fat,Crude fat (min.) 17%,17.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-freshwater-fish,crude_fiber,Crude fiber (max.) 6%,6.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-freshwater-fish,crude_ash,Ash (max.) 8%,8.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-freshwater-fish,moisture,Moisture (max.) 12%,12.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-freshwater-fish,calcium,Calcium (min.) 1.2%,1.2,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-freshwater-fish,phosphorus,Phosphorus (min.) 1%,1.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-freshwater-fish,kcal_per_kg,3475 kcal/kg,3475.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ds-aca-freshwater-fish,life_stage,All Life Stages,all,,,,rule(급여대상/제품명),False,
+acana_ap-ds-aca-light-fit,crude_protein,Crude protein (min.) 33%,33.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-light-fit,crude_fat,Crude fat (min.) 10%,10.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-light-fit,crude_fiber,Crude fiber (max.) 8%,8.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-light-fit,crude_ash,Ash (max.) 9%,9.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-light-fit,moisture,Moisture (max.) 12%,12.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-light-fit,calcium,Calcium (min.) 1.1%,1.1,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-light-fit,phosphorus,Phosphorus (min.) 0.9%,0.9,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-light-fit,kcal_per_kg,3055 kcal/kg,3055.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ds-aca-light-fit,life_stage,Adult Maintenance,adult,,,,rule(급여대상/제품명),False,
+acana_ap-ds-aca-meadowlands-dog,crude_protein,Crude protein (min.) 33%,33.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-meadowlands-dog,crude_fat,Crude fat (min.) 17%,17.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-meadowlands-dog,crude_fiber,Crude fiber (max.) 6%,6.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-meadowlands-dog,crude_ash,Ash (max.) 8%,8.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-meadowlands-dog,moisture,Moisture (max.) 12%,12.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-meadowlands-dog,calcium,Calcium (min.) 1.4%,1.4,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-meadowlands-dog,phosphorus,Phosphorus (min.) 1%,1.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-meadowlands-dog,kcal_per_kg,3440 kcal/kg,3440.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ds-aca-meadowlands-dog,life_stage,All Life Stages,all,,,,rule(급여대상/제품명),False,
+acana_ap-ds-aca-puppy-junior,crude_protein,Crude protein (min.) 31%,31.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-puppy-junior,crude_fat,Crude fat (min.) 19%,19.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-puppy-junior,crude_fiber,Crude fiber (max.) 5%,5.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-puppy-junior,crude_ash,Ash (max.) 8%,8.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-puppy-junior,moisture,Moisture (max.) 12%,12.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-puppy-junior,calcium,Calcium (min.) 1.2%,1.2,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-puppy-junior,phosphorus,Phosphorus (min.) 1%,1.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-puppy-junior,kcal_per_kg,3575 kcal/kg,3575.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ds-aca-puppy-junior,life_stage,All Life Stages,all,,,,rule(급여대상/제품명),False,
+acana_ap-ds-aca-wild-atlantic-dog,crude_protein,Crude protein (min.) 33%,33.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-wild-atlantic-dog,crude_fat,Crude fat (min.) 17%,17.0,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-wild-atlantic-dog,crude_fiber,Crude fiber (max.) 6%,6.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-wild-atlantic-dog,crude_ash,Ash (max.) 8%,8.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-wild-atlantic-dog,moisture,Moisture (max.) 12%,12.0,%,max,Unknown,regex(html),False,
+acana_ap-ds-aca-wild-atlantic-dog,calcium,Calcium (min.) 1.3%,1.3,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-wild-atlantic-dog,phosphorus,Phosphorus (min.) 1.1%,1.1,%,min,Unknown,regex(html),False,
+acana_ap-ds-aca-wild-atlantic-dog,kcal_per_kg,3440 kcal/kg,3440.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ds-aca-wild-atlantic-dog,life_stage,All Life Stages,all,,,,rule(급여대상/제품명),False,
+acana_ap-ns-aca-adult-small,crude_protein,조단백질 31%,31.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult-small,crude_fat,지방 함량 17%,17.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult-small,crude_fiber,조섬유질 5%,5.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult-small,crude_ash,조회분 7%,7.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult-small,moisture,수분 12%,12.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult-small,calcium,칼슘 1.4%,1.4,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult-small,phosphorus,인 1.1%,1.1,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult-small,dha,DHA(도코사헥사에노산) 0.15%,0.15,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult-small,kcal_per_kg,3510kcal/kg,3510.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ns-aca-adult-small,life_stage,Adult,adult,,,,rule(급여대상/제품명),False,
+acana_ap-ns-aca-adult-small,weight_g,2kg|6kg,2000.0,kg/g,,,dom/regex,False,첫 용량을 대표 중량으로 사용
+acana_ap-ns-aca-adult,crude_protein,Crude protein 29%,29.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult,crude_fat,Fat content 17%,17.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult,crude_fiber,Crude fibre 5%,5.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult,crude_ash,Crude ash 7%,7.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult,moisture,Moisture 12%,12.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult,calcium,Calcium 1.3%,1.3,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult,phosphorus,Phosphorus 1%,1.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-adult,kcal_per_kg,3510 kcal/kg,3510.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ns-aca-adult,life_stage,Adult,adult,,,,rule(급여대상/제품명),False,
+acana_ap-ns-aca-adult,weight_g,2kg|6kg|11.4kg,2000.0,kg/g,,,dom/regex,False,첫 용량을 대표 중량으로 사용
+acana_ap-ns-aca-light-fit,crude_protein,조단백질 35%,35.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-light-fit,crude_fat,지방 함량 11%,11.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-light-fit,crude_fiber,조섬유질 8%,8.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-light-fit,crude_ash,조회분 7%,7.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-light-fit,moisture,수분 12%,12.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-light-fit,calcium,칼슘 1.4%,1.4,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-light-fit,phosphorus,인 1%,1.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-light-fit,dha,DHA(도코사헥사에노산) 0.1%,0.1,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-light-fit,kcal_per_kg,3070kcal/kg,3070.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ns-aca-light-fit,life_stage,,,,,,rule(급여대상/제품명),False,연령 근거 없음 -> NaN
+acana_ap-ns-aca-light-fit,weight_g,2kg|6kg|11.4kg,2000.0,kg/g,,,dom/regex,False,첫 용량을 대표 중량으로 사용
+acana_ap-ns-aca-pacifica,crude_protein,조단백질 35%,35.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-pacifica,crude_fat,지방 함량 17%,17.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-pacifica,crude_fiber,조섬유질 6%,6.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-pacifica,crude_ash,조회분 7%,7.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-pacifica,moisture,수분 12%,12.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-pacifica,calcium,칼슘 1.3%,1.3,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-pacifica,phosphorus,인 1%,1.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-pacifica,dha,DHA(도코사헥사에노산) 0.9%,0.9,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-pacifica,kcal_per_kg,3850kcal/kg,3850.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ns-aca-pacifica,life_stage,전 견종 및 전 연령 대상,all,,,,rule(급여대상/제품명),False,
+acana_ap-ns-aca-pacifica,weight_g,2kg|6kg|11.4kg,2000.0,kg/g,,,dom/regex,False,첫 용량을 대표 중량으로 사용
+acana_ap-ns-aca-puppy-junior,crude_protein,Crude protein 33 %,33.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-junior,crude_fat,Fat content 20 %,20.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-junior,crude_fiber,Crude fibre 5 %,5.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-junior,crude_ash,Crude ash 7 %,7.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-junior,moisture,Moisture 12 %,12.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-junior,calcium,Calcium 1.5 %,1.5,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-junior,phosphorus,Phosphorus 1.1%,1.1,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-junior,kcal_per_kg,3660 kcal/kg,3660.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ns-aca-puppy-junior,life_stage,Puppy,puppy,,,,rule(급여대상/제품명),False,
+acana_ap-ns-aca-puppy-large,crude_protein,조단백질 33%,33.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-large,crude_fat,지방 함량 15%,15.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-large,crude_fiber,조섬유질 6%,6.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-large,crude_ash,조회분 7%,7.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-large,moisture,수분 12%,12.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-large,calcium,칼슘 1.4%,1.4,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-large,phosphorus,인 1%,1.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-large,dha,DHA(도코사헥사에노산) 0.4%,0.4,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-large,kcal_per_kg,3375kcal/kg,3375.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ns-aca-puppy-large,life_stage,Puppy,puppy,,,,rule(급여대상/제품명),False,
+acana_ap-ns-aca-puppy-large,weight_g,11.4kg|17kg,11400.0,kg/g,,,dom/regex,False,첫 용량을 대표 중량으로 사용
+acana_ap-ns-aca-puppy-small,crude_protein,조단백질 33%,33.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-small,crude_fat,지방 함량 20%,20.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-small,crude_fiber,조섬유질 5%,5.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-small,crude_ash,조회분 7%,7.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-small,moisture,수분 12%,12.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-small,calcium,칼슘 1.5%,1.5,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-small,phosphorus,인 1.1%,1.1,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-small,dha,DHA(도코사헥사에노산) 0.3%,0.3,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-puppy-small,kcal_per_kg,3660kcal/kg,3660.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ns-aca-puppy-small,life_stage,Puppy,puppy,,,,rule(급여대상/제품명),False,
+acana_ap-ns-aca-puppy-small,weight_g,2kg|6kg,2000.0,kg/g,,,dom/regex,False,첫 용량을 대표 중량으로 사용
+acana_ap-ns-aca-wild-prairie,crude_protein,조단백질 35%,35.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-wild-prairie,crude_fat,지방 함량 17%,17.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-wild-prairie,crude_fiber,조섬유질 6%,6.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-wild-prairie,crude_ash,조회분 7%,7.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-wild-prairie,moisture,수분 12%,12.0,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-wild-prairie,calcium,칼슘 1.5%,1.5,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-wild-prairie,phosphorus,인 1.1%,1.1,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-wild-prairie,dha,DHA(도코사헥사에노산) 0.2%,0.2,%,,Unknown,regex(html),False,MIN/MAX 표기 없음
+acana_ap-ns-aca-wild-prairie,kcal_per_kg,3850kcal/kg,3850.0,kcal/kg,,Unknown,regex(html),False,
+acana_ap-ns-aca-wild-prairie,life_stage,전 견종 및 전 연령 대상,all,,,,rule(급여대상/제품명),False,
+acana_ap-ns-aca-wild-prairie,weight_g,2kg|6kg|11.4kg,2000.0,kg/g,,,dom/regex,False,첫 용량을 대표 중량으로 사용
