@@ -1,0 +1,133 @@
+PetSafe Pick — 공통 RAW 데이터 스키마 V3
+Codex 개발 작업용 명세
+==================================================
+
+1. 목적 및 적용 범위
+- 브랜드별 크롤링 결과를 동일한 RAW 스키마로 저장한다.
+- 아래 33개 컬럼의 이름과 순서를 반드시 유지한다. 임의로 추가하거나 삭제하지 않는다.
+- 반려견 건식 주식 사료만 수집한다. 출처는 담당 브랜드 공식 홈페이지로 한다.
+- 고양이 사료, 습식 사료, 간식, 영양제, 샘플러, 묶음 상품은 제외한다. 처방식은 일반 추천 대상에서 제외한다.
+- 동일 레시피의 용량별 상품은 한 행으로 통합한다. 서로 다른 레시피는 별도 제품으로 저장한다.
+- 수집 전 robots.txt 및 이용약관을 확인하고 접근 제한을 존중한다.
+
+2. 공통 RAW 스키마 (33개, 순서 고정)
+
+[기본 제품 정보: 12개]
+번호 | 컬럼명 | 타입 | 설명 및 저장 예시 | 우선순위
+01 | product_id | string | 제품 고유 ID: naturalcore_977 | 필수
+02 | source | string | 수집 사이트 도메인: naturalcore.co.kr | 필수
+03 | brand | string | 브랜드명: Natural Core | 필수
+04 | product_name | string | 공식 제품명 | 필수
+05 | url | string | 제품 상세페이지 URL | 필수
+06 | collected_at | string | ISO 8601 수집 일시: 2026-11-28T15:00:00+09:00 | 필수
+07 | food_type | string | dry | 필수
+08 | life_stage | string | puppy, adult, senior, all | 우선
+09 | sizes_raw | string | 원본 판매 용량: 2kg, 6kg | 우선
+10 | weight_g | float | 대표 제품 중량(g): 2000 | 우선
+11 | description | string | 공식 제품 설명 | 우선
+12 | ingredients_raw | string | 원본 원재료 목록 | 필수
+
+[주요 영양성분: 8개 / 모두 숫자형 / 우선 확보]
+13 | crude_protein | 조단백질 | %
+14 | crude_fat | 조지방 | %
+15 | crude_fiber | 조섬유 | %
+16 | crude_ash | 조회분 | %
+17 | moisture | 수분 | %
+18 | calcium | 칼슘 | %
+19 | phosphorus | 인 | %
+20 | kcal_per_kg | 대사에너지 | kcal/kg
+
+[선택 영양성분: 11개 / 모두 숫자형 / 제공 시 수집]
+21 | carbohydrate | 탄수화물 | %
+22 | potassium | 칼륨 | %
+23 | sodium | 나트륨 | %
+24 | magnesium | 마그네슘 | %
+25 | omega3 | 오메가3 | %
+26 | omega6 | 오메가6 | %
+27 | dha | DHA | %
+28 | epa | EPA | %
+29 | vitamin_c | 비타민 C | mg/kg
+30 | vitamin_e | 비타민 E | IU/kg
+31 | kcal_per_cup | 컵당 대사에너지 | kcal/cup
+
+[가격 정보: 2개 / 모두 숫자형 / 제공 시 수집]
+32 | price | 대표 용량 판매 가격 | KRW
+33 | price_per_100g | 100g당 가격 | KRW/100g
+
+3. 공통 처리 규칙
+- 필수: 반드시 확보하는 것을 목표로 한다. 확보 실패 시 실패 사유를 기록하고 정상 완료로 간주하지 않는다.
+- 우선: 공식 출처에서 확인 가능한 경우 최대한 확보한다.
+- 주요 영양성분은 우선 수집하고, 선택 영양성분과 가격은 제공되는 경우 수집한다.
+- 모든 컬럼이 반드시 웹에서 직접 크롤링되어야 하는 것은 아니다. ID, 출처, 수집 일시, 유형 등은 확인된 정보로 생성하거나 입력할 수 있다.
+- product_id: 브랜드명_제품번호 형식. 제품번호가 없으면 재수집 시에도 유지되는 고유 식별자를 사용한다.
+- food_type: 건식 주식 사료임을 확인한 후 dry로 저장한다.
+- life_stage: 공식 제품명, 카테고리 또는 설명에 근거하여 puppy/adult/senior/all로 분류한다. 확인 불가 시 NaN. 여러 생애주기 표기를 임의로 all로 바꾸지 않는다.
+- ingredients_raw: 원문 그대로 저장한다. 번역, 유의어 통합 및 알레르기 분류는 A 파트의 전처리 단계에서 진행한다. OCR 결과는 원본 이미지와 대조한다. 원재료가 불완전한 제품은 알레르기 안전 추천에서 제외한다.
+- 영양성분: 숫자형으로 저장한다. 25% -> 25.0 (0.25가 아님). MIN/MAX 조건과 As Fed/Dry Matter 기준은 별도 로그에 보존한다. 기준이 확인되지 않으면 Unknown으로 기록한다.
+- Dietary Fiber(식이섬유)를 Crude Fiber(조섬유)로 매핑하지 않는다.
+- 제품 중량: g 단위. 1 kg = 1000 g, 1 lb = 453.59237 g.
+- kcal_per_kg = kcal_per_cup / 컵당 중량(g) * 1000. 컵당 중량이 공식 출처에 확인될 때만 환산한다.
+- price: 공식 홈페이지에서 확인한 원화 가격. weight_g와 같은 상품 옵션 기준으로 저장한다. 외화 가격은 환율 기준 합의 전에는 원화 컬럼에 입력하지 않는다.
+- price_per_100g = price / weight_g * 100. 가격과 유효한 중량이 모두 확인될 때만 계산한다.
+- 결측치: NaN으로 처리하고 CSV에서는 빈 필드로 저장할 수 있다. 임의로 0, 평균값, 추정값을 입력하지 않는다. 정보가 없더라도 컬럼은 유지한다.
+- 비타민 등 단위가 다르고 정확한 환산이 불가능하면 NaN으로 처리하고 원본 정보를 로그에 보존한다.
+
+4. Python 공통 컬럼 정의
+
+RAW_COLUMNS = [
+    "product_id",
+    "source",
+    "brand",
+    "product_name",
+    "url",
+    "collected_at",
+    "food_type",
+    "life_stage",
+    "sizes_raw",
+    "weight_g",
+    "description",
+    "ingredients_raw",
+    "crude_protein",
+    "crude_fat",
+    "crude_fiber",
+    "crude_ash",
+    "moisture",
+    "calcium",
+    "phosphorus",
+    "kcal_per_kg",
+    "carbohydrate",
+    "potassium",
+    "sodium",
+    "magnesium",
+    "omega3",
+    "omega6",
+    "dha",
+    "epa",
+    "vitamin_c",
+    "vitamin_e",
+    "kcal_per_cup",
+    "price",
+    "price_per_100g"
+]
+
+5. 저장 및 제출
+- 형식: CSV / UTF-8-SIG / index=False
+- 제품(레시피) 1개당 1행, 33개 컬럼 순서 고정
+- 저장 경로: 프로젝트 루트 기준 data/raw/브랜드명_raw.csv
+- 예시: data/raw/naturalcore_raw.csv, data/raw/royalcanin_raw.csv, data/raw/nowfresh_raw.csv
+- 보증성분 조건, 영양성분 기준, 원본 단위, 수집 실패 및 OCR 검증 사항은 브랜드명_collection_log.csv에 별도 기록한다.
+- 로그 권장 컬럼: product_id, field_name, original_value, normalized_value, original_unit, condition, nutrition_basis, extraction_method, verified, note
+- 브랜드별 RAW 파일은 개별 저장한다. 전체 통합 및 전처리는 A 파트가 담당한다.
+
+6. 구현 완료 검증
+[ ] 수집 대상 및 레시피 중복 확인
+[ ] 33개 컬럼명 및 순서 일치
+[ ] 제품 ID 누락 및 중복 확인
+[ ] 필수 확보 항목 누락 확인 및 실패 기록
+[ ] 원재료 및 영양성분 원본 대조 (OCR 포함)
+[ ] 영양성분 숫자형, 단위, 결측치 처리 확인
+[ ] MIN/MAX 및 영양성분 기준 별도 기록
+[ ] 가격과 중량의 상품 옵션 일치 확인
+[ ] CSV 파일명, 인코딩, 저장 경로 확인
+
+참고: 이 명세는 공통 RAW 출력 기준이며, 모든 브랜드에서 33개 항목의 수집 가능성이 검증되었다는 뜻은 아니다. 미검증 항목은 본 수집 과정에서 확인한다. 생애주기 표준값, 비타민 단위 및 로그 형식은 앞서 제안된 세부 기준으로 팀 최종 확인 대상이다.
