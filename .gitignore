@@ -86,3 +86,6 @@ dist/
 # CSV, JSON, Notebook, Model files
 # are intentionally tracked.
 # ==============================
+
+data/raw/*/html/
+data/test/
