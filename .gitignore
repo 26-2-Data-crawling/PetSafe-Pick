@@ -1,0 +1,88 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Virtual Environment
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE / Editor
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+service_account.json
+*service-account*.json
+*.pem
+*.key
+
+# ==============================
+# Temporary / Cache Files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.log
+.cache/
+tmp/
+temp/
+
+# ==============================
+# Crawling / OCR
+# ==============================
+.cache_html/
+.cache_images/
+.cache_ocr/
+.paddleocr/
+.paddlex/
+playwright-report/
+test-results/
+
+# ==============================
+# Build / Distribution
+# ==============================
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# Project Data
+# CSV, JSON, Notebook, Model files
+# are intentionally tracked.
+# ==============================
