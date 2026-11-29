@@ -247,6 +247,12 @@ python src/crawling/naturalcore_label_audit.py --collection-log "$catalog/natura
 
 HTML 보증성분이 없는 제품은 위 대조 명령에 `--missing-nutrition`을 추가합니다. `naturalcore_nutrition_review.py`는 이미지 목록과 `data/reference/naturalcore_nutrition_crops.json` 좌표로 라벨 크롭 및 OCR 초안을 생성합니다. 육안 대조가 끝난 수치는 `data/reference/naturalcore_nutrition_label_review.json`에 기록하고 `--reviewed` 및 `--review-log` 옵션으로 검증 로그를 저장합니다.
 
+원재료는 같은 스크립트에 `--field ingredients`를 지정해 크롭과 OCR 초안을 생성합니다. 제품별 좌표는 `naturalcore_ingredient_crops.json`, 공식 원본 전사는 `naturalcore_ingredient_review.json`에 보관합니다. 이미 대조한 원본 5종은 파일 일치 검증 기록을 통해 재사용합니다. 아래 명령은 원문과 연결된 제품만 출력하고, 전성분을 찾지 못한 제품 및 전체 목록의 제외 근거를 로그에 남깁니다.
+
+```powershell
+python src/crawling/naturalcore_finalize.py --reviews data/reference/naturalcore_ingredient_review.json --unavailable data/reference/naturalcore_ingredient_unavailable.json --output-dir data/interim/part_a/naturalcore_final_check
+```
+
 ### 로얄캐닌 한국 공식 사이트맵
 
 수업의 수집 허용 범위와 사이트에서 적용되는 약관을 구분합니다. [Mars 공통 약관](https://www.mars.com/legal)의 한국 상품 페이지 적용 여부는 미확인입니다. 적용되는 사이트 정책을 확인한 범위에서 아래 명령으로 사이트맵 수집을 실행할 수 있습니다. 기존 대표 RAW를 보존할 별도 출력 경로를 지정합니다.

@@ -6,7 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 
 from part_a_common import LOG_COLUMNS, ROOT, record
 from part_a_ocr import LabelOCR
@@ -44,7 +44,33 @@ def preview(rows, output):
             canvas.save(output / f'{index:02}_{row["product_id"]}_preview.jpg', quality=88)
 
 
-def ocr_crops(rows, profiles, output, *, crop_only=False):
+def sheets(rows, output):
+    tiles = []
+    for index, row in enumerate(rows, 1):
+        path = image_path(row["url"])
+        if not path.is_file():
+            continue
+        with Image.open(path) as source:
+            panel = source.crop((0, round(source.height * .65), source.width, source.height))
+            panel = ImageOps.contain(panel.convert("RGB"), (192, 1050))
+        tile = Image.new("RGB", (222, panel.height + 25), "white")
+        tile.paste(panel, (0, 25))
+        draw = ImageDraw.Draw(tile)
+        draw.text((3, 5), f'{index:02} {row["product_id"]}', fill="black")
+        for percent in range(65, 100, 5):
+            y = 25 + round(panel.height * (percent - 65) / 35)
+            draw.line((panel.width, y, panel.width + 4, y), fill="black")
+            draw.text((panel.width + 6, y), str(percent), fill="black")
+        tiles.append(tile)
+    for start in range(0, len(tiles), 6):
+        batch = tiles[start:start + 6]
+        sheet = Image.new("RGB", (222 * len(batch), max(tile.height for tile in batch)), "white")
+        for column, tile in enumerate(batch):
+            sheet.paste(tile, (222 * column, 0))
+        sheet.save(output / f"ingredients_sheet_{start // 6 + 1:02}.jpg", quality=90)
+
+
+def ocr_crops(rows, profiles, output, *, crop_only=False, field="nutrition"):
     engine = None if crop_only else LabelOCR()
     for key, profile in profiles.items():
         row = rows[profile["image_index"] - 1]
@@ -55,7 +81,8 @@ def ocr_crops(rows, profiles, output, *, crop_only=False):
         with Image.open(path) as image:
             coordinates = tuple(round(edge * span) for edge, span in zip(
                 crop, (image.width, image.height, image.width, image.height), strict=True))
-            image.crop(coordinates).save(output / f"{key}_nutrition.png")
+            cropped = image.crop(coordinates).convert("RGB")
+            cropped.save(output / f"{key}_{field}.png")
         if engine is None:
             continue
         text = engine.read(path, ",".join(map(str, crop)), profile.get("language", "korean"))
@@ -102,6 +129,8 @@ def main():
     parser.add_argument("--product", action="append", help="지정한 제품의 크롭만 다시 생성")
     parser.add_argument("--output", type=Path, default=OUTPUT)
     parser.add_argument("--crop-only", action="store_true", help="OCR 없이 대조용 크롭 저장")
+    parser.add_argument("--field", choices=("nutrition", "ingredients"), default="nutrition")
+    parser.add_argument("--sheets", action="store_true", help="하단 35%를 모은 대조 시트 저장")
     parser.add_argument("--reviewed", type=Path, help="원본 대조한 수치 JSON")
     parser.add_argument("--review-log", type=Path, help="원본 대조 수치 CSV 출력")
     args = parser.parse_args()
@@ -117,7 +146,9 @@ def main():
         profiles = json.loads(args.profiles.read_text(encoding="utf-8"))
         if args.product:
             profiles = {key: profiles[key] for key in args.product}
-        ocr_crops(rows, profiles, args.output, crop_only=args.crop_only)
+        ocr_crops(rows, profiles, args.output, crop_only=args.crop_only, field=args.field)
+    elif args.sheets:
+        sheets(rows, args.output)
     else:
         preview(rows, args.output)
 
