@@ -1,0 +1,356 @@
+﻿product_id,field_name,original_value,normalized_value,original_unit,condition,nutrition_basis,extraction_method,verified,note
+naturalcore_97,crude_protein,조단백질 24.0%,24.0,%,MIN,Unknown,official_html,True,
+naturalcore_97,crude_fat,조지방 12.0%,12.0,%,MIN,Unknown,official_html,True,
+naturalcore_97,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_97,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_97,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_97,crude_ash,조회분 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_97,crude_fiber,조섬유 4.0%,4.0,%,MAX,Unknown,official_html,True,
+naturalcore_97,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/ecovalue_S1_230417.jpg,"뼈를 발라낸 살코기 (가수분해 닭 살코기, 가수분해 연어 살코기, 닭고기 분말), 현미, 고구마, 감자, 통아마씨, 닭기름, 비트펄프, 유카시디게라 추출물, 생선오일, 홍삼, 천일염, 프락토올리고당, 타우린, 씨벅턴열매, 달맞이꽃 씨, 당근, 고수, 시금치, 메티오닌, 인산칼슘, 유산균, 각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_95,crude_protein,조단백질 24.0%,24.0,%,MIN,Unknown,official_html,True,
+naturalcore_95,crude_fat,조지방 12.0%,12.0,%,MIN,Unknown,official_html,True,
+naturalcore_95,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_95,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_95,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_95,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_95,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_95,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/ecovalue_S2_230417.jpg,"가수분해 양고기, 현미, 들깨, 닭고기, 유기농 옥수수, 생선분말, 닭기름, 인산칼슘, 천연향미제, 알긴산 올리고당, 타우린, 천일염, L-메티오닌, 유산균, 염화콜린, 각종 비타민과 미네랄",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_15,crude_protein,조단백질 24.0%,24.0,%,MIN,Unknown,official_html,True,
+naturalcore_15,crude_fat,조지방 12.0%,12.0,%,MIN,Unknown,official_html,True,
+naturalcore_15,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_15,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_15,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_15,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_15,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_15,life_stage,all,all,,,,image_review,True,https://naturalcore.co.kr/detail/dog/feed/eco1_210831.jpg
+naturalcore_15,kcal_per_kg,3500,3500,kcal/kg,,,image_review,True,https://naturalcore.co.kr/detail/dog/feed/eco1_210831.jpg
+naturalcore_15,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/eco1_210831.jpg,"Hydrolyzed Lamb Meat, Organic Brown Rice, Organic Whole Barley, Organic Mung Bean, Organic Sunflower Seeds, Organic Pea, Chicken Fat, Organic Sweet Potato, Organic Whole Flax Seeds, Fish Oil, Beet Pulp, EPA-DHA, Yuccaschidigera Extract, Red Ginseng, Sun Dried Salt, Methionine, Organic Whole Oats, Fructooligosaccharide, Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin), Lactobacillus spp., Lactobacillus Dried Powder, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Glucosamine, Ascorbic Acid, Calcium Phosphate, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_21,crude_protein,조단백질 24.0%,24.0,%,MIN,Unknown,official_html,True,
+naturalcore_21,crude_fat,조지방 12.0%,12.0,%,MIN,Unknown,official_html,True,
+naturalcore_21,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_21,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_21,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_21,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_21,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_21,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/eco2_211102.jpg,"Hydrolyzed Duck Meat, Organic Whole Barley, Organic Brown Rice, Organic Mung Bean, Organic Sunflower Seeds, Organic Pea, Organic Sweet Potato, Organic Whole Flax Seeds, Chicken Fat, Fish Oil, Beet Pulp, Yuccaschidigera Extract, Red Ginseng, Sun Dried Salt, Methionine, Organic Whole Oats, Fructooligosaccharide, Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin), Lactobacillus spp., Lactobacillus Dried Powder, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Glucosamine, Ascorbic Acid, EPA-DHA, Calcium Phosphate, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_32,crude_protein,조단백질 22.0%,22.0,%,MIN,Unknown,official_html,True,
+naturalcore_32,crude_fat,조지방 10.0%,10.0,%,MIN,Unknown,official_html,True,
+naturalcore_32,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_32,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_32,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_32,crude_ash,조회분 0.8%,0.8,%,MAX,Unknown,official_html,True,
+naturalcore_32,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_32,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/eco10_250218.jpg,"Organic Sweet Potato, Organic Brown Rice, Organic Whole Barley, Hydrolyzed Organic Soy Bean Protein, Organic Soy Bean Meal, Organic Sunflower Seed Meal, Organic Whole Flax Seeds, Organic Pea, Canola Oil, Methionine, Organic Mung Bean, Organic Whole Oats, Sun Dried Salt, Calcium Phosphate, Yuccaschidigera Extract, Fructooligosaccharide, Inulin, Fenugreek Seed, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Ascorbic Acid, Lactobacillus spp., Lactobacillus Dried Powder, Blueberry, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Choline, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine), K (potassium)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_24,crude_protein,조단백질 19.0%,19.0,%,MIN,Unknown,official_html,True,
+naturalcore_24,crude_fat,조지방 8.0%,8.0,%,MIN,Unknown,official_html,True,
+naturalcore_24,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_24,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_24,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_24,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_24,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_24,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/eco4_250305.jpg,"Hydrolyzed Duck Meat, Organic Brown Rice, Organic Sweet Potato, Organic Whole Barley, Organic Mung Bean, Organic Sunflower Seeds, Organic Pea, Organic Whole Flax Seeds, Fish Oil, Yuccaschidigera Extract, Red Ginseng, Sun Dried Salt, Fructooligosaccharide, Inulin, Methionine, Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin), Shark Cartilage Extract, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Glucosamine, Ascorbic Acid, Duck Cartilage, Calcium Phosphate, Lactobacillus spp., Lactobacillus Dried Powder, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_25,life_stage,에코5a 퍼피(양고기),puppy,,,,official_metadata,True,
+naturalcore_25,crude_protein,조단백질 28.0%,28.0,%,MIN,Unknown,official_html,True,
+naturalcore_25,crude_fat,조지방 15.0%,15.0,%,MIN,Unknown,official_html,True,
+naturalcore_25,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_25,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_25,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_25,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_25,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_25,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/eco5a.jpg,"Hydrolyzed Lamb Meat, Organic Mung Bean, Organic Sunflower Seeds, Organic Brown Rice, Organic Whole Barley, Organic Pea, Chicken Fat, Organic Whole Millet, Organic Sweet Potato, Organic Whole Flax Seeds, Chicken, Fish Oil, Yuccaschidigera Extract, Organic Whole Oats, Sun Dried Salt, Fructooligosaccharide, Methionine, Red Ginseng, Inulin, Calcium Phosphate, Lactobacillus, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_26,life_stage,에코5b 퍼피(살몬),puppy,,,,official_metadata,True,
+naturalcore_26,crude_protein,조단백질 30.0%,30.0,%,MIN,Unknown,official_html,True,
+naturalcore_26,crude_fat,조지방 15.0%,15.0,%,MIN,Unknown,official_html,True,
+naturalcore_26,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_26,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_26,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_26,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_26,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_26,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/eco5b.jpg,"Hydrolyzed Salmon Meat, Chicken Meat, Brown Rice, Chicken Fat, Mung Bean, Cheese, Whole Flax Seeds, Beet Pulp, Fish Oil, Methionine, Yuccaschidigera Extract, Lentille, Red Ginseng, Taurine, Sun Dried Salt, Fructooligosaccharide, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Calcium Phosphate, Lactobacillus, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_27,crude_protein,조단백질 23.0%,23.0,%,MIN,Unknown,official_html,True,
+naturalcore_27,crude_fat,조지방 12.0%,12.0,%,MIN,Unknown,official_html,True,
+naturalcore_27,calcium,칼슘 1.0%,1.0,%,MIN,Unknown,official_html,True,
+naturalcore_27,phosphorus,인 0.5%,0.5,%,MIN,Unknown,official_html,True,
+naturalcore_27,moisture,수분 10.0%,10.0,%,MAX,Unknown,official_html,True,
+naturalcore_27,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_27,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_27,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/eco6_220106.jpg,"Hydrolyzed Salmon Meat, Organic Brown Rice, Organic Whole Millet, Organic Mung Bean, Organic Sunflower Seed, Organic Whole Barley, Organic Pea, Organic Sweet Potato, Organic Whole Flax Seeds, Chicken Fat, Cheese, Fish Oil, Dried Krill, Beet Pulp, Duck Meat, Organic Whole Oats, Yuccaschidigera Extract, Methionine, Sun Dried Salt, Fructooligosaccharide, Inulin, Red Ginseng, Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin), Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Glucosamine, Ascorbic Acid, Calcium Phosphate, Lactobacillus spp., Lactobacillus Dried Powder, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_30,life_stage,에코9a 시니어 덕,senior,,,,official_metadata,True,
+naturalcore_30,crude_protein,조단백질 19.0%,19.0,%,MIN,Unknown,official_html,True,
+naturalcore_30,crude_fat,조지방 8.0%,8.0,%,MIN,Unknown,official_html,True,
+naturalcore_30,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_30,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_30,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_30,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_30,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_30,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/eco9a_211102.jpg,"Hydrolyzed Duck Meat, Organic Brown Rice, Organic Sweet Potato, Organic Whole Barley, Organic Mung Bean, Organic Sunflower Seeds, Organic Pea, Organic Whole Flax Seeds, Fish Oil, Yuccaschidigera Extract, Red Ginseng, Sun Dried Salt, Fructooligosaccharide, Inulin, Methionine, Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin), Shark Cartilage Extract, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Glucosamine, Duck Cartilage, Calcium Phosphate, Lactobacillus, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_31,life_stage,에코9b 시니어 살몬,senior,,,,official_metadata,True,
+naturalcore_31,crude_protein,조단백질 21.0%,21.0,%,MIN,Unknown,official_html,True,
+naturalcore_31,crude_fat,조지방 7.0%,7.0,%,MIN,Unknown,official_html,True,
+naturalcore_31,calcium,칼슘 1.0%,1.0,%,MIN,Unknown,official_html,True,
+naturalcore_31,phosphorus,인 0.5%,0.5,%,MIN,Unknown,official_html,True,
+naturalcore_31,moisture,수분 10.0%,10.0,%,MAX,Unknown,official_html,True,
+naturalcore_31,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_31,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_31,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/eco9b_211026.jpg,"Hydrolyzed Salmon Meat, Organic Brown Rice, Organic Whole Barley, Organic Sweet Potato, Organic Potato, Organic Mung Bean, Organic Sunflower Seed, Organic Whole Flax Seeds, Cheese, Organic Pea, Dried Krill, Lamb Meat, Fish Oil, Yuccaschidigera Extract, Inulin, Organic Whole Oats, Sun Dried Salt, Fructooligosaccharide, Red Ginseng, Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin), Shark Cartilage Extract, Sea Buckthorn Fruits, Evening Primrose seeds, Coriander, Carrot, Spinach, Glucosamine, Ascorbic Acid, Duck Cartilage, Calcium Phosphate, Lactobacillus spp., Lactobacillus Dried Powder, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_577,crude_protein,조단백질 22.0%,22.0,%,MIN,Unknown,official_html,True,
+naturalcore_577,crude_fat,조지방 10.0%,10.0,%,MIN,Unknown,official_html,True,
+naturalcore_577,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_577,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_577,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_577,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_577,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_577,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/sensitivecare_vege_220211-2.jpg,"유기농 고구마, 유기농 통보리, 유기농 현미, 가수분해 유기농 콩 단백질, 유기농 콩분말, 유기농 해바라기씨분말, 유기농 통아마씨, 유기농 완두, 카놀라유, 메티오닌, 유기농 녹두, 유기농 통귀리, 천일염, 인산칼슘, 유카시디게라 추출물, 프락토 올리고당, 이눌린, 호로파씨, 씨벅턴 열매, 달맞이꽃 씨, 당근, 고수, 시금치, 포스트바이오틱스 (유익균 합제), 블루베리, 후코이단 (미역추출물), 각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신) 과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간) / 유기농 원료 총 함량 95.61%",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_579,crude_protein,조단백질 24.0%,24.0,%,MIN,Unknown,official_html,True,
+naturalcore_579,crude_fat,조지방 13.0%,13.0,%,MIN,Unknown,official_html,True,
+naturalcore_579,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_579,phosphorus,인 0.7%,0.7,%,MIN,Unknown,official_html,True,
+naturalcore_579,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_579,crude_ash,조회분 9.0%,9.0,%,MAX,Unknown,official_html,True,
+naturalcore_579,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_579,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/sensitivecare_mealworm_220822-2.jpg,"가수분해 밀웜, 유기농 현미, 유기농 고구마, 유기농 녹두, 유기농 해바라기씨, 유기농 통보리, 유기농 완두콩, 유기농 통아마씨, 비트펄프, 크릴오일, 인산칼슘, 유카추출물, 건조크릴, 프락토 올리고당, 메티오닌, 천일염, 타우린, 가수분해 초록입 홍합 복합물, 후코이단 (미역추출물), 글루코사민, MSM (식이유황), L-카르니틴, 씨벅턴열매, 달맞이꽃 씨, 고수, 당근, 시금치, 아스코르빈산 (비타민 C의 원료), 유익균합제, 유산균 건조분말, 각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신, 콜린) 과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간, 칼륨) / 유기농 원료 총 함량 70.34%",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_881,crude_protein,조단백질 24.0%,24.0,%,MIN,Unknown,official_html,True,
+naturalcore_881,crude_fat,조지방 13.0%,13.0,%,MIN,Unknown,official_html,True,
+naturalcore_881,calcium,칼슘 1.0%,1.0,%,MIN,Unknown,official_html,True,
+naturalcore_881,phosphorus,인 0.8%,0.8,%,MIN,Unknown,official_html,True,
+naturalcore_881,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_881,crude_ash,조회분 9.0%,9.0,%,MAX,Unknown,official_html,True,
+naturalcore_881,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_881,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/sensitivecare_snailfish_221101-2.jpg,"가수분해 물메기, 유기 현미, 유기 고구마, 유기 녹두, 유기 해바라기씨, 유기 보리, 유기 완두, 유기 아마씨, 비트펄프, 크릴오일, 인산칼슘, 유카추출물, 건조크릴, 프락토올리고당, 메티오닌, 천일염, 타우린, 가수분해 초록입홍합 복합물, 후코이단, 글루코사민, MSM, L-카르니틴, 씨벅턴열매, 달맞이꽃종자, 고수, 당근, 시금치, 아스코르빈산, 유익균합제, 유산균건조분말, 각종 비타민(비타민C, 비타민E, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 판토텐산칼슘, 나이아신, 비오틴, 엽산, 콜린)과 미네랄(철, 구리, 아연, 셀레늄, 망간, 아이오딘, 칼륨) / 유기농 원료 총 함량 70.34%",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_1167,__review__,https://naturalcore.co.kr/detail/dog/feed/sc_gt_1_250625.jpg | https://naturalcore.co.kr/detail/dog/feed/sc_gt_2_240522.jpg,,,,,image_review,False,공식 상세 이미지 2장과 센시티브케어 공통 안내 이미지를 확인했으나 제품별 등록성분량 표를 찾지 못했습니다.
+naturalcore_1167,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/sc_gt_2_240522.jpg,"거위고기(26%), 감자, 쌀, 칠면조고기(10%), 가금 지방, 맥주 효모, 건조 사과, 닭간, 완두콩, 당근, 글루코사민, 뮤코다당 단백, 프리바이오틱스(MOS), 프리바이오틱스(FOS), 모하비유카, 카모마일, 각종 비타민(비타민 A, 비타민 D3, 비타민 E, 염화콜린, 비오틴, 비타민 B1, 비타민 B2, 니코틴산아미드, 판토텐산칼슘, 비타민 B6, 엽산, 비타민 B12), 미네랄(요오드, 아연, 망간, 구리, 철, 셀레늄)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_1173,__review__,https://naturalcore.co.kr/detail/dog/feed/sc_ht_261014_1.jpg | https://naturalcore.co.kr/detail/dog/feed/sc_ht_261014.jpg,,,,,image_review,False,공식 상세 이미지 2장과 센시티브케어 공통 안내 이미지를 확인했으나 제품별 등록성분량 표를 찾지 못했습니다.
+naturalcore_1173,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/sc_ht_261014.jpg,"청어(26%), 감자, 연어(18%), 완두, 가금지방, 건조 사과, 연어 오일, 맥주효모, 닭간, 완두 파우더, 당근, 글루코사민, 뮤코다당 단백, 프리바이오틱스 (MOS), 프리바이오틱스(FOS), 모하비유카, 카모마일, 각종 비타민(비타민A, 비타민D3, 비타민E, 염화콜린, 비오틴, 비타민 B1, 비타민B2, 니코틴산아미드, 판토텐산칼슘, 비타민B6, 엽산, 비타민B12), 미네랄 (요오드, 아연, 망간, 구리, 철, 셀레늄)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_1673,weight_g,2kg,2000.0,kg,,,official_html,True,
+naturalcore_1673,crude_protein,24% 이상,24.0,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_D_salmon_251027-5.jpg
+naturalcore_1673,crude_fat,12% 이상,12.0,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_D_salmon_251027-5.jpg
+naturalcore_1673,calcium,1.1% 이상,1.1,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_D_salmon_251027-5.jpg
+naturalcore_1673,phosphorus,0.9% 이상,0.9,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_D_salmon_251027-5.jpg
+naturalcore_1673,moisture,14.0% 이하,14.0,%,MAX,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_D_salmon_251027-5.jpg
+naturalcore_1673,crude_ash,9.2% 이하,9.2,%,MAX,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_D_salmon_251027-5.jpg
+naturalcore_1673,crude_fiber,3.0% 이하,3.0,%,MAX,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_D_salmon_251027-5.jpg
+naturalcore_1673,__review__,,,,,,image_review,False,라벨의 마지막 열은 조섬유로 표시되지만 단위는 320 kcal / 100 g입니다. 이 열은 RAW 대사에너지에 매핑하지 않았습니다. https://naturalcore.co.kr/detail/dog/feed/AD_D_salmon_251027-5.jpg
+naturalcore_1673,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/AD_D_salmon_251027-5.jpg,"연어분말 14.54%, 쌀(백미), 옥수수, 밀(소맥), 옥수수글루텐, 대두박, 쌀(현미), 닭기름(계유), 사탕무박(비트펄프), 유도단백질(가수분해단백질 닭), 주정박(DDGS), 해조분, 탄산칼슘, 혼합인산칼슘, 제올라이트, 기능성원료 합제(자일로올리고당, 알로에베라, 헥사메타인산염, 오메가-3 지방산(DHA+EPA), 불활성효모(맥주건조효모)), 라이신, 콜린, 메티오닌, 정제소금, 비타민제 합제(비타민A, B1, B2, B5, B6, B12, D3, E, 엽산, 나이아신, 바이오틴), 미네랄 합제(철, 구리, 망간, 아연, 아이오딘, 셀레늄), 효소제 합제(브로멜라인, 피타아제, 키시라나제), 유익균 합제(Bacillus Subtillis + Bacillus Licheniformis-(2.56 x 109CFU/g)), 타우린 *배합비 기준",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_1676,weight_g,2kg,2000.0,kg,,,official_html,True,
+naturalcore_1676,crude_protein,25.1% 이상,25.1,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_d&c_251027-5.jpg
+naturalcore_1676,crude_fat,10.5% 이상,10.5,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_d&c_251027-5.jpg
+naturalcore_1676,calcium,1.3% 이상,1.3,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_d&c_251027-5.jpg
+naturalcore_1676,phosphorus,0.9% 이상,0.9,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_d&c_251027-5.jpg
+naturalcore_1676,moisture,14.0% 이하,14.0,%,MAX,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_d&c_251027-5.jpg
+naturalcore_1676,crude_ash,8.4% 이하,8.4,%,MAX,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_d&c_251027-5.jpg
+naturalcore_1676,crude_fiber,1.9% 이하,1.9,%,MAX,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_d&c_251027-5.jpg
+naturalcore_1676,kcal_per_kg,320 kcal / 100 g,3200,kcal/100g,,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/AD_d&c_251027-5.jpg
+naturalcore_1676,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/AD_d&c_251027-5.jpg,"육분 24.87%(닭,오리), 옥수수, 쌀(백미), 옥수수글루텐, 대두박, 닭기름(계유), 쌀(현미), 주정박(DDGS) , 유도단백질(가수분해단백질 닭), 사탕무박(비트펄프), 제올라이트, 혼합인산칼슘, 정제소금, 콜린, 메티오닌, 라이신, 해조분, 비타민제 합제(비타민A, B1, B2, B5, B6, B12, D3, E, 엽산, 나이아신, 바이오틴), 미네랄 합제(철, 구리, 망간, 아연, 아이오딘, 셀레늄), 효소제 합제(브로멜라인, 피타아제, 키시라나제), 기능성원료 합제(자일로올리고당, 알로에베라, 헥사메타인산염, 오메가-3 지방산(DHA+EPA), 불활성효모(맥주건조효모)), 유익균 합제(Bacillus Subtillis + Bacillus Licheniformis-(2.56 x 109CFU/g)), 타우린 *배합비 기준",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_969,weight_g,2kg,2000.0,kg,,,official_html,True,
+naturalcore_969,crude_protein,24.0% 이상,24.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_58/1672732177294PsUwn_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A41(780).jpg
+naturalcore_969,crude_fat,12.0% 이상,12.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_58/1672732177294PsUwn_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A41(780).jpg
+naturalcore_969,calcium,0.90% 이상,0.9,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_58/1672732177294PsUwn_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A41(780).jpg
+naturalcore_969,phosphorus,0.40% 이상,0.4,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_58/1672732177294PsUwn_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A41(780).jpg
+naturalcore_969,crude_ash,9.00% 이하,9.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_58/1672732177294PsUwn_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A41(780).jpg
+naturalcore_969,crude_fiber,6.00% 이하,6.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_58/1672732177294PsUwn_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A41(780).jpg
+naturalcore_969,moisture,12.00% 이하,12.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_58/1672732177294PsUwn_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A41(780).jpg
+naturalcore_969,kcal_per_kg,"3,400 kcal/kg",3400,kcal/kg,,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_58/1672732177294PsUwn_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A41(780).jpg
+naturalcore_969,ingredients_raw,https://shop-phinf.pstatic.net/20230103_58/1672732177294PsUwn_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A41(780).jpg,"가수분해 닭살코기, 고구마, 감자, 통 아마씨, 닭기름, 생선오일, 가수분해 연어, 유카시디게라 추출물, 홍삼, 프락토올리고당, 메티오닌, 염화칼륨, 타우린, 천일염, 인산칼슘, 씨벅턴열매, 달맞이꽃씨, 당근, 고수, 시금치, 유산균, 각종 비타민(비타민 C, 비타민 E, 비타민 A ,비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_968,weight_g,2kg,2000.0,kg,,,official_html,True,
+naturalcore_968,crude_protein,24.0% 이상,24.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,crude_fat,12.0% 이상,12.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,calcium,0.90% 이상,0.9,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,phosphorus,0.40% 이상,0.4,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,omega6,2.50% 이상,2.5,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,omega3,0.60% 이상,0.6,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,crude_ash,8.00% 이하,8.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,crude_fiber,6.00% 이하,6.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,moisture,12.00% 이하,12.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,kcal_per_kg,"3,400 kcal/kg",3400,kcal/kg,,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg
+naturalcore_968,ingredients_raw,https://shop-phinf.pstatic.net/20230103_124/16727332137386FUbB_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A44(780).jpg,"가수분해 오리고기, 유기농 통보리, 유기농 현미, 유기농 녹두, 유기농 해바라기씨, 유기농 옥수수, 유기농 완두콩, 오리고기, 닭기름, 유기농 고구마, 유기농 통 아마씨, 생선오일, 사탕무 펄프, 유카시디게라 추출물, 천일염, 유기농 통귀리, 프락토 올리고당, 메티오닌, 홍삼, 씨벅턴 열매, 달맞이꽃씨, 당근, 고수, 시금치, 인산칼슘, 유산균, 각종 비타민과 미네랄",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_971,weight_g,2kg,2000.0,kg,,,official_html,True,
+naturalcore_971,crude_protein,24.0% 이상,24.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,crude_fat,12.0% 이상,12.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,calcium,0.90% 이상,0.9,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,phosphorus,0.40% 이상,0.4,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,omega6,2.00% 이상,2.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,omega3,0.80% 이상,0.8,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,crude_ash,8.00% 이하,8.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,crude_fiber,6.00% 이하,6.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,moisture,12.00% 이하,12.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,kcal_per_kg,"3,400 kcal/kg",3400,kcal/kg,,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg
+naturalcore_971,ingredients_raw,https://shop-phinf.pstatic.net/20230103_169/1672733033152b9b5C_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A43(780).jpg,"가수분해 연어살코기, 유기농 현미, 유기농 통보리, 유기농 녹두, 유기농 해바라기씨, 유기농 고구마, 유기농 완두콩, 유기농 감자, 닭기름, 유기농 통 아마씨, 생선분말, 피쉬 오일, 건조크릴, 사탕무 펄프, 유카시디게라 추출물, 천일염, 유기농 통 귀리, 프락토올리고당, 메티오닌, 홍삼, 가수분해 초록입홍합복합물(콘드로이친과 콜라겐의 원료), 씨벅턴열매, 달맞이꽃씨, 당근, 고수, 시금치, 글루코사민, 인산칼슘, 유익균 합제, 유산균 건조분말, 후코이단(미역 추출물), 각종 비타민(비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간) 유기농 원료 총 함량 70.43%",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_975,weight_g,2kg,2000.0,kg,,,official_html,True,
+naturalcore_975,crude_protein,24.0% 이상,24.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,crude_fat,12.0% 이상,12.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,calcium,0.90% 이상,0.9,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,phosphorus,0.40% 이상,0.4,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,omega6,2.50% 이상,2.5,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,omega3,0.60% 이상,0.6,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,crude_ash,8.00% 이하,8.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,crude_fiber,6.00% 이하,6.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,moisture,12.00% 이하,12.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,kcal_per_kg,"3,400 kcal/kg",3400,kcal/kg,,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg
+naturalcore_975,ingredients_raw,https://shop-phinf.pstatic.net/20230103_160/1672733481778KSK43_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A46(780).jpg,"가수분해 소고기, 유기농 통 보리, 유기농 현미, 유기농 녹두, 유기농 해바라기씨, 유기농 완두콩, 닭기름, 유기농 고구마, 유기농 통 아마씨, 참치분말, 피쉬 오일, 사탕무 펄프, 유카시디게라 추출물, 유기농 통 귀리, 천일염, 프락토올리고당, 홍삼, 메티오닌, 가수분해 초록입홍합복합물(콘드로이친과 콜라겐의 원료), 씨벅턴열매, 달맞이꽃씨, 당근, 고수, 시금치, 글루코사민, 유익균 합제, 인산칼슘, 각종 비타민(비타민 C, 비타민 E, 비타민 A , 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간) 유기농 원료 총 함량 71.58%",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_977,weight_g,2kg,2000.0,kg,,,official_html,True,
+naturalcore_977,crude_protein,24.0% 이상,24.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,crude_fat,12.0% 이상,12.0,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,calcium,0.90% 이상,0.9,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,phosphorus,0.40% 이상,0.4,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,omega6,2.50% 이상,2.5,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,omega3,0.60% 이상,0.6,%,MIN,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,crude_ash,8.00% 이하,8.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,crude_fiber,6.00% 이하,6.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,moisture,12.00% 이하,12.0,%,MAX,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,kcal_per_kg,"3,400 kcal/kg",3400,kcal/kg,,Unknown,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,life_stage,all,all,,,,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,sizes_raw,"2kg, 7kg","2kg, 7kg",,,,image_review,True,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg
+naturalcore_977,ingredients_raw,https://shop-phinf.pstatic.net/20230103_297/1672733339432Y1wCc_JPEG/221206-%EC%97%90%EC%BD%94%ED%94%8C%EB%9F%AC%EC%8A%A45(780).jpg,"가수분해 양고기, 유기농 통보리, 유기농 현미, 유기농 녹두, 유기농 해바라기씨, 유기농 옥수수, 유기농 완두콩, 유기농 고구마, 닭기름, 유기농 통 아마씨, 닭고기, 생선오일, 건조 크릴새우, 사탕무 펄프, 유카시디게라 추출물, 천일염, 유기농 통 귀리, 프락토 올리고당, 메티오닌, 홍삼, 씨벅턴 열매, 달맞이꽃씨, 당근, 고수, 시금치, 인산칼슘, 유산균, 각종 비타민과 미네랄",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_100,crude_protein,조단백질 24.0%,24.0,%,MIN,Unknown,official_html,True,
+naturalcore_100,crude_fat,조지방 12.0%,12.0,%,MIN,Unknown,official_html,True,
+naturalcore_100,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_100,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_100,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_100,crude_ash,조회분 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_100,crude_fiber,조섬유 4.0%,4.0,%,MAX,Unknown,official_html,True,
+naturalcore_100,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/m50_250306.jpg,"뼈를 발라낸 살코기 (가수분해 닭 살코기, 가수분해 연어 살코기, 닭고기분말), 현미, 고구마, 감자, 통아마씨, 닭기름, 비트펄프, 유카시디게라 추출물, 피쉬오일, 홍삼, 천일염, 프락토 올리고당, 타우린, 씨벅턴열매, 달맞이꽃 씨, 당근, 고수, 시금치, 메티오닌, 인산칼슘, 유익균합제, 아스코르빈산 (비타민 C의 원료), 각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_1486,weight_g,2kg,2000.0,kg,,,official_html,True,
+naturalcore_1486,crude_protein,24.00% 이상,24.0,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/M50_t&s_241127.jpg
+naturalcore_1486,crude_fat,12.00% 이상,12.0,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/M50_t&s_241127.jpg
+naturalcore_1486,calcium,0.90% 이상,0.9,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/M50_t&s_241127.jpg
+naturalcore_1486,phosphorus,0.70% 이상,0.7,%,MIN,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/M50_t&s_241127.jpg
+naturalcore_1486,moisture,12.00% 이하,12.0,%,MAX,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/M50_t&s_241127.jpg
+naturalcore_1486,crude_ash,9.00% 이하,9.0,%,MAX,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/M50_t&s_241127.jpg
+naturalcore_1486,crude_fiber,6.00% 이하,6.0,%,MAX,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/M50_t&s_241127.jpg
+naturalcore_1486,kcal_per_kg,"3,500 kcal/kg",3500,kcal/kg,,Unknown,image_review,True,https://naturalcore.co.kr/detail/dog/feed/M50_t&s_241127.jpg
+naturalcore_1486,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/M50_t&s_241127.jpg,"가수분해 칠면조, 현미, 보리, 귀리, 아마인, 닭기름, 녹두, 해바라기씨, 가수분해연어, 피쉬오일, 유카추출물, 인산 칼슘, 천일염, 타우린, DL-메티오닌, 프락토 올리고당, 홍삼, 씨벅턴열매, 달맞이꽃씨, 당근, 유익균합제, 각종 비타민(비타민C, 비타민E, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산, 판토텐산, 나이아신, 콜린)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간, 칼륨)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_101,crude_protein,조단백질 23.0%,23.0,%,MIN,Unknown,official_html,True,
+naturalcore_101,crude_fat,조지방 12.0%,12.0,%,MIN,Unknown,official_html,True,
+naturalcore_101,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_101,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_101,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_101,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_101,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_101,weight_g,7.2kg,7200.0,kg,,,official_html,True,
+naturalcore_101,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/bene_m32_221007.jpg,"뼈를 발라낸 살코기 (가수분해 오리 살코기, 닭 살코기 분말), 현미, 고구마, 감자, 닭기름, 비트펄프, 통아마씨, 유카시디게라 추출물, 생선오일, 홍삼, 천일염, 프락토 올리고당, 타우린, 씨벅턴열매, 달맞이꽃 씨, 당근, 고수, 시금치, 메티오닌, 인산 칼슘, 유산균, 각종 비타민 (비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신) 과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간)",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_105,crude_protein,조단백질 23.0%,23.0,%,MIN,Unknown,official_html,True,
+naturalcore_105,crude_fat,조지방 10.0%,10.0,%,MIN,Unknown,official_html,True,
+naturalcore_105,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,official_html,True,
+naturalcore_105,phosphorus,인 0.4%,0.4,%,MIN,Unknown,official_html,True,
+naturalcore_105,moisture,수분 12.0%,12.0,%,MAX,Unknown,official_html,True,
+naturalcore_105,crude_ash,조회분 8.0%,8.0,%,MAX,Unknown,official_html,True,
+naturalcore_105,crude_fiber,조섬유 6.0%,6.0,%,MAX,Unknown,official_html,True,
+naturalcore_105,weight_g,6kg,6000.0,kg,,,official_html,True,
+naturalcore_105,ingredients_raw,https://naturalcore.co.kr/detail/dog/feed/herb_2.jpg,"가수분해 연어고기, 현미, 통보리, 녹두, 해바라기씨, 고구마, 완두콩, 감자, 닭기름, 통 아마씨, 생선분말, 생선오일, 건조크릴, 사탕무 펄프, 유카시디게라 추출물, 천일염, 통 귀리, 프락토 올리고당, 메티오닌, 홍삼, 씨벅턴 열매, 달맞이꽃 씨, 당근, 고수, 시금치, 인산칼슘, 유산균, 각종 비타민과 미네랄",,,,image_review,True,공식 라벨 수동 대조 원문
+naturalcore_93,__error__,,,,,,image_review,False,에코밸류 S3 살몬 공식 HTML과 상세 이미지 전체에서 완전한 원재료 표시를 확인하지 못했습니다. 상품 소개의 일부 재료를 전체 원재료로 저장하지 않았습니다.
+naturalcore_1590,__excluded__,https://naturalcore.co.kr/product/유기농-에코사료-3종-샘플러/1590/category/29/display/1/,,,,,catalog_scope,True,sample
+naturalcore_784,__excluded__,https://naturalcore.co.kr/product/베스트-사료-샘플러-작은입자-800g/784/category/29/display/1/,,,,,catalog_scope,True,sample
+naturalcore_787,__excluded__,https://naturalcore.co.kr/product/베스트-알러지-사료-샘플러-작은입자-800g/787/category/29/display/1/,,,,,catalog_scope,True,sample
+naturalcore_1197,__excluded__,https://naturalcore.co.kr/product/센시티브케어-사료-샘플러-작은입자-1kg/1197/category/29/display/1/,,,,,catalog_scope,True,sample
+naturalcore_1793,__excluded__,https://naturalcore.co.kr/product/샘플-푸치앤머트-퍼피사료-35g-3개입/1793/category/29/display/1/,,,,,catalog_scope,True,sample
+naturalcore_1796,__excluded__,https://naturalcore.co.kr/product/샘플-푸치앤머트-시니어사료-35g-3개입/1796/category/29/display/1/,,,,,catalog_scope,True,sample
+naturalcore_1797,__excluded__,https://naturalcore.co.kr/product/샘플-푸치앤머트-스몰독어덜트사료-35g-3개입/1797/category/29/display/1/,,,,,catalog_scope,True,sample
+naturalcore_532,__excluded__,https://naturalcore.co.kr/product/강아지-주식-치킨캔-80g/532/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1377,__excluded__,https://naturalcore.co.kr/product/강아지-주식-파테캔-치킨-램-85g/1377/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1378,__excluded__,https://naturalcore.co.kr/product/강아지-주식-파테캔-치킨-비프-85g/1378/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1379,__excluded__,https://naturalcore.co.kr/product/강아지-주식-파테캔-치킨-칠면조-85g/1379/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1032,__excluded__,https://naturalcore.co.kr/product/마이스튜치킨-소간야채-70g/1032/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1033,__excluded__,https://naturalcore.co.kr/product/마이스튜치킨-연어야채-70g/1033/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1034,__excluded__,https://naturalcore.co.kr/product/마이스튜치킨-오리야채-70g/1034/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1607,__excluded__,https://naturalcore.co.kr/product/쁘띠키친-닭고기-야채-85g/1607/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1608,__excluded__,https://naturalcore.co.kr/product/쁘띠키친-소고기-야채-85g/1608/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1609,__excluded__,https://naturalcore.co.kr/product/쁘띠키친-까르보나라-85g/1609/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1610,__excluded__,https://naturalcore.co.kr/product/쁘띠키친-파에야-85g/1610/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1263,__excluded__,https://naturalcore.co.kr/product/주식-베지캔-피모-75g/1263/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1264,__excluded__,https://naturalcore.co.kr/product/주식-베지캔-소화-75g/1264/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1447,__excluded__,https://naturalcore.co.kr/product/소프트델리-치킨고구마-900g/1447/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1448,__excluded__,https://naturalcore.co.kr/product/소프트델리-치킨야채-900g/1448/category/29/display/1/,,,,,catalog_scope,True,wet
+naturalcore_1110,__excluded__,https://naturalcore.co.kr/product/강아지-주식-치킨캔-80g-1박스/1110/category/29/display/1/,,,,,catalog_scope,True,bundle
+naturalcore_1454,__excluded__,https://naturalcore.co.kr/product/푸치앤머트-퍼피사료-15kg/1454/category/29/display/1/,,,,,catalog_scope,True,other_brand
+naturalcore_1455,__excluded__,https://naturalcore.co.kr/product/푸치앤머트-스몰독어덜트-사료-15kg/1455/category/29/display/1/,,,,,catalog_scope,True,other_brand
+naturalcore_1456,__excluded__,https://naturalcore.co.kr/product/푸치앤머트-시니어-사료-15kg/1456/category/29/display/1/,,,,,catalog_scope,True,other_brand
+naturalcore_1457,__excluded__,https://naturalcore.co.kr/product/푸치앤머트-다이제스천소화-사료-2kg/1457/category/29/display/1/,,,,,catalog_scope,True,other_brand
+naturalcore_1458,__excluded__,https://naturalcore.co.kr/product/푸치앤머트-스킨앤코트피모-사료-2kg/1458/category/29/display/1/,,,,,catalog_scope,True,other_brand
+naturalcore_1459,__excluded__,https://naturalcore.co.kr/product/푸치앤머트-슬렌더체중조절-사료-2kg/1459/category/29/display/1/,,,,,catalog_scope,True,other_brand
+naturalcore_1758,__excluded__,https://naturalcore.co.kr/product/요세라-바바로-포스-18kg/1758/category/29/display/1/,,,,,catalog_scope,True,other_brand
+naturalcore_1759,__excluded__,https://naturalcore.co.kr/product/요세라-바바로-워크-18kg/1759/category/29/display/1/,,,,,catalog_scope,True,other_brand
+naturalcore_1912,__duplicate__,https://naturalcore.co.kr/product/에코플러스3-큰입자-유기농-70-연어-2kg/1912/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 971; 이 변형 상세 라벨 미검증
+naturalcore_1911,__duplicate__,https://naturalcore.co.kr/product/에코플러스3-큰입자-유기농-70-연어-7kg/1911/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 971; 이 변형 상세 라벨 미검증
+naturalcore_970,__duplicate__,https://naturalcore.co.kr/product/에코플러스3-유기농-70-연어-7kg/970/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 971; 이 변형 상세 라벨 미검증
+naturalcore_1914,__duplicate__,https://naturalcore.co.kr/product/에코플러스6-큰입자-유기농-70-소-2kg/1914/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 975; 이 변형 상세 라벨 미검증
+naturalcore_1913,__duplicate__,https://naturalcore.co.kr/product/에코플러스6-큰입자-유기농-70-소-7kg/1913/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 975; 이 변형 상세 라벨 미검증
+naturalcore_974,__duplicate__,https://naturalcore.co.kr/product/에코플러스6-유기농-70-소-7kg/974/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 975; 이 변형 상세 라벨 미검증
+naturalcore_1918,__duplicate__,https://naturalcore.co.kr/product/에코플러스5-큰입자-유기농-70-양-2kg/1918/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 977; 이 변형 상세 라벨 미검증
+naturalcore_1920,__duplicate__,https://naturalcore.co.kr/product/에코플러스5-큰입자-유기농-70-양-7kg/1920/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 977; 이 변형 상세 라벨 미검증
+naturalcore_976,__duplicate__,https://naturalcore.co.kr/product/에코플러스5-유기농-70-양-7kg/976/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 977; 이 변형 상세 라벨 미검증
+naturalcore_1919,__duplicate__,https://naturalcore.co.kr/product/에코플러스4-큰입자-유기농-70-오리-2kg/1919/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 968; 이 변형 상세 라벨 미검증
+naturalcore_1672,__duplicate__,https://naturalcore.co.kr/product/어드밴티지-살몬-6kg/1672/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 1673; 이 변형 상세 라벨 미검증
+naturalcore_1921,__duplicate__,https://naturalcore.co.kr/product/어드밴티지-살몬-브리더-9kg/1921/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 1673; 이 변형 상세 라벨 미검증
+naturalcore_1916,__duplicate__,https://naturalcore.co.kr/product/에코플러스1-큰입자-그레인프리-치킨연어-7kg/1916/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 969; 이 변형 상세 라벨 미검증
+naturalcore_972,__duplicate__,https://naturalcore.co.kr/product/에코플러스1-그레인프리-치킨연어-7kg/972/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 969; 이 변형 상세 라벨 미검증
+naturalcore_1915,__duplicate__,https://naturalcore.co.kr/product/에코플러스1-큰입자-그레인프리-치킨연어-2kg/1915/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 969; 이 변형 상세 라벨 미검증
+naturalcore_1922,__duplicate__,https://naturalcore.co.kr/product/어드밴티지-덕-앤-치킨-브리더-9kg/1922/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 1676; 이 변형 상세 라벨 미검증
+naturalcore_1675,__duplicate__,https://naturalcore.co.kr/product/어드밴티지-덕-앤-치킨-6kg/1675/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 1676; 이 변형 상세 라벨 미검증
+naturalcore_1488,__duplicate__,https://naturalcore.co.kr/product/강아지-베네-m50-칠면조연어-10kg/1488/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 1486; 이 변형 상세 라벨 미검증
+naturalcore_1487,__duplicate__,https://naturalcore.co.kr/product/강아지-베네-m50-칠면조연어-5kg/1487/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 1486; 이 변형 상세 라벨 미검증
+naturalcore_1831,__duplicate__,https://naturalcore.co.kr/product/강아지-베네-m50-치킨연어-작은입자-10kg/1831/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 100; 이 변형 상세 라벨 미검증
+naturalcore_1832,__duplicate__,https://naturalcore.co.kr/product/강아지-베네-m50-치킨연어-큰입자-10kg/1832/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 100; 이 변형 상세 라벨 미검증
+naturalcore_1823,__duplicate__,https://naturalcore.co.kr/product/에코1-램-작은입자-10kg/1823/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 15; 이 변형 상세 라벨 미검증
+naturalcore_1824,__duplicate__,https://naturalcore.co.kr/product/에코1-램-큰입자-10kg/1824/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 15; 이 변형 상세 라벨 미검증
+naturalcore_1825,__duplicate__,https://naturalcore.co.kr/product/에코2-덕-작은입자-10kg/1825/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 21; 이 변형 상세 라벨 미검증
+naturalcore_1826,__duplicate__,https://naturalcore.co.kr/product/에코2-덕-큰입자-10kg/1826/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 21; 이 변형 상세 라벨 미검증
+naturalcore_1827,__duplicate__,https://naturalcore.co.kr/product/에코4-sd-덕-작은입자-10kg/1827/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 24; 이 변형 상세 라벨 미검증
+naturalcore_1828,__duplicate__,https://naturalcore.co.kr/product/에코6-살몬-작은입자-10kg/1828/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 27; 이 변형 상세 라벨 미검증
+naturalcore_1829,__duplicate__,https://naturalcore.co.kr/product/에코6-살몬-큰입자-10kg/1829/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 27; 이 변형 상세 라벨 미검증
+naturalcore_1830,__duplicate__,https://naturalcore.co.kr/product/에코10-베지테리안-10kg/1830/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 32; 이 변형 상세 라벨 미검증
+naturalcore_1821,__duplicate__,https://naturalcore.co.kr/product/센시티브케어-거위-칠면조-10kg/1821/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 1167; 이 변형 상세 라벨 미검증
+naturalcore_1820,__duplicate__,https://naturalcore.co.kr/product/센시티브케어-청어-연어-10kg/1820/category/29/display/1/,,,,,catalog_scope,False,공식 목록의 레시피명·용량·입자 옵션 기준 대표 1173; 이 변형 상세 라벨 미검증
+naturalcore_97,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_97,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_95,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_95,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_15,__missing__,,,,,,validation,False,"sizes_raw, weight_g, description, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_15,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_21,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_21,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_32,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_32,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_24,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_24,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_25,__missing__,,,,,,validation,False,"sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_25,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_26,__missing__,,,,,,validation,False,"sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_26,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_27,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_27,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_30,__missing__,,,,,,validation,False,"sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_30,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_31,__missing__,,,,,,validation,False,"sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_31,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_577,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_577,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_579,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_579,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_881,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_881,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_1167,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, crude_protein, crude_fat, crude_fiber, crude_ash, moisture, calcium, phosphorus, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_1167,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_1173,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, crude_protein, crude_fat, crude_fiber, crude_ash, moisture, calcium, phosphorus, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_1173,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_1673,__missing__,,,,,,validation,False,"life_stage, sizes_raw, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_1673,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_1676,__missing__,,,,,,validation,False,"life_stage, sizes_raw, description, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_1676,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_969,__missing__,,,,,,validation,False,"life_stage, sizes_raw, description, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_969,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_968,__missing__,,,,,,validation,False,"life_stage, sizes_raw, description, carbohydrate, potassium, sodium, magnesium, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_968,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_971,__missing__,,,,,,validation,False,"life_stage, sizes_raw, description, carbohydrate, potassium, sodium, magnesium, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_971,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_975,__missing__,,,,,,validation,False,"life_stage, sizes_raw, description, carbohydrate, potassium, sodium, magnesium, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_975,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_977,__missing__,,,,,,validation,False,"description, carbohydrate, potassium, sodium, magnesium, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_977,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_100,__missing__,,,,,,validation,False,"life_stage, sizes_raw, weight_g, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_100,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_1486,__missing__,,,,,,validation,False,"life_stage, sizes_raw, description, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_1486,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_101,__missing__,,,,,,validation,False,"life_stage, sizes_raw, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_101,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
+naturalcore_105,__missing__,,,,,,validation,False,"life_stage, sizes_raw, description, kcal_per_kg, carbohydrate, potassium, sodium, magnesium, omega3, omega6, dha, epa, vitamin_c, vitamin_e, kcal_per_cup, price, price_per_100g"
+naturalcore_105,__scope__,,,,,,offline,False,공식 라벨 및 HTML 검증. collected_at은 RAW 추출 시각.
