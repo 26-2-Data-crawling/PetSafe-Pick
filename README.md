@@ -231,6 +231,14 @@ NOW FRESH와 네츄럴코어는 사이트 약관상 이용 범위에서만 공�
 
 네츄럴코어 상세 로그에서 `__image_candidate__`를 확인할 수 있습니다. 현행 정책이 허용하는 경우 검토한 후보 URL을 `image_url`에 기록하고 `--fetch --ocr`로 실행하면 이미지 호스트 접근 규칙 확인과 파일 검증 후 로컬 이미지 캐시에 저장합니다.
 
+네츄럴코어의 사전 선별 후보를 공식 목록과 대조하고 상세 HTML을 확보하려면 다음 명령을 실행합니다. 첫 실행에서는 HTML에서 확인한 값과 이미지 후보를 기록합니다. 나머지 목록의 품목 범위, 용량별 중복 여부 및 이미지 원문을 대조한 후 최종 RAW를 확정합니다.
+
+```powershell
+$catalog = 'data/interim/part_a/naturalcore_catalog'
+python src/crawling/naturalcore_candidates.py --reviewed ../SkillBridge/src/naturalcore_target_products.csv --output "$catalog/naturalcore_reviewed_candidates.csv"
+python src/crawling/part_a_catalog.py naturalcore --manifest "$catalog/naturalcore_reviewed_candidates.csv" --fetch --output-dir $catalog
+```
+
 ### 로얄캐닌 한국 공식 사이트맵
 
 수업의 수집 허용 범위와 사이트에서 적용되는 약관을 구분합니다. [Mars 공통 약관](https://www.mars.com/legal)의 한국 상품 페이지 적용 여부는 미확인입니다. 적용되는 사이트 정책을 확인한 범위에서 아래 명령으로 사이트맵 수집을 실행할 수 있습니다. 기존 대표 RAW를 보존할 별도 출력 경로를 지정합니다.
