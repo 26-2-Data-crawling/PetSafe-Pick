@@ -1,0 +1,10 @@
+{
+  "naturalcore_1673": {"image_index": 9, "crop": [0.04, 0.025, 0.96, 0.20]},
+  "naturalcore_1676": {"image_index": 14, "crop": [0.04, 0.025, 0.96, 0.20]},
+  "naturalcore_969": {"image_index": 15, "crop": [0.03, 0.713, 0.97, 0.755]},
+  "naturalcore_968": {"image_index": 16, "crop": [0.03, 0.716, 0.97, 0.765]},
+  "naturalcore_971": {"image_index": 17, "crop": [0.03, 0.717, 0.97, 0.765]},
+  "naturalcore_975": {"image_index": 18, "crop": [0.03, 0.717, 0.97, 0.765]},
+  "naturalcore_977": {"image_index": 19, "crop": [0.03, 0.720, 0.97, 0.765]},
+  "naturalcore_1486": {"image_index": 20, "crop": [0.05, 0.854, 0.95, 0.888]}
+}

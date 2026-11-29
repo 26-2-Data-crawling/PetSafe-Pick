@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from PIL import Image
 
 
-def download_image(url, directory):
+def download_image(url, directory, *, policies=None):
     import requests
 
     from part_a_fetch import AccessStopped, USER_AGENT, response_text
@@ -22,13 +22,20 @@ def download_image(url, directory):
     path = directory / (sha256(url.encode()).hexdigest() + ".img")
     if path.is_file():
         return path
+    policies = {} if policies is None else policies
     with requests.Session() as session:
         session.headers["User-Agent"] = USER_AGENT
-        policy = session.get(f"https://{address.netloc}/robots.txt", timeout=20, allow_redirects=False)
-        body = response_text(policy)
-        if not any(line.lstrip().lower().startswith("user-agent:") for line in body.splitlines()):
-            raise AccessStopped("이미지 호스트 robots.txt 규칙을 확인할 수 없습니다.")
-        rules, delay = parse_robots_rules(body)
+        if address.netloc not in policies:
+            policy = session.get(f"https://{address.netloc}/robots.txt", timeout=20, allow_redirects=False)
+            if policy.status_code == 404:
+                # RFC 9309 §2.3.1.3: 파일이 없는 경우 적용할 robots 규칙이 없다.
+                policies[address.netloc] = [], None
+            else:
+                body = response_text(policy)
+                if not any(line.lstrip().lower().startswith("user-agent:") for line in body.splitlines()):
+                    raise AccessStopped("이미지 호스트 robots.txt 규칙을 확인할 수 없습니다.")
+                policies[address.netloc] = parse_robots_rules(body)
+        rules, delay = policies[address.netloc]
         if not is_allowed(url, rules):
             raise AccessStopped(f"이미지 robots.txt 제한: {url}")
         sleep(max(5, delay or 0))

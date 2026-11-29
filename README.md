@@ -239,6 +239,14 @@ python src/crawling/naturalcore_candidates.py --reviewed ../SkillBridge/src/natu
 python src/crawling/part_a_catalog.py naturalcore --manifest "$catalog/naturalcore_reviewed_candidates.csv" --fetch --output-dir $catalog
 ```
 
+첨부 원본과 현재 라벨의 일치 여부는 `naturalcore_label_audit.py`로 확인합니다. 해시가 다르면 이미지의 RGB 픽셀을 비교합니다. 한 제품의 상세 이미지가 여러 장이면 첨부 원본에 해당하는 일치 행을 찾습니다. 불일치 행과 사전 원본이 없는 제품은 라벨 대조가 필요합니다.
+
+```powershell
+python src/crawling/naturalcore_label_audit.py --collection-log "$catalog/naturalcore_collection_log.csv" --original-dir ../SkillBridge/src --output "$catalog/naturalcore_label_audit.csv"
+```
+
+HTML 보증성분이 없는 제품은 위 대조 명령에 `--missing-nutrition`을 추가합니다. `naturalcore_nutrition_review.py`는 이미지 목록과 `data/reference/naturalcore_nutrition_crops.json` 좌표로 라벨 크롭 및 OCR 초안을 생성합니다. 육안 대조가 끝난 수치는 `data/reference/naturalcore_nutrition_label_review.json`에 기록하고 `--reviewed` 및 `--review-log` 옵션으로 검증 로그를 저장합니다.
+
 ### 로얄캐닌 한국 공식 사이트맵
 
 수업의 수집 허용 범위와 사이트에서 적용되는 약관을 구분합니다. [Mars 공통 약관](https://www.mars.com/legal)의 한국 상품 페이지 적용 여부는 미확인입니다. 적용되는 사이트 정책을 확인한 범위에서 아래 명령으로 사이트맵 수집을 실행할 수 있습니다. 기존 대표 RAW를 보존할 별도 출력 경로를 지정합니다.

@@ -13,6 +13,23 @@ from part_a_discovery import MANIFEST_COLUMNS, discover
 
 
 class CatalogTest(unittest.TestCase):
+    def test_naturalcore_label_match_checks_rgb_pixels(self):
+        from PIL import Image
+        from naturalcore_label_audit import compare
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            original, current = path / "original.png", path / "current.png"
+            image = Image.new("RGB", (4, 4), (240, 241, 242))
+            image.save(original)
+            current.write_bytes(original.read_bytes())
+            self.assertEqual(compare(current, original)[0], "identical_bytes")
+            image.save(current, compress_level=0)
+            self.assertEqual(compare(current, original)[0], "identical_pixels")
+            image.putpixel((0, 0), (0, 0, 0))
+            image.save(current)
+            self.assertEqual(compare(current, original)[0], "different_image")
+
     def test_nowfresh_uses_catalog_cards_and_includes_good_gravy(self):
         def card(slug, product_type="Bag"):
             return {"fields": {"slug": slug, "productType": product_type}}
