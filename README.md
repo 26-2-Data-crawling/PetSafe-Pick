@@ -181,11 +181,55 @@ streamlit run app/app.py
 
 | 문서 | 설명 |
 | --- | --- |
-| [RAW Schema](docs/raw_schema.md) | 공통 데이터 스키마 및 수집 규칙 |
+| [RAW Schema](docs/raw_schema.txt) | 공통 데이터 스키마 및 수집 규칙 |
 | [Crawling Strategy](docs/crawling_strategy.md) | 브랜드별 크롤링 전략 |
 | [Git Convention](docs/convention.md) | 브랜치 및 커밋 컨벤션 |
 
 ※ 세부 문서는 프로젝트 진행에 따라 업데이트됩니다.
+
+## A 파트 대표 제품 재현
+
+`notebooks/crawling/`의 브랜드별 노트북이나 아래 Python 스크립트를 실행합니다. Python 3.11과 기존 `paddle_ocr` 환경을 사용합니다. NOW FRESH는 BeautifulSoup, 네츄럴코어는 BeautifulSoup과 Pillow가 필요합니다.
+
+```powershell
+conda activate paddle_ocr
+$source = '../SkillBridge/src'
+$output = 'data/interim/part_a'
+python src/crawling/royalcanin.py --source-dir $source --output-dir $output
+python src/crawling/nowfresh.py --source-dir $source --output-dir $output
+python src/crawling/naturalcore.py --source-dir $source --output-dir $output
+```
+
+`--source-dir`에는 사전 테스트 노트북, 네츄럴코어 목록·후보 CSV, OCR 원본 및 크롭 이미지가 있는 디렉터리를 지정합니다. `data/reference/naturalcore_label_review.json`에는 수동 대조한 원문, 출처 이미지, 크롭 좌표 및 라벨에서 읽은 일부 값을 기록했습니다. 결과 재생성에는 기존 RAW CSV를 입력으로 사용하지 않습니다.
+
+| 브랜드 | 대표 자료 처리 |
+| --- | --- |
+| 로얄캐닌 | 저장된 국내 상세 출력에서 원재료와 등록성분 7개 추출 |
+| NOW FRESH | 미국 저장 HTML의 접힌 원재료 복원, 보증치 추출, 컵당 열량 환산 |
+| 네츄럴코어 | 목록과 후보의 상품번호 대조, 6개 크롭 재현, 저장된 OCR·HTML과 수동 라벨 대조 |
+
+스크립트는 RAW와 로그를 UTF-8-SIG CSV로 저장합니다. 기존 파일이 있으면 새 출력 폴더를 지정합니다. `collected_at`은 재실행 시각이며 원래 웹에서 수집한 시각은 확인되지 않았습니다.
+
+대표 노트북의 입력은 첨부 자료의 7종입니다. 네츄럴코어 대표 실행은 기존 OCR 출력을 읽고 크롭 좌표를 재검증합니다.
+
+### A 파트 상품 목록 일괄 처리
+
+공식 목록 HTML을 페이지별로 확보한 뒤 상세 URL 후보 CSV를 생성합니다. 목록이 여러 페이지면 입력에 모두 넣습니다.
+
+```powershell
+python src/crawling/part_a_discovery.py nowfresh catalog/page-1.html --output catalog/nowfresh.csv
+python src/crawling/part_a_catalog.py nowfresh --manifest catalog/nowfresh.csv --output-dir data/interim/part_a/catalog
+```
+
+후보 CSV에서 `kind`를 검토합니다. 반려견 건식 주식은 `dry`로, 제외 대상은 `wet`, `treat`, `prescription`, `cat`, `supplement`, `sample`, `bundle` 중 맞는 값으로 표시합니다. 용량만 다른 상품에는 동일한 `recipe_id`를 지정하고 대표 옵션을 먼저 배치합니다. `html_path`와 그 밖의 파일 경로는 CSV가 있는 폴더 기준입니다. 공식 근거가 있는 생애주기는 `life_stage`와 `life_stage_evidence`에, 네츄럴코어 가격·중량의 옵션 일치가 확인된 경우 `price_option_verified`에 `yes`를 기록합니다.
+
+NOW FRESH와 네츄럴코어는 사이트 약관상 이용 범위에서만 목록 스크립트의 `--list-url`과 상세 스크립트의 `--fetch`를 사용합니다. 목록 페이지가 여러 개면 `--list-url`을 페이지별로 지정합니다. `--fetch`는 검토한 후보 중 `html_path`가 비어 있는 상세 페이지를 요청하고 로컬 캐시에 저장합니다. 네츄럴코어에는 `--chromium` 옵션으로 Playwright Chromium을 지정할 수 있습니다. 차단 응답에서는 해당 사이트 요청을 중단합니다. 로얄캐닌에는 승인된 로컬 목록 및 상세 HTML을 제공합니다.
+
+`--cached`는 해당 URL의 로컬 HTML을 사용해 네트워크 요청 없이 RAW를 다시 생성합니다. NOW FRESH 미국 건식 목록의 Next.js 내장 상품 데이터에서 일반 건식과 Good Gravy 봉지 제품을 읽고 상품별 레시피 ID와 건식 분류를 후보에 채웁니다.
+
+네츄럴코어의 `--ocr`은 로컬 `image_path`를 읽습니다. `ingredient_crop`과 선택적인 `nutrition_crop`은 `left,top,right,bottom` 순서의 상대 좌표입니다. `ocr_lang`은 `korean` 또는 `en`을 지원합니다. OCR 결과는 로그에서 원본과 대조한 후 전사본 파일을 `ingredients_verified_path`에 지정합니다. 검증된 원재료가 없는 행은 실패 로그에 기록합니다. 이미지에서 대조한 영양성분은 `nutrition_verified_path`의 JSON 배열로 전달합니다. 예를 들어 `[{"field":"calcium","value":0.9,"original":"칼슘 0.9% 이상","unit":"%","condition":"MIN","basis":"Unknown"}]`를 사용합니다. 공식 HTML 보증치가 있으면 이를 우선합니다.
+
+네츄럴코어 상세 로그에서 `__image_candidate__`를 확인할 수 있습니다. 현행 정책이 허용하는 경우 검토한 후보 URL을 `image_url`에 기록하고 `--fetch --ocr`로 실행하면 이미지 호스트 접근 규칙 확인과 파일 검증 후 로컬 이미지 캐시에 저장합니다.
 
 ## ⚠️ 데이터 수집 및 검증 원칙
 

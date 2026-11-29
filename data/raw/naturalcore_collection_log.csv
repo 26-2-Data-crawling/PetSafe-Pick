@@ -1,0 +1,61 @@
+﻿product_id,field_name,original_value,normalized_value,original_unit,condition,nutrition_basis,extraction_method,verified,note
+naturalcore_977,ingredients_raw,,"가수분해 양고기, 유기농 통보리, 유기농 현미, 유기농 녹두, 유기농 해바라기씨, 유기농 옥수수, 유기농 완두콩, 유기농 고구마, 닭기름, 유기농 통 아마씨, 닭고기, 생선오일, 건조 크릴새우, 사탕무 펄프, 유카시디게라 추출물, 천일염, 유기농 통 귀리, 프락토 올리고당, 메티오닌, 홍삼, 씨벅턴 열매, 달맞이꽃씨, 당근, 고수, 시금치, 인산칼슘, 유산균, 각종 비타민과 미네랄",,,,image_manual,True,naturalcore_crop.jpg 원문 전사. 줄바꿈은 공백으로 결합.
+naturalcore_977,price,"21,900원",21900,KRW,,,notebook_saved_html,True,셀 61에서 2 kg 상세 상품의 당시 판매가 확인. 현재가 미확인.
+naturalcore_977,weight_g,2 kg,2000,kg,,,notebook_saved_html,True,가격과 같은 상품 옵션
+naturalcore_977,price_per_100g,21900 KRW / 2000 g,1095,KRW/100g,,,calculation,True,"21,900 ÷ 2,000 × 100"
+naturalcore_977,life_stage,,all,,,,image_manual,True,생후 2개월 이후 전연령견
+naturalcore_977,crude_protein,조단백질 24%,24.0,%,MIN,Unknown,ocr_and_image_review,True,
+naturalcore_977,crude_fat,조지방 12%,12.0,%,MIN,Unknown,ocr_and_image_review,True,
+naturalcore_977,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,ocr_and_image_review,True,
+naturalcore_977,phosphorus,인 0.4%,0.4,%,MIN,Unknown,ocr_and_image_review,True,
+naturalcore_977,crude_ash,조회분 8%,8.0,%,MAX,Unknown,ocr_and_image_review,True,
+naturalcore_977,crude_fiber,조섬유 6%,6.0,%,MAX,Unknown,ocr_and_image_review,True,
+naturalcore_977,moisture,수분 12%,12.0,%,MAX,Unknown,ocr_and_image_review,True,
+naturalcore_977,omega6,오메가6 2.5%,2.5,%,MIN,Unknown,ocr_and_image_review,True,
+naturalcore_977,omega3,오메가3 0.6%,0.6,%,MIN,Unknown,ocr_and_image_review,True,
+naturalcore_977,kcal_per_kg,3400,3400,kcal/kg,,,image_manual,True,naturalcore_crop.jpg의 급여량 표 아래에 명시.
+naturalcore_97,crude_protein,조단백질 24%,24.0,%,MIN,Unknown,notebook_saved_html,True,
+naturalcore_97,crude_fat,조지방 12%,12.0,%,MIN,Unknown,notebook_saved_html,True,
+naturalcore_97,calcium,칼슘 0.9%,0.9,%,MIN,Unknown,notebook_saved_html,True,
+naturalcore_97,phosphorus,인 0.4%,0.4,%,MIN,Unknown,notebook_saved_html,True,
+naturalcore_97,crude_ash,조회분 6%,6.0,%,MAX,Unknown,notebook_saved_html,True,
+naturalcore_97,crude_fiber,조섬유 4%,4.0,%,MAX,Unknown,notebook_saved_html,True,
+naturalcore_97,moisture,수분 12%,12.0,%,MAX,Unknown,notebook_saved_html,True,
+naturalcore_97,ingredients_raw,"뼈를 발라낸 살코기(가수분해 닭 살코기,가수분해 연어 살코기,닭고기 분말)현미,고구마,감자, 통아마씨,닭기름 비트펄프, 유카시디게라 추출물, 생선오일 홍삼 천일염, 프락로올리고당라우린씨버런열매달맞이꽃 씨당근 고수,시금치,메리오닌,인산칼습 유산균각종 비타민 (비타민C, 비타민E, 비타민A,비타민D3, 비타민 B1, 비타민 B2,비타민 B6,비타민 B12,비오린,엽산,판로텐산,나이아신과 미네람(철, 아연,구리, 셀레늄 아이오딘,망간",,,,,notebook_ocr,False,구분자/오인식 및 마지막 항목 누락. 수동 전사는 아래 원본 대조 기록 참조.
+naturalcore_15,ingredients_raw,"Hydrolyzed Lamb Meat, Organic Brown Rice, Organic Whole Barley, Organic Mung Bean, Organic Sunflower Seeds, Organic Pea, Chicken Fat, Organic Sweet Potato, Organic Whole Flax Seeds, Fish Oil, Beet Pulp, EPA-DHA, Yuccaschidigera Extract, Red Ginseng, Sun Dried Salt, Methionine, Organic Whole Oats, Fructooligosaccharide, Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin), Lactobacillus spp. Lactobacillus Dried Powder, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Glucosamine, Ascorbic Acid, Calcium Phosphate, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,,notebook_ocr,False,영문 크롭에서 OCR 쉼표 누락. 수동 전사는 아래 원본 대조 기록 참조.
+naturalcore_1486,ingredients_raw,"가수분해 칠면조,현미, 보리, 귀리,아마인,닭기름,녹두, 해바라기씨, 가수분해연어,피쉬오일,유카추출물,인산 칼슘,천일염,타우린, DL-메티오닌,프락토 올리고당, 홍삼,씨버턴열매,달맞이꽃씨,당근, 유익균합제, 각종 비타민(비타민C, 비타민E, 비타민A, 비타민D3, 비타민B1,비타민B2,비타민B6,비타민B12,비오틴,엽산,판토텐산, 나이아신, 콜린)과 미네랄(철,아연,구리,셀레늄,아이오딘, 망간, 칼륨)",,,,,notebook_ocr,False,한글 원재료 블록 OCR. 전 항목 원본 대조 미완료. 수동 전사는 아래 원본 대조 기록 참조.
+naturalcore_1167,ingredients_raw,"Goose, Potatoes, Rice, Turkey, Poultry Fat, Brewer's Yeast, Dried Apple Pulp, Hydrolysed Chicken Liver, Pea Flour, Carrots, Glucosamine, Chondroitin Sulphate, Mannan-Oligosaccharides, Fructo-Oligosaccharides, Mojave Yucca, Dried Chamomile, Vitamin A, Vitamin D3, Vitamin E, Choline Chloride, Biotin, Vitamin B1, Vitamin B2, Niacinamide, Calcium-D-Pantothenate, Vitamin B6, Folic Acid, Vitamin B12, Iodine, Zinc, Manganese, Copper, Iron, Selenium",,,,,notebook_ocr,False,영문 OCR 보정 출력. 한글 블록에 별도 비율 표기. 수동 전사는 아래 원본 대조 기록 참조.
+naturalcore_15,kcal_per_kg,3500,3500,kcal/kg,,,image_manual,True,naturalcore_test_02.jpg 권장급여량 표 아래 대사에너지.
+naturalcore_977,__scope__,,,,,,source_review,False,첨부 대표 테스트 자료에서 복원. 현재 상품 상세 및 전체 대상 검토는 미완료.
+naturalcore_97,__scope__,,,,,,source_review,False,첨부 대표 테스트 자료에서 복원. 현재 상품 상세 및 전체 대상 검토는 미완료.
+naturalcore_15,__scope__,,,,,,source_review,False,첨부 대표 테스트 자료에서 복원. 현재 상품 상세 및 전체 대상 검토는 미완료.
+naturalcore_1486,__scope__,,,,,,source_review,False,첨부 대표 테스트 자료에서 복원. 현재 상품 상세 및 전체 대상 검토는 미완료.
+naturalcore_1167,__scope__,,,,,,source_review,False,첨부 대표 테스트 자료에서 복원. 현재 상품 상세 및 전체 대상 검토는 미완료.
+naturalcore_93,__scope__,에코밸류 S3 살몬,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_95,__scope__,에코밸류 S2 램,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_21,__scope__,에코2 덕,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_32,__scope__,에코10 베지테리안,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_24,__scope__,에코4 S/D 덕,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_25,__scope__,에코5a 퍼피(양고기),,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_26,__scope__,에코5b 퍼피(살몬),,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_27,__scope__,에코6 살몬,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_30,__scope__,에코9a 시니어 덕,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_31,__scope__,에코9b 시니어 살몬,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_577,__scope__,센시티브케어 베지,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_579,__scope__,센시티브케어 밀웜,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_881,__scope__,센시티브케어 바다 물메기,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_1173,__scope__,센시티브케어 청어 & 연어,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_1673,__scope__,어드밴티지 살몬 2kg,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_1676,__scope__,어드밴티지 덕 앤 치킨 2kg,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_969,__scope__,에코플러스1 그레인프리 치킨&연어 2kg,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_968,__scope__,에코플러스4 유기농 70% 오리 2kg,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_971,__scope__,에코플러스3 유기농 70% 연어 2kg,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_975,__scope__,에코플러스6 유기농 70% 소 2kg,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_100,__scope__,강아지 베네 M50 치킨&연어,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_101,__scope__,강아지 베네 M32 7.2kg,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+naturalcore_105,__scope__,허브 2 살몬 6kg,,,,,candidate_csv,False,"후보. 상세 및 건식 주식 여부, 레시피 중복, 원재료 미검증."
+,__scope__,,,,,,policy_review,False,상품 전체 미수집. 네코몰 이용약관 제24조의 자료 재사용 범위 확인 필요. https://naturalcore.co.kr/member/agreement.html
+naturalcore_97,ingredients_raw,,"뼈를 발라낸 살코기 (가수분해 닭 살코기, 가수분해 연어 살코기, 닭고기 분말), 현미, 고구마, 감자, 통아마씨, 닭기름, 비트펄프, 유카시디게라 추출물, 생선오일, 홍삼, 천일염, 프락토올리고당, 타우린, 씨벅턴열매, 달맞이꽃 씨, 당근, 고수, 시금치, 메티오닌, 인산칼슘, 유산균, 각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간)",,,,image_manual,True,paddle_ingredient_crop_05.png 첨부 라벨 수동 전사. 줄바꿈을 공백으로 결합. 현재 판매 배합 미확인.
+naturalcore_15,ingredients_raw,,"Hydrolyzed Lamb Meat, Organic Brown Rice, Organic Whole Barley, Organic Mung Bean, Organic Sunflower Seeds, Organic Pea, Chicken Fat, Organic Sweet Potato, Organic Whole Flax Seeds, Fish Oil, Beet Pulp, EPA-DHA, Yuccaschidigera Extract, Red Ginseng, Sun Dried Salt, Methionine, Organic Whole Oats, Fructooligosaccharide, Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin), Lactobacillus spp., Lactobacillus Dried Powder, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Glucosamine, Ascorbic Acid, Calcium Phosphate, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)",,,,image_manual,True,paddle_ingredient_crop_02_en_v2.png 첨부 라벨 수동 전사. 줄바꿈을 공백으로 결합. 현재 판매 배합 미확인.
+naturalcore_1486,ingredients_raw,,"가수분해 칠면조, 현미, 보리, 귀리, 아마인, 닭기름, 녹두, 해바라기씨, 가수분해연어, 피쉬오일, 유카추출물, 인산 칼슘, 천일염, 타우린, DL-메티오닌, 프락토 올리고당, 홍삼, 씨벅턴열매, 달맞이꽃씨, 당근, 유익균합제, 각종 비타민(비타민C, 비타민E, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산, 판토텐산, 나이아신, 콜린)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간, 칼륨)",,,,image_manual,True,paddle_ingredient_crop_03.png 첨부 라벨 수동 전사. 줄바꿈을 공백으로 결합. 현재 판매 배합 미확인.
+naturalcore_1167,ingredients_raw,,"거위고기(26%), 감자, 쌀, 칠면조고기(10%), 가금 지방, 맥주 효모, 건조 사과, 닭간, 완두콩, 당근, 글루코사민, 뮤코다당 단백, 프리바이오틱스(MOS), 프리바이오틱스(FOS), 모하비유카, 카모마일, 각종 비타민(비타민 A, 비타민 D3, 비타민 E, 염화콜린, 비오틴, 비타민 B1, 비타민 B2, 니코틴산아미드, 판토텐산칼슘, 비타민 B6, 엽산, 비타민 B12), 미네랄(요오드, 아연, 망간, 구리, 철, 셀레늄)",,,,image_manual,True,naturalcore_test_04.jpg 첨부 라벨 수동 전사. 줄바꿈을 공백으로 결합. 현재 판매 배합 미확인.

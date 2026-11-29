@@ -1,0 +1,12 @@
+﻿product_id,field_name,original_value,normalized_value,original_unit,condition,nutrition_basis,extraction_method,verified,note
+royalcanin_3001,ingredients_raw,,"육분(닭, 오리), 밀가루, 옥수수, 동물성 유지(닭, 오리), 옥수수가루, 보리, 밀, 유도 단백질(닭, 칠면조, 어류), 밀 글루텐, 옥수수 글루텐, 사탕무박, 양조효모, 대두유, 비타민제 합제, 정제소금, 탄산칼슘, 혼합광물질류 합제, 제일인산칼슘, 프락토올리고당, 어유, 염화콜린, 폴리인산나트륨, 소르빈산칼륨, 염화칼륨, DL-메티오닌, 비타민 E, 해조유(EPA+DHA의 원료), 비타민 C, 식물성 유지, 로즈마리 추출물.",,,,notebook_saved_html,True,첨부 사이트테스트.ipynb 셀 2–4 출력 대조. 최신 공식 상세 미확인.
+royalcanin_3001,life_stage,,adult,,,,product_name,True,공식 제품명 어덜트
+royalcanin_3001,kcal_per_kg,,,,,,notebook_saved_html,False,저장된 등록성분에 대사에너지 없음.
+royalcanin_3001,crude_protein,조단백 25.0%,25.0,%,MIN,Unknown,notebook_saved_html,True,
+royalcanin_3001,crude_fat,조지방 14.0%,14.0,%,MIN,Unknown,notebook_saved_html,True,
+royalcanin_3001,calcium,칼슘 0.96%,0.96,%,MIN,Unknown,notebook_saved_html,True,
+royalcanin_3001,phosphorus,인 0.72%,0.72,%,MIN,Unknown,notebook_saved_html,True,
+royalcanin_3001,crude_fiber,조섬유 2.4%,2.4,%,MAX,Unknown,notebook_saved_html,True,
+royalcanin_3001,crude_ash,조회분 7.0%,7.0,%,MAX,Unknown,notebook_saved_html,True,
+royalcanin_3001,moisture,수분 10.5%,10.5,%,MAX,Unknown,notebook_saved_html,True,
+royalcanin_3001,__scope__,,,,,,source_review,False,대표 1종. Mars 이용약관 §5 자동 접근 제한. 전체 목록과 최신 상세 미수집. https://www.mars.com/legal

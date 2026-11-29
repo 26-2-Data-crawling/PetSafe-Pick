@@ -1,0 +1,109 @@
+{
+  "977": {
+    "ocr_cell": 8,
+    "label": "naturalcore_crop.jpg",
+    "label_fields": {
+      "life_stage": "all",
+      "sizes_raw": "2kg, 7kg",
+      "kcal_per_kg": 3400
+    },
+    "crops": [
+      [
+        "naturalcore_test.jpg",
+        "paddle_ingredient_crop.png",
+        [
+          0,
+          0.69,
+          1,
+          0.72
+        ]
+      ],
+      [
+        "naturalcore_auto_test_01.jpg",
+        "naturalcore_nutrition_01.png",
+        [
+          0,
+          0.72,
+          1,
+          0.745
+        ]
+      ]
+    ],
+    "ingredients_raw": "가수분해 양고기, 유기농 통보리, 유기농 현미, 유기농 녹두, 유기농 해바라기씨, 유기농 옥수수, 유기농 완두콩, 유기농 고구마, 닭기름, 유기농 통 아마씨, 닭고기, 생선오일, 건조 크릴새우, 사탕무 펄프, 유카시디게라 추출물, 천일염, 유기농 통 귀리, 프락토 올리고당, 메티오닌, 홍삼, 씨벅턴 열매, 달맞이꽃씨, 당근, 고수, 시금치, 인산칼슘, 유산균, 각종 비타민과 미네랄"
+  },
+  "97": {
+    "ocr_cell": 95,
+    "label": "paddle_ingredient_crop_05.png",
+    "label_fields": {},
+    "crops": [
+      [
+        "naturalcore_auto_test_05.jpg",
+        "paddle_ingredient_crop_05.png",
+        [
+          0.52,
+          0.91,
+          0.9,
+          0.952
+        ]
+      ]
+    ],
+    "ingredients_raw": "뼈를 발라낸 살코기 (가수분해 닭 살코기, 가수분해 연어 살코기, 닭고기 분말), 현미, 고구마, 감자, 통아마씨, 닭기름, 비트펄프, 유카시디게라 추출물, 생선오일, 홍삼, 천일염, 프락토올리고당, 타우린, 씨벅턴열매, 달맞이꽃 씨, 당근, 고수, 시금치, 메티오닌, 인산칼슘, 유산균, 각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간)"
+  },
+  "15": {
+    "ocr_cell": 23,
+    "label": "paddle_ingredient_crop_02_en_v2.png",
+    "label_fields": {
+      "life_stage": "all",
+      "kcal_per_kg": 3500
+    },
+    "crops": [
+      [
+        "naturalcore_test_02.jpg",
+        "paddle_ingredient_crop_02_en_v2.png",
+        [
+          0.42,
+          0.905,
+          0.97,
+          0.945
+        ]
+      ]
+    ],
+    "ingredients_raw": "Hydrolyzed Lamb Meat, Organic Brown Rice, Organic Whole Barley, Organic Mung Bean, Organic Sunflower Seeds, Organic Pea, Chicken Fat, Organic Sweet Potato, Organic Whole Flax Seeds, Fish Oil, Beet Pulp, EPA-DHA, Yuccaschidigera Extract, Red Ginseng, Sun Dried Salt, Methionine, Organic Whole Oats, Fructooligosaccharide, Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin), Lactobacillus spp., Lactobacillus Dried Powder, Sea Buckthorn Fruits, Evening Primrose seeds, Carrot, Coriander, Spinach, Glucosamine, Ascorbic Acid, Calcium Phosphate, Vitamin C, Vitamin E, Vitamin A, Vitamin D3, Vitamin B1, Vitamin B2, Vitamin B6, Vitamin B12, Biotin, Pantothenic Acid, Folic Acid, Nicotinic Acid, Fe (iron), Cu (copper), Zn (zinc), Se (selenium), Mn (manganese), I (iodine)"
+  },
+  "1486": {
+    "ocr_cell": 31,
+    "label": "paddle_ingredient_crop_03.png",
+    "label_fields": {},
+    "crops": [
+      [
+        "naturalcore_test_03.jpg",
+        "paddle_ingredient_crop_03.png",
+        [
+          0,
+          0.91,
+          1,
+          0.95
+        ]
+      ]
+    ],
+    "ingredients_raw": "가수분해 칠면조, 현미, 보리, 귀리, 아마인, 닭기름, 녹두, 해바라기씨, 가수분해연어, 피쉬오일, 유카추출물, 인산 칼슘, 천일염, 타우린, DL-메티오닌, 프락토 올리고당, 홍삼, 씨벅턴열매, 달맞이꽃씨, 당근, 유익균합제, 각종 비타민(비타민C, 비타민E, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산, 판토텐산, 나이아신, 콜린)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간, 칼륨)"
+  },
+  "1167": {
+    "ocr_cell": 40,
+    "label": "naturalcore_test_04.jpg",
+    "label_fields": {},
+    "crops": [
+      [
+        "naturalcore_test_04.jpg",
+        "paddle_ingredient_crop_04_en.png",
+        [
+          0.06,
+          0.895,
+          0.94,
+          0.933
+        ]
+      ]
+    ],
+    "ingredients_raw": "거위고기(26%), 감자, 쌀, 칠면조고기(10%), 가금 지방, 맥주 효모, 건조 사과, 닭간, 완두콩, 당근, 글루코사민, 뮤코다당 단백, 프리바이오틱스(MOS), 프리바이오틱스(FOS), 모하비유카, 카모마일, 각종 비타민(비타민 A, 비타민 D3, 비타민 E, 염화콜린, 비오틴, 비타민 B1, 비타민 B2, 니코틴산아미드, 판토텐산칼슘, 비타민 B6, 엽산, 비타민 B12), 미네랄(요오드, 아연, 망간, 구리, 철, 셀레늄)"
+  }
+}
