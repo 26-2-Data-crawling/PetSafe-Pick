@@ -106,12 +106,25 @@ def nowfresh(soup, row, logs):
 
 def royalcanin(soup, row, logs):
     text = soup.get_text(" ", strip=True)
-    ingredients = re.search(r"사용한 원료의 명칭\s*[:：]?\s*(.*?)\s*등록성분량", text)
+    ingredients = re.search(
+        r"사용한 원료의 명칭\s*[:：]?\s*(.*?)\s*(?=※|등록\s*성분량|ADDITIVES\s*\(|"
+        r"ANALYTICAL CONSTITUENTS|급여\s*가이드|FEEDING INSTRUCTIONS|$)", text, re.S | re.I
+    )
     if ingredients:
         row["ingredients_raw"] = ingredients[1].strip()
-    section = re.search(r"등록성분량\s*(.*?)(?=※|급여\s*가이드|$)", text)
+    section = re.search(r"등록\s*성분량\s*(.*?)(?=※|급여\s*가이드|$)", text, re.S)
     if section:
         korean_percentages(row, logs, section[1], "official_html")
+    elif analytical := re.search(
+        r"ANALYTICAL CONSTITUENTS\s*:\s*(.*?)(?=FEEDING INSTRUCTIONS|급여\s*가이드|$)", text, re.S | re.I
+    ):
+        fields = {"crude ash": "crude_ash", "crude fibre": "crude_fiber",
+                  "crude fibres": "crude_fiber", "crude fiber": "crude_fiber",
+                  "crude fibers": "crude_fiber", "crude protein": "crude_protein",
+                  "crude fat": "crude_fat", "moisture": "moisture"}
+        labels = "|".join([*sorted(fields, key=len, reverse=True), "protein", "fat content"])
+        for label, value in re.findall(rf"\b({labels})\s*:\s*(\d+(?:\.\d+)?)\s*%", analytical[1], re.I):
+            percent(row, logs, fields.get(label.lower()), label, value, "", "official_html")
 
 
 def naturalcore(soup, row, logs):
@@ -189,8 +202,8 @@ def reviewed_nutrition(path, row, logs):
                condition=condition, basis=item.get("basis") or "Unknown", note=path.name)
 
 
-def parse_item(brand, item, directory, logs, ocr=None, fetch=None, *, cached=False):
-    validate_url(brand, item["url"])
+def parse_item(brand, item, directory, logs, ocr=None, fetch=None, *, cached=False, nowfresh_locale="en-us"):
+    validate_url(brand, item["url"], nowfresh_locale=nowfresh_locale)
     if item["html_path"]:
         html = local_file(directory, item["html_path"]).read_text(encoding="utf-8-sig")
     else:
@@ -253,7 +266,7 @@ def parse_item(brand, item, directory, logs, ocr=None, fetch=None, *, cached=Fal
     return row
 
 
-def collect(brand, manifest, ocr=None, fetch=None, *, cached=False):
+def collect(brand, manifest, ocr=None, fetch=None, *, cached=False, nowfresh_locale="en-us"):
     from part_a_fetch import AccessStopped
     from requests import RequestException
 
@@ -275,7 +288,8 @@ def collect(brand, manifest, ocr=None, fetch=None, *, cached=False):
             continue
         fields = []
         try:
-            row = parse_item(brand, item, manifest.parent.resolve(), fields, ocr, fetch, cached=cached)
+            row = parse_item(brand, item, manifest.parent.resolve(), fields, ocr, fetch,
+                             cached=cached, nowfresh_locale=nowfresh_locale)
         except AccessStopped as error:
             record(key, logs, "__error__", item["url"], "catalog", verified=False, note=str(error))
             break
@@ -299,6 +313,7 @@ def main():
     source_mode.add_argument("--fetch", action="store_true", help="검토한 목록의 누락 HTML을 공식 사이트에서 요청")
     source_mode.add_argument("--cached", action="store_true", help="누락 HTML을 로컬 URL 캐시에서만 읽기")
     parser.add_argument("--chromium", action="store_true", help="네츄럴코어 Playwright 요청 컨텍스트 사용")
+    parser.add_argument("--nowfresh-locale", choices=("en", "en-us"), default="en-us")
     args = parser.parse_args()
     if args.ocr and args.brand != "naturalcore":
         parser.error("--ocr는 네츄럴코어에만 적용됩니다.")
@@ -315,14 +330,16 @@ def main():
         if args.brand == "royalcanin":
             parser.error("로얄캐닌은 승인된 로컬 HTML만 처리합니다.")
         try:
-            with fetcher(args.brand, chromium=args.chromium) as fetch:
-                rows, logs = collect(args.brand, args.manifest, ocr, fetch)
+            with fetcher(args.brand, chromium=args.chromium, nowfresh_locale=args.nowfresh_locale) as fetch:
+                rows, logs = collect(args.brand, args.manifest, ocr, fetch,
+                                     nowfresh_locale=args.nowfresh_locale)
         except (RequestException, AccessStopped) as error:
             rows, logs = [], []
             record({"product_id": ""}, logs, "__error__", "", "policy_review",
                    verified=False, note=str(error))
     else:
-        rows, logs = collect(args.brand, args.manifest, ocr, cached=args.cached)
+        rows, logs = collect(args.brand, args.manifest, ocr, cached=args.cached,
+                             nowfresh_locale=args.nowfresh_locale)
     for path in save(args.brand, rows, logs, args.output_dir, allow_empty=True,
                      scope="상품 목록과 제공된 공식 상세 자료 처리"):
         print(path)

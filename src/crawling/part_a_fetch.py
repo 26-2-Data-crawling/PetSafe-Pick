@@ -26,7 +26,7 @@ def response_text(response):
 
 
 @contextmanager
-def fetcher(brand, *, chromium=False):
+def fetcher(brand, *, chromium=False, nowfresh_locale="en-us"):
     if brand == "royalcanin":
         raise AccessStopped("Mars 이용약관의 자동 접근 제한. 승인된 로컬 HTML을 사용하세요.")
     host = DOMAINS[brand]
@@ -45,7 +45,7 @@ def fetcher(brand, *, chromium=False):
             delay = max(delay, rate.seconds / rate.requests)
 
         def check(url):
-            validate_url(brand, url)
+            validate_url(brand, url, nowfresh_locale=nowfresh_locale)
             if not robots.can_fetch(USER_AGENT, url) or not is_allowed(url, rules):
                 raise AccessStopped(f"robots.txt 제한: {url}")
             sleep(delay)

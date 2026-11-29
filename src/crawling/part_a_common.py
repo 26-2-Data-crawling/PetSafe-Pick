@@ -32,9 +32,10 @@ def notebook_output(directory, filename, cell):
     ).strip()
 
 
-def validate_url(brand, address):
+def validate_url(brand, address, *, nowfresh_locale="en-us"):
     url = urlsplit(address)
-    if url.scheme != "https" or url.netloc != DOMAINS[brand] or not url.path.startswith(LOCALES[brand]):
+    prefix = f"/{nowfresh_locale}/" if brand == "nowfresh" else LOCALES[brand]
+    if url.scheme != "https" or url.netloc != DOMAINS[brand] or not url.path.startswith(prefix):
         raise ValueError("공식 도메인 또는 국가 경로가 일치하지 않습니다.")
 
 

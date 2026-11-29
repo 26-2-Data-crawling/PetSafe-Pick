@@ -18,7 +18,7 @@ MANIFEST_COLUMNS = (
 ).split()
 DETAILS = {
     "royalcanin": re.compile(r"^/kr/dogs/products/retail-products/[^/]+-(\d+)/?$"),
-    "nowfresh": re.compile(r"^/en-us/dog-food/(?:dry|good-gravy)/([^/]+)/?$"),
+    "nowfresh": re.compile(r"^/(?:en|en-us)/dog-food/(?:dry|good-gravy)/([^/]+)/?$"),
 }
 
 
@@ -34,7 +34,7 @@ def next_products(value):
             yield from next_products(child)
 
 
-def links(brand, html, base_url):
+def links(brand, html, base_url, nowfresh_locale="en-us"):
     soup = BeautifulSoup(html, "html.parser")
     if brand == "naturalcore":
         for item in soup.select('.prdList > li[id^="anchorBoxId_"]'):
@@ -47,7 +47,7 @@ def links(brand, html, base_url):
             data = json.loads(embedded.string)
             products = data.get("props", {}).get("pageProps", {}).get("pageData", {}).get("fields", {}).get("products", [])
             for item in next_products(products):
-                url = urljoin(base_url, "/en-us/" + item["slug"])
+                url = urljoin(base_url, f"/{nowfresh_locale}/" + item["slug"])
                 match = DETAILS[brand].fullmatch(urlsplit(url).path)
                 if match and item.get("productType") == "Bag":
                     yield match[1], url, {"recipe_id": match[1], "kind": "dry"}
@@ -59,21 +59,22 @@ def links(brand, html, base_url):
                 yield match[1], parsed._replace(query="", fragment="").geturl(), {}
 
 
-def discover_html(brand, pages):
+def discover_html(brand, pages, *, nowfresh_locale="en-us"):
     found = {}
     for base_url, html in pages:
-        for key, url, fields in links(brand, html, base_url):
+        for key, url, fields in links(brand, html, base_url, nowfresh_locale):
             try:
-                validate_url(brand, url)
+                validate_url(brand, url, nowfresh_locale=nowfresh_locale)
             except ValueError:
                 continue
             found.setdefault(key, {"product_no": key, "url": url}).update(fields)
     return list(found.values())
 
 
-def discover(brand, pages):
+def discover(brand, pages, *, nowfresh_locale="en-us"):
     base_url = f"https://{DOMAINS[brand]}"
-    return discover_html(brand, ((base_url, page.read_text(encoding="utf-8-sig")) for page in pages))
+    return discover_html(brand, ((base_url, page.read_text(encoding="utf-8-sig")) for page in pages),
+                         nowfresh_locale=nowfresh_locale)
 
 
 def main():
@@ -82,6 +83,7 @@ def main():
     parser.add_argument("pages", nargs="*", type=Path)
     parser.add_argument("--list-url", action="append", default=[], help="검토한 공식 목록 URL, 여러 번 지정 가능")
     parser.add_argument("--chromium", action="store_true")
+    parser.add_argument("--nowfresh-locale", choices=("en", "en-us"), default="en-us")
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     if bool(args.pages) == bool(args.list_url):
@@ -91,10 +93,11 @@ def main():
     if args.list_url:
         from part_a_fetch import fetcher
 
-        with fetcher(args.brand, chromium=args.chromium) as get:
-            rows = discover_html(args.brand, ((url, get(url)) for url in args.list_url))
+        with fetcher(args.brand, chromium=args.chromium, nowfresh_locale=args.nowfresh_locale) as get:
+            rows = discover_html(args.brand, ((url, get(url)) for url in args.list_url),
+                                 nowfresh_locale=args.nowfresh_locale)
     else:
-        rows = discover(args.brand, args.pages)
+        rows = discover(args.brand, args.pages, nowfresh_locale=args.nowfresh_locale)
     if not rows:
         parser.error("저장된 목록 HTML에서 공식 상세 링크를 찾지 못했습니다.")
     with args.output.open("x", newline="", encoding="utf-8-sig") as handle:

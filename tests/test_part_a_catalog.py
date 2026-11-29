@@ -30,8 +30,20 @@ class CatalogTest(unittest.TestCase):
             path = Path(directory) / "list.html"
             path.write_text(f'<script id="__NEXT_DATA__">{json.dumps(page)}</script>', encoding="utf-8")
             found = discover("nowfresh", [path])
+            international = discover("nowfresh", [path], nowfresh_locale="en")
         self.assertEqual([row["product_no"] for row in found], ["adult", "beef"])
         self.assertTrue(all(row["kind"] == "dry" for row in found))
+        self.assertEqual([row["url"] for row in international], [
+            "https://nowfresh.com/en/dog-food/dry/adult",
+            "https://nowfresh.com/en/dog-food/good-gravy/beef",
+        ])
+
+    def test_nowfresh_international_rejects_us_detail(self):
+        from part_a_common import validate_url
+
+        validate_url("nowfresh", "https://nowfresh.com/en/dog-food/dry/adult", nowfresh_locale="en")
+        with self.assertRaises(ValueError):
+            validate_url("nowfresh", "https://nowfresh.com/en-us/dog-food/dry/adult", nowfresh_locale="en")
 
     def test_discovery_and_batch(self):
         with tempfile.TemporaryDirectory() as directory:
