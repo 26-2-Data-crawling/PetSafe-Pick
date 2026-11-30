@@ -91,6 +91,22 @@ ALIASES = {
     "비타민 E": ("비타민 e", "비타민e", "vitamin e"),
     "페뉴그릭추출물": ("페뉴그릭추출물", "페뉴그릭 추출물", "fenugreek extract"),
     "글리세린지방산에스테르": ("글리세린지방산에스테르", "글리세린 지방산 에스테르"),
+    "비트식이섬유": ("비트식이섬유",),
+    "가수분해 닭고기분(천연향미제)": ("가수분해닭고기분(천연향미제)",),
+    "건조 Lactobacillus acidophilus 발효물": ("dried lactobacillus acidophilus fermentation product",),
+    "완두 식이섬유": ("pea fibre",),
+    "구리": ("구리",),
+    "망간": ("망간",),
+    "밀 글루텐": ("밀 글루텐",),
+    "브로콜리": ("브로콜리", "broccoli"),
+    "셀레늄": ("셀레늄",),
+    "아연": ("아연",),
+    "요오드": ("요오드",),
+    "철": ("철",),
+    "바나나": ("bananas",),
+    "블랙베리": ("blackberries",),
+    "카놀라유(혼합 토코페롤로 보존)": ("canola oil (preserved with mixed tocopherols)",),
+    "코코넛오일(혼합 토코페롤로 보존)": ("coconut oil (preserved with mixed tocopherols)",),
 }
 # Positive declarations only. This dictionary does not infer allergic reactions.
 ALLERGENS = {
