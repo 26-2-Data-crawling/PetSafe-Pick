@@ -62,3 +62,21 @@ CSV는 UTF-8-SIG로 저장합니다. 결측 수치는 빈칸입니다.
 - 후속 원재료 검토에서 소맥피, 계육분, 가수분해 계육분, 생선기름(오메가3오일), 정제어유, 소기름, 옥수수 글루텐과 일치하는 표현을 표준화했습니다. 원료 표기에 있는 가수분해·정제 등의 가공 정보와 오메가3오일 표기는 보존합니다. 소맥피의 밀 분류를 포함해 표준화 전후 전체 제품의 명시 원료 그룹을 비교했습니다.
 - 추가로 빈도가 높은 원료 표현 중 건조 로즈마리, 블루베리 분말, 비타민 A·D3 등 명칭을 확인할 수 있는 23개 표현을 표준화했습니다. 범위가 넓은 `squash`와 출처가 불명확한 `natural flavour`는 검토 상태로 유지했습니다.
 - 재실행 검증에서 212종의 제품 ID가 고유하고, 전처리 CSV의 첫 33개 컬럼과 순서가 RAW 스키마와 일치하며, 표준화 전후 명시 원료 그룹이 동일함을 확인했습니다. 원재료 사전에는 고유 표현 943개 중 표준화 201개와 검토 742개가 있습니다. 원재료 출처 검토 109종과 원재료 결측 18종의 상태 및 영양성분 이상치 후보 11개 값의 플래그를 유지했습니다.
+
+## 영양성분 이상치 후보 원본 대조
+
+2026년 11월 30일 기준, 이상치 후보 11개 값은 힐스 한국 공식 상품 페이지 10개의 건물 기준(Dry Matter) 영양성분 표와 수집 로그에 모두 일치했습니다. 값과 단위를 유지하고 통계적으로 범위를 벗어났음을 나타내는 `statistical_outlier` 플래그를 보존했습니다. `nutrition_metadata.verified`는 기존 수집 로그의 검증 플래그이며, 이번 사후 대조 결과는 아래 표에 기록합니다.
+
+| 공식 상품 페이지 | 항목 | 대조 일치값 (Dry Matter) |
+| --- | --- | --- |
+| [adult-light-small-paws-breed](https://www.hillspet.co.kr/dog-food/science-diet-adult-light-small-paws-breed-dry) | 조섬유 | 12.2% |
+| [adult-oral-care](https://www.hillspet.co.kr/dog-food/science-diet-adult-oral-care-dry) | 조섬유 | 10.1% |
+| [adult-salmon-brown-rice](https://www.hillspet.co.kr/dog-food/science-diet-adult-salmon-brown-rice-dry) | 오메가3 | 1.25% |
+| [mature-adult-large-breed](https://www.hillspet.co.kr/dog-food/science-diet-mature-adult-large-breed-dry) | 조단백 | 18.7% |
+| [mature-adult-small-bites](https://www.hillspet.co.kr/dog-food/science-diet-mature-adult-small-bites-dry) | 조단백 | 19% |
+| [oral-adult-oral-care-small-mini](https://www.hillspet.co.kr/dog-food/science-diet-oral-adult-oral-care-small-mini-dry) | 조섬유 | 10.0% |
+| [puppy-sensitive-stomach-skin-salmon-brown-rice](https://www.hillspet.co.kr/dog-food/science-diet-puppy-sensitive-stomach-skin-salmon-brown-rice-dry) | 조단백 | 30.7% |
+| [puppy-small-bites](https://www.hillspet.co.kr/dog-food/science-diet-puppy-small-bites-dry) | 인 | 1.26% |
+| [puppy-small-paws-breed](https://www.hillspet.co.kr/dog-food/science-diet-puppy-small-paws-breed-dry) | 인 | 1.31% |
+| [senior-11-small-paws](https://www.hillspet.co.kr/dog-food/science-diet-senior-11-small-paws-dry) | 오메가3 | 1.2% |
+| [adult-light-small-paws-breed](https://www.hillspet.co.kr/dog-food/science-diet-adult-light-small-paws-breed-dry) | 조지방 | 8.2% |
