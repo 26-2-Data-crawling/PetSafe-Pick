@@ -114,6 +114,23 @@ ALIASES = {
     "정제어유": ("정제어유",),
     "소기름": ("소기름", "beef fat"),
     "옥수수 글루텐": ("옥수수 글루텐", "corn gluten"),
+    "베타카로틴": ("베타카로틴", "beta-carotene"),
+    "토코페롤": ("토코페롤", "tocopherols"),
+    "천연 토코페롤": ("천연토코페롤",),
+    "프로테아제(단백질분해효소)": ("프로테아제(단백질분해효소)",),
+    "건조 Enterococcus faecium 발효물": ("dried enterococcus faecium fermentation product",),
+    "건조 로즈마리": ("dried rosemary",),
+    "파파야": ("papaya", "papayas"),
+    "석류": ("pomegranate",),
+    "금잔화 분말": ("금잔화 분말",),
+    "보리지유": ("보리지유", "borage oil"),
+    "젖산": ("젖산", "lactic acid"),
+    "블루베리 분말": ("블루베리분말",),
+    "토마토": ("토마토", "tomato"),
+    "비타민 A": ("비타민 a", "비타민a", "vitamin a"),
+    "비타민 D3": ("비타민 d3", "비타민d3", "vitamin d3"),
+    "옥수수가루": ("옥수수가루", "corn flour"),
+    "밀가루": ("밀가루", "wheat flour"),
 }
 # Positive declarations only. This dictionary does not infer allergic reactions.
 ALLERGENS = {
