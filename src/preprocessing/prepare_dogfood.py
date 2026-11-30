@@ -311,7 +311,27 @@ def build(root):
         if all(row[x] is not None for x in ("price", "weight_g", "price_per_100g")):
             if not math.isclose(row["price"] / row["weight_g"] * 100, row["price_per_100g"], abs_tol=.05, rel_tol=.005):
                 issues.add("price_weight_mismatch")
-        tokens, status = split_ingredients(raw["ingredients_raw"])
+        ingredients = raw["ingredients_raw"]
+        if key in {"royalcanin_1255", "royalcanin_2220", "royalcanin_2437",
+                   "royalcanin_3059", "royalcanin_3080", "royalcanin_3972"}:
+            label = "혼합광물질류 합제(폴리인산나트륨 포함(0.35%)"
+            corrected = ingredients.replace(label + ",", label + "),", 1)
+            if corrected != ingredients:
+                ingredients = corrected
+                issues.add("ingredients:bracket_corrected")
+        if key == "hills_science-diet-puppy-large-breed-dry":
+            original = (
+                "비타민제(비타민E,비타민C.DL-메티오닌, L-트레오닌,타우린, "
+                "미량광물질류합제(황산제일철, (산화아연), L-트립토판,d-토코페롤,천연향료,L-카르니틴, 베타카로틴"
+            )
+            replacement = (
+                "비타민제(비타민E, 비타민C), DL-메티오닌, L-트레오닌, 타우린, "
+                "미량광물질류합제(황산제일철, 산화아연), L-트립토판, d-토코페롤, 천연향료, L-카르니틴, 베타카로틴"
+            )
+            if ingredients and ingredients.endswith(original):
+                ingredients = ingredients.removesuffix(original) + replacement
+                issues.add("ingredients:bracket_corrected")
+        tokens, status = split_ingredients(ingredients)
         for token in tokens:
             term = ingredient_key(token)
             canonical = alias_map.get(term, "")

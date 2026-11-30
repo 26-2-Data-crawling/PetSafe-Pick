@@ -34,6 +34,22 @@ CSV는 UTF-8-SIG로 저장합니다. 결측 수치는 빈칸입니다.
 | `nutrition_metadata` | 필드별 급여 기준, MIN/MAX 조건, 원본 단위, 수집 로그 검증 플래그를 담은 JSON 객체입니다. 최종 숫자와 일치한 로그를 연결합니다. |
 | `quality_flags` | 필수값 결측, 원료·영양 기준 검토, 이상치 후보 등의 JSON 배열입니다. |
 
+## 원재료 괄호 표기 대조
+
+초기 `unbalanced_brackets` 7종의 공식 한국 상품 페이지를 대조했습니다. 로얄캐닌 6종은 사용자 결정에 따라 파싱할 때만 `0.35%)`를 `0.35%))`로 보정하고 `ingredients:bracket_corrected`를 기록합니다. `ingredients_raw`에는 수집 문구를 보존합니다.
+
+| 제품 | 확인 결과 |
+| --- | --- |
+| [미니어처 슈나우저 어덜트](https://www.royalcanin.com/kr/dogs/products/retail-products/miniature-schnauzer-adult-2220) | 공식 원료 표기에도 폴리인산나트륨 함량 뒤 혼합광물질류 합제의 닫는 괄호가 빠져 있습니다. |
+| [닥스훈트 퍼피](https://www.royalcanin.com/kr/dogs/products/retail-products/dachshund-puppy-2437) | 공식 원료 표기에도 폴리인산나트륨 함량 뒤 혼합광물질류 합제의 닫는 괄호가 빠져 있습니다. |
+| [푸들 퍼피](https://www.royalcanin.com/kr/dogs/products/retail-products/poodle-puppy-3080) | 공식 원료 표기에도 폴리인산나트륨 함량 뒤 혼합광물질류 합제의 닫는 괄호가 빠져 있습니다. |
+| [닥스훈트 어덜트](https://www.royalcanin.com/kr/dogs/products/retail-products/dachshund-adult-3059) | 공식 원료 표기에도 폴리인산나트륨 함량 뒤 혼합광물질류 합제의 닫는 괄호가 빠져 있습니다. |
+| [요크셔테리어 퍼피](https://www.royalcanin.com/kr/dogs/products/retail-products/yorkshire-terrier-puppy-3972) | 공식 원료 표기에도 폴리인산나트륨 함량 뒤 혼합광물질류 합제의 닫는 괄호가 빠져 있습니다. |
+| [포메라니안 어덜트](https://www.royalcanin.com/kr/dogs/products/retail-products/pomeranian-adult-1255) | 공식 원료 표기에도 폴리인산나트륨 함량 뒤 혼합광물질류 합제의 닫는 괄호가 빠져 있습니다. |
+| [힐스 퍼피 라지 브리드 치킨 & 현미](https://www.hillspet.co.kr/dog-food/science-diet-puppy-large-breed-dry) | 공식 페이지에서 수집 당시 원재료 전문을 재확인하지 못했습니다. 비타민제와 미량광물질류합제의 범위를 확정하려면 동일 제품의 포장 표시가 필요합니다. |
+
+힐스 1종은 사용자 지정 문구를 파싱에 적용하고 `ingredients:bracket_corrected`를 기록합니다. 비타민제는 비타민 C 뒤에서, 미량광물질류합제는 산화아연 뒤에서 닫습니다. 수집 원문은 `ingredients_raw`에 보존합니다.
+
 ## 검증 기준
 
 - 중량은 g, 영양성분 퍼센트는 0–100, 에너지는 kcal/kg 또는 kcal/cup, 가격은 KRW입니다. 원본 단위가 다를 수 있는 경우 로그의 원본 단위를 메타데이터에 보존합니다.
