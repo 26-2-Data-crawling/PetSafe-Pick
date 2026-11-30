@@ -1,0 +1,941 @@
+﻿ingredient_key,example_raw,standard_name,status,occurrences,declared_allergens
+3b406 (copper : 11mg),3b406 (Copper : 11mg),,review,2,[]
+3b406(구리: 11mg),3b406(구리: 11mg),,review,4,[]
+3b606 (zinc: 112.5 mg),3b606 (Zinc: 112.5 mg),,review,1,[]
+3b606 (zinc: 75 mg),3b606 (Zinc: 75 mg),,review,1,[]
+3b606(아연: 112.5mg),3b606(아연: 112.5mg),,review,3,[]
+3b606(아연: 75mg),3b606(아연: 75mg),,review,1,[]
+alfalfa,alfalfa,,review,8,[]
+algae (source of dha),algae (source of DHA),,review,1,[]
+althea root,althea root,,review,2,[]
+animal fats,animal fats,,review,2,[]
+apple fibre,apple fibre,,review,1,[]
+apples,apples,사과,mapped,23,[]
+ascorbic acid,Ascorbic Acid,,review,6,[]
+ascorbic acid: 0.15 mg. zootechnical additives: 4b1707 enterococcus faecium ncimb 10415 1x10^9 cfu,Ascorbic acid: 0.15 mg. Zootechnical additives: 4b1707 Enterococcus faecium NCIMB 10415 1x10^9 CFU,,review,1,[]
+bananas,bananas,,review,20,[]
+beet pulp,Beet Pulp,비트펄프,mapped,6,[]
+bifidobacterium animalis,Bifidobacterium animalis,,review,3,[]
+biotin,Biotin,,review,9,[]
+blackberries,blackberries,,review,20,[]
+blueberries,blueberries,블루베리,mapped,20,[]
+blueberry,Blueberry,블루베리,mapped,1,[]
+borage oil,borage oil (0.1%),,review,1,[]
+broccoli,broccoli,,review,20,[]
+brown rice,Brown Rice,현미,mapped,1,[]
+burdock root,burdock root,,review,9,[]
+calcium carbonate,calcium carbonate,탄산칼슘,mapped,20,[]
+calcium pantothenate,calcium pantothenate,,review,2,[]
+calcium phosphate,Calcium Phosphate,인산칼슘,mapped,9,[]
+calcium-d-pantothenate: 60 mg,Calcium-D-pantothenate: 60 mg,,review,2,[]
+canola oil,Canola Oil,카놀라유,mapped,1,[]
+canola oil (preserved with mixed tocopherols),canola oil (preserved with mixed tocopherols),,review,20,[]
+cardamom,cardamom,,review,3,[]
+carob powder,carob powder,,review,8,[]
+carrot,Carrot,당근,mapped,9,[]
+carrots,carrots,당근,mapped,20,[]
+catfish,catfish (10.5%),,review,2,"[""fish""]"
+catfish fish meal,catfish fish meal (9%),,review,1,"[""fish""]"
+catfish meal,catfish meal,,review,1,"[""fish""]"
+catfish oil,catfish oil (7%),,review,1,"[""fish""]"
+chamomile,chamomile,,review,3,[]
+cheese,Cheese,,review,3,"[""dairy""]"
+chicken,Chicken,닭고기,mapped,1,"[""chicken""]"
+chicken broth,chicken broth (4%),,review,2,"[""chicken""]"
+chicken fat,chicken fat (1%),닭기름,mapped,16,"[""chicken""]"
+chicken heart,chicken heart,,review,1,"[""chicken""]"
+chicken liver,chicken liver,닭간,mapped,1,"[""chicken""]"
+chicken meal,chicken meal,,review,3,"[""chicken""]"
+chicken meat,Chicken Meat,닭고기,mapped,1,"[""chicken""]"
+chicken meat meal,chicken meat meal (9%),,review,2,"[""chicken""]"
+chickpeas,chickpeas,병아리콩,mapped,3,[]
+choline,Choline,,review,1,[]
+choline chloride,choline chloride,염화콜린,mapped,20,[]
+chondroitin sulphate,chondroitin sulphate,,review,7,[]
+citric acid,citric acid,,review,3,[]
+citric acid (preservative),citric acid (preservative),,review,2,[]
+citric acid: 40 mg. sensory additives: rosemary extract: 80 mg. nutritional additives: choline chloride (choline): 700 mg,citric acid: 40 mg. Sensory additives: Rosemary extract: 80 mg. Nutritional additives: Choline chloride (choline): 700 mg,,review,2,[]
+cloves,cloves,,review,3,[]
+coconut oil (preserved with mixed tocopherols),coconut oil (preserved with mixed tocopherols),,review,20,[]
+collard greens,collard greens,,review,5,[]
+composition: dehydrated poultry protein,Composition: dehydrated poultry protein,,review,2,[]
+copper proteinate,copper proteinate,,review,4,[]
+coriander,Coriander,고수,mapped,9,[]
+cottage cheese,cottage cheese,,review,8,"[""dairy""]"
+cranberries,cranberries,크랜베리,mapped,20,[]
+cu (copper),Cu (copper),,review,9,[]
+cyanocobalamin (vitamin b12),cyanocobalamin (vitamin B12),,review,3,[]
+d-calcium pantothenate (vitamin b5),D-calcium pantothenate (vitamin B5),,review,3,[]
+d-토코페롤,d-토코페롤,,review,3,[]
+d-토코페롤(혼합형),d-토코페롤(혼합형),,review,14,[]
+dandelion,dandelion,,review,3,[]
+de-boned beef,de-boned beef,,review,3,"[""beef""]"
+de-boned chicken,de-boned chicken,닭고기,mapped,2,"[""chicken""]"
+de-boned duck,de-boned duck,오리고기,mapped,9,"[""duck""]"
+de-boned herring,de-boned herring,,review,2,"[""fish""]"
+de-boned lamb,de-boned lamb,,review,1,"[""lamb""]"
+de-boned pork,de-boned pork,,review,1,"[""pork""]"
+de-boned salmon,de-boned salmon,연어,mapped,14,"[""fish""]"
+de-boned trout,de-boned trout,,review,2,"[""fish""]"
+de-boned turkey,de-boned turkey,칠면조고기,mapped,9,"[""turkey""]"
+deboned chicken,Deboned chicken,,review,1,"[""chicken""]"
+deboned turkey,deboned turkey,,review,1,"[""turkey""]"
+dehydrated blue whiting,dehydrated blue whiting (4%),,review,1,[]
+dehydrated chicken,dehydrated chicken (4%),,review,6,"[""chicken""]"
+dehydrated chicken liver,dehydrated chicken liver (4%),,review,1,"[""chicken""]"
+dehydrated egg,dehydrated egg (4%),,review,1,"[""egg""]"
+dehydrated herring,dehydrated herring (4%),,review,7,"[""fish""]"
+dehydrated mackerel,dehydrated mackerel (4%),,review,6,"[""fish""]"
+dehydrated pumpkin,dehydrated pumpkin,,review,1,[]
+dehydrated sardine,dehydrated sardine (4%),,review,6,"[""fish""]"
+dehydrated turkey,dehydrated turkey (4%),,review,6,"[""turkey""]"
+dehydrated whitefish,dehydrated whitefish (4%),,review,2,[]
+dl- 메티오닌,DL- 메티오닌,,review,1,[]
+dl-alpha-tocopherol acetate,DL-alpha-tocopherol acetate,,review,2,[]
+dl-methionine,DL-methionine,DL-메티오닌,mapped,20,[]
+dl-메치오닌,DL-메치오닌,DL-메티오닌,mapped,34,[]
+dl-메티오닌,DL-메티오닌,DL-메티오닌,mapped,48,[]
+dried bifidobacterium animalis fermentation product,dried Bifidobacterium animalis fermentation product,,review,2,[]
+dried chicory root,dried chicory root,치커리 뿌리 건조물,mapped,31,[]
+dried enterococcus faecium fermentation product,dried Enterococcus faecium fermentation product,,review,20,[]
+dried kelp,dried kelp,,review,11,[]
+dried krill,Dried Krill,,review,2,"[""shellfish""]"
+dried lactobacillus acidophilus fermentation product,dried Lactobacillus acidophilus fermentation product,,review,22,[]
+dried lactobacillus casei fermentation product,dried Lactobacillus casei fermentation product,,review,2,[]
+dried rosemary,dried rosemary,,review,20,[]
+dried sea kelp,dried sea kelp,,review,3,[]
+duck cartilage,Duck Cartilage,,review,3,"[""duck""]"
+duck meat,Duck Meat,오리고기,mapped,1,"[""duck""]"
+egg powder,egg powder (2%),계란분말,mapped,1,"[""egg""]"
+eggs,eggs,달걀,mapped,2,"[""egg""]"
+epa-dha,EPA-DHA,,review,2,[]
+evening primrose seeds,Evening Primrose seeds,,review,9,[]
+fe (iron),Fe (iron),,review,9,[]
+fennel,fennel,,review,3,[]
+fenugreek seed,Fenugreek Seed,,review,1,[]
+fish oil,fish oil (4%),어유,mapped,17,"[""fish""]"
+flaxseed,flaxseed,아마씨,mapped,20,[]
+flounder,flounder (4%),,review,3,[]
+folic acid,folic acid,,review,13,[]
+folic acid: 7 mg,Folic Acid: 7 mg,,review,2,[]
+freeze-dried beef meat (natural flavour),freeze-dried beef meat (natural flavour),,review,3,"[""beef""]"
+freeze-dried chicken,freeze-dried chicken,,review,1,"[""chicken""]"
+freeze-dried cod,freeze-dried cod,,review,1,"[""fish""]"
+freeze-dried goat meat (natural flavour),freeze-dried goat meat (natural flavour),,review,3,[]
+freeze-dried lamb meat (natural flavour). dl-alpha-tocopherol acetate,freeze-dried lamb meat (natural flavour). DL-alpha-tocopherol acetate,,review,1,"[""lamb""]"
+freeze-dried lamb meat (natural flavour). sodium chloride,freeze-dried lamb meat (natural flavour). Sodium chloride,,review,2,"[""lamb""]"
+freeze-dried turkey,freeze-dried turkey,,review,1,"[""turkey""]"
+fresh beet greens,fresh beet greens,,review,9,[]
+fresh chicken,Fresh chicken (13%),닭고기,mapped,8,"[""chicken""]"
+"fresh chicken giblets (liver, heart)","fresh chicken giblets (liver, heart) (6.5%)",,review,8,"[""chicken""]"
+fresh chicken gizzard,fresh chicken gizzard (0.5%),,review,2,"[""chicken""]"
+fresh chicken heart,fresh chicken heart (0.5%),,review,2,"[""chicken""]"
+fresh chicken liver,fresh chicken liver (1%),,review,2,"[""chicken""]"
+fresh chicken meat,Fresh chicken meat (14.5%),,review,2,"[""chicken""]"
+fresh eggs,fresh eggs (4%),,review,8,"[""egg""]"
+fresh kale,fresh kale,,review,9,[]
+fresh spinach,fresh spinach,,review,9,[]
+fresh turnip greens,fresh turnip greens,,review,9,[]
+fresh whole apples,fresh whole apples,,review,9,[]
+fresh whole blueberries,fresh whole blueberries,,review,2,[]
+fresh whole butternut squash,fresh whole butternut squash,,review,9,[]
+fresh whole carrots,fresh whole carrots,,review,9,[]
+fresh whole cranberries,fresh whole cranberries,,review,2,[]
+fresh whole pears,fresh whole pears,,review,9,[]
+fresh whole pumpkin,fresh whole pumpkin,,review,9,[]
+fresh whole saskatoon berries,fresh whole saskatoon berries,,review,2,[]
+fresh whole zucchini,fresh whole zucchini,,review,9,[]
+frozen turkey meat,frozen turkey meat (10%),,review,2,"[""turkey""]"
+fructo-oligo-saccharides,fructo-oligo-saccharides,,review,1,[]
+fructo-oligo-sac­charides,fructo-oligo-sac­charides,,review,1,[]
+fructooligosaccharide,Fructooligosaccharide,프락토올리고당,mapped,9,[]
+ginger,ginger,,review,3,[]
+glucosamine,Glucosamine,글루코사민,mapped,6,[]
+glucosamine hydrochloride,glucosamine hydrochloride,,review,7,[]
+green lentils,green lentils,,review,3,[]
+green peas,green peas,완두,mapped,3,[]
+green tea extract,green tea extract,녹차추출물,mapped,9,[]
+guar gum,guar gum,,review,8,[]
+herring fish meal,herring fish meal (2.5%),,review,1,"[""fish""]"
+herring meal,herring meal,,review,3,"[""fish""]"
+herring oil,herring oil (4%),,review,1,"[""fish""]"
+hydrolysed animal proteins,hydrolysed animal proteins,,review,2,[]
+hydrolysed cartilage (source of chondroitin),hydrolysed cartilage (source of chondroitin).,,review,1,[]
+hydrolysed crustaceans (source of glucosamine),hydrolysed crustaceans (source of glucosamine),,review,1,"[""shellfish""]"
+hydrolysed yeast (source of manno-oligo-saccharides),hydrolysed yeast (source of manno-oligo-saccharides),,review,1,[]
+hydrolyzed duck meat,Hydrolyzed Duck Meat,,review,3,"[""duck""]"
+hydrolyzed green lipped mussel complex (source of collagen and chondroitin),Hydrolyzed Green Lipped Mussel Complex (source of Collagen and Chondroitin),,review,6,"[""shellfish""]"
+hydrolyzed lamb meat,Hydrolyzed Lamb Meat,,review,2,"[""lamb""]"
+hydrolyzed organic soy bean protein,Hydrolyzed Organic Soy Bean Protein,,review,1,"[""soy""]"
+hydrolyzed salmon meat,Hydrolyzed Salmon Meat,,review,3,"[""fish""]"
+i (iodine),I (iodine),,review,9,[]
+inulin,Inulin,이눌린,mapped,6,[]
+juniper berries,juniper berries,,review,5,[]
+k (potassium),K (potassium),,review,1,[]
+l- 라이신,L- 라이신,,review,1,[]
+l- 카르니틴,L- 카르니틴.,,review,1,[]
+l-carnitine,L-carnitine,L-카르니틴,mapped,18,[]
+l-lysine,L-lysine,L-라이신,mapped,20,[]
+l-라이신,L-라이신,L-라이신,mapped,45,[]
+l-메티오닌,L-메티오닌,,review,1,[]
+l-카르니틴,L-카르니틴,L-카르니틴,mapped,60,[]
+l-타이로신,L-타이로신,,review,1,[]
+l-트레오닌,L-트레오닌,,review,3,[]
+l-트립토판,L-트립토판,,review,10,[]
+l-티로신,L-티로신,,review,2,[]
+lactobacillus,Lactobacillus,,review,3,[]
+lactobacillus acidophilus,Lactobacillus acidophilus,,review,3,[]
+lactobacillus casei,Lactobacillus casei,,review,3,[]
+lactobacillus dried powder,Lactobacillus Dried Powder,,review,6,[]
+lactobacillus spp,Lactobacillus spp.,,review,6,[]
+lamb meat,Lamb Meat,양고기,mapped,1,"[""lamb""]"
+lavender,lavender,,review,9,[]
+lentil fiber,lentil fiber,,review,3,[]
+lentil fibre,lentil fibre,,review,8,[]
+lentille,Lentille,,review,1,[]
+lentils,lentils,렌틸콩,mapped,20,[]
+licorice,licorice,,review,3,[]
+mackerel fish meal,mackerel fish meal (4%),,review,1,"[""fish""]"
+mackerel meal,mackerel meal,,review,1,"[""fish""]"
+maize,maize,옥수수,mapped,2,"[""corn""]"
+maize gluten,maize gluten,,review,1,"[""corn""]"
+marigold extract (source of lutein),marigold extract (source of lutein).,,review,2,[]
+marine microalgae oil,marine microalgae oil,,review,6,[]
+marshmallow root,marshmallow root,,review,9,[]
+methionine,Methionine,메티오닌,mapped,8,[]
+milk thistle,milk thistle,,review,9,"[""dairy""]"
+millet,millet,,review,8,[]
+minerals,minerals,,review,2,[]
+"minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate)","minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate)",,review,20,[]
+mixed tocopherols (preservative),mixed tocopherols (preservative),,review,2,[]
+mn (manganese),Mn (manganese),,review,9,[]
+monocalcium phosphate,monocalcium phosphate,제일인산칼슘,mapped,19,[]
+msm,MSM,,review,1,[]
+msm (식이유황),MSM (식이유황),,review,1,[]
+mung bean,Mung Bean,,review,1,[]
+natural chicken flavor,natural chicken flavor,,review,1,"[""chicken""]"
+natural fish flavor,natural fish flavor,,review,1,"[""fish""]"
+natural flavour,natural flavour,,review,20,[]
+natural vitamin e,natural vitamin E,,review,3,[]
+new zealand green mussels,New Zealand green mussels,,review,9,"[""shellfish""]"
+nfe,NFE 36%,,review,1,[]
+niacin: 200 mg,Niacin: 200 mg,,review,2,[]
+nicotinic acid,Nicotinic Acid,,review,9,[]
+nicotinic acid (vitamin b3),nicotinic acid (vitamin B3),,review,3,[]
+oatmeal,oatmeal,,review,8,[]
+organic brown rice,Organic Brown Rice,,review,8,[]
+organic mung bean,Organic Mung Bean,,review,8,[]
+organic pea,Organic Pea,,review,8,[]
+organic potato,Organic Potato,,review,1,[]
+organic soy bean meal,Organic Soy Bean Meal,,review,1,"[""soy""]"
+organic sunflower seed,Organic Sunflower Seed,,review,2,[]
+organic sunflower seed meal,Organic Sunflower Seed Meal,,review,1,[]
+organic sunflower seeds,Organic Sunflower Seeds,,review,5,[]
+organic sweet potato,Organic Sweet Potato,,review,8,[]
+organic whole barley,Organic Whole Barley,,review,8,[]
+organic whole flax seeds,Organic Whole Flax Seeds,,review,8,[]
+organic whole millet,Organic Whole Millet,,review,2,[]
+organic whole oats,Organic Whole Oats,,review,6,[]
+pantothenic acid,Pantothenic Acid,,review,9,[]
+papayas,papayas,,review,20,[]
+parsley,parsley,,review,9,[]
+pea fiber,pea fiber,,review,1,[]
+pea fibre,pea fibre,,review,21,[]
+pea flour,pea flour,,review,13,[]
+pea starch,pea starch,완두전분,mapped,11,[]
+pears,pears,,review,3,[]
+peas,peas,완두,mapped,20,[]
+peppermint,peppermint,,review,9,[]
+pinto common beans,pinto common beans,,review,3,[]
+pollock meal,pollock meal,,review,2,"[""fish""]"
+pollock oil,pollock oil (1%),,review,5,"[""fish""]"
+pollock white fish meal,pollock white fish meal (4%),,review,1,"[""fish""]"
+pomegranate,pomegranate,,review,20,[]
+potassium chloride,potassium chloride,염화칼륨,mapped,16,[]
+potato flour,potato flour,,review,12,[]
+potatoes,potatoes,감자,mapped,20,[]
+psyllium husks and seeds,psyllium husks and seeds,,review,1,[]
+pumpkin,pumpkin,호박,mapped,23,[]
+pumpkin seeds,pumpkin seeds,,review,2,[]
+pyridoxine hydrochloride,pyridoxine hydrochloride,,review,2,[]
+pyridoxine hydrochloride (vitamin b6),pyridoxine hydrochloride (vitamin B6),,review,3,[]
+quinoa,quinoa,,review,8,[]
+rainbow trout,Rainbow trout (17.5%),,review,2,"[""fish""]"
+raw flounder,raw flounder (6%),,review,1,[]
+raw hake,raw hake (4%),,review,2,"[""fish""]"
+raw quail,raw quail (4%),,review,1,[]
+raw turkey,raw turkey (6%),칠면조고기,mapped,6,"[""turkey""]"
+raw turkey liver,raw turkey liver (1.5%),,review,6,"[""turkey""]"
+raw turkey livers,raw turkey livers (1%),,review,2,"[""turkey""]"
+raw whole hake,raw whole hake (5%),,review,7,"[""fish""]"
+raw whole herring,raw whole herring (6%),,review,6,"[""fish""]"
+raw whole mackerel,raw whole mackerel (5%),,review,2,"[""fish""]"
+raw whole pilchard,Raw whole pilchard (18%),,review,1,[]
+raw whole rockfish,raw whole rockfish (6%),,review,1,[]
+raw whole sole,raw whole sole (6%),,review,1,[]
+red ginseng,Red Ginseng,,review,8,[]
+red lentils,red lentils,,review,3,[]
+redfish,redfish,,review,1,[]
+riboflavin,riboflavin,,review,1,[]
+riboflavin (vitamin b2),riboflavin (vitamin B2),,review,3,[]
+rice,rice,쌀,mapped,2,[]
+rosehip,rosehip,,review,1,[]
+rosehips,rosehips,,review,12,[]
+rosehips additives (per kg) technological additives: tocopherol extracts from vegetable oils: 121 mg,rosehips ADDITIVES (per kg) Technological additives: Tocopherol extracts from vegetable oils: 121 mg,,review,1,[]
+rosemary extract,rosemary extract,로즈마리 추출물,mapped,5,[]
+rye,rye,,review,8,[]
+safflower oil,safflower oil,,review,1,[]
+salt,salt,소금,mapped,24,[]
+sarsaparilla root,sarsaparilla root,,review,2,[]
+se (selenium),Se (selenium),,review,9,[]
+sea buckthorn fruits,Sea Buckthorn Fruits,,review,9,[]
+shark cartilage extract,Shark Cartilage Extract,,review,3,[]
+silver hake,silver hake,,review,1,"[""fish""]"
+sodium tripolyphosphate,sodium tripolyphosphate,,review,6,[]
+sorghum,sorghum,,review,8,[]
+soya oil,soya oil,대두유,mapped,2,"[""soy""]"
+spinach,Spinach,시금치,mapped,12,[]
+squash,squash,,review,20,[]
+sun dried salt,Sun Dried Salt,천일염,mapped,9,[]
+suncured alfalfa,suncured alfalfa,,review,12,[]
+sunflower oil,sunflower oil,,review,2,[]
+sunflower seeds,sunflower seeds,,review,2,[]
+sweet potatoes,sweet potatoes,고구마,mapped,20,[]
+tapioca,tapioca,,review,3,[]
+taurine,Taurine,타우린,mapped,21,[]
+thiamine mononitrate,thiamine mononitrate,,review,2,[]
+thiamine mononitrate (vitamin b1),thiamine mononitrate (vitamin B1),,review,3,[]
+tomato,tomato,,review,17,[]
+turkey bone broth,turkey bone broth,,review,8,"[""turkey""]"
+"turkey giblets (liver, heart, gizzard)","turkey giblets (liver, heart, gizzard)",,review,1,"[""turkey""]"
+turkey meal,turkey meal (6.5%),,review,2,"[""turkey""]"
+turkey meat meal,turkey meat meal (9%),,review,2,"[""turkey""]"
+turmeric,turmeric,,review,13,[]
+turmeric additives (per kg) technological additives: tocopherol extracts from vegetable oils: 121 mg,turmeric ADDITIVES (per kg) Technological additives: Tocopherol extracts from vegetable oils: 121 mg,,review,1,[]
+vegetable fibres,vegetable fibres,,review,2,[]
+vegetable protein isolate*,vegetable protein isolate*,,review,2,[]
+vitamin a,Vitamin A,,review,9,[]
+vitamin a acetate,vitamin A acetate,,review,3,[]
+vitamin a: 3750 iu,Vitamin A: 3750 IU,,review,1,[]
+vitamin a: 5625 iu,Vitamin A: 5625 IU,,review,1,[]
+vitamin b1,Vitamin B1,,review,9,[]
+vitamin b12,Vitamin B12,,review,9,[]
+vitamin b12: 0.12 mg,Vitamin B12: 0.12 mg,,review,1,[]
+vitamin b12: 0.2 mg,Vitamin B12: 0.2 mg,,review,1,[]
+vitamin b1: 100 mg,Vitamin B1: 100 mg,,review,1,[]
+vitamin b1: 100mg,Vitamin B1: 100mg,,review,1,[]
+vitamin b2,Vitamin B2,,review,9,[]
+vitamin b2 : 20 mg,Vitamin B2 : 20 mg,,review,1,[]
+vitamin b2: 20 mg,Vitamin B2: 20 mg,,review,1,[]
+vitamin b6,Vitamin B6,,review,9,[]
+vitamin b6: 35 mg,Vitamin B6: 35 mg,,review,1,[]
+vitamin b6: 35mg,Vitamin B6: 35mg,,review,1,[]
+vitamin c,Vitamin C,비타민 C,mapped,9,[]
+vitamin d3,vitamin D3,,review,11,[]
+vitamin d3 supplement,vitamin D3 supplement,,review,1,[]
+vitamin d3: 500 iu,Vitamin D3: 500 IU,,review,1,[]
+vitamin d3: 750 iu,Vitamin D3: 750 IU,,review,1,[]
+vitamin e,Vitamin E,비타민 E,mapped,9,[]
+vitamin e supplement,vitamin E supplement,,review,2,[]
+vitamin e: 450 iu,Vitamin E: 450 IU,,review,1,[]
+vitamin e: 450 iu. zootechnical additives: 4b1707 enterococcus faecium ncimb 10415 1x10^9 cfu,Vitamin E: 450 IU. Zootechnical additives: 4b1707 Enterococcus faecium NCIMB 10415 1x10^9 CFU,,review,1,[]
+"vitamins (vitamin e supplement, l-ascorbyl-2-polyphosphate (a source of vitamin c), niacin, d-calcium pantothenate, vitamin a supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin b12 supplement, biotin, pyridoxine hydrochloride, vitamin d3 supplement, folic acid)","vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid)",,review,20,[]
+wheat,wheat,밀,mapped,1,"[""wheat""]"
+whitefish meal,whitefish meal,,review,1,[]
+whole apples,whole apples,,review,2,[]
+whole blueberries,whole blueberries,,review,7,[]
+whole butternut squash,whole butternut squash,,review,2,[]
+whole chickpeas,whole chickpeas,,review,11,[]
+whole cranberries,whole cranberries,,review,7,[]
+whole dried egg,whole dried egg,달걀,mapped,20,"[""egg""]"
+whole flax seeds,Whole Flax Seeds,,review,1,[]
+whole freshwater drum,whole freshwater drum (4%),,review,1,[]
+whole green lentils,whole green lentils,,review,11,[]
+whole green peas,whole green peas,,review,4,[]
+whole herring,whole herring,,review,1,"[""fish""]"
+whole mackerel,Whole mackerel,,review,1,"[""fish""]"
+whole navy beans,whole navy beans,,review,6,[]
+whole pears,whole pears,,review,2,[]
+whole peas,whole peas,,review,7,[]
+whole pinto beans,whole pinto beans,,review,9,[]
+whole pumpkin,whole pumpkin,,review,2,[]
+whole red lentils,whole red lentils,,review,11,[]
+whole saskatoon berries,whole saskatoon berries,,review,7,[]
+whole yellow peas,whole yellow peas,,review,4,[]
+yeasts and parts thereof,yeasts and parts thereof,,review,1,[]
+yeasts extracts (source of betaglucans),yeasts extracts (source of betaglucans),,review,1,[]
+yellow peas,yellow peas,,review,3,[]
+yucca schidigera extract,yucca schidigera extract,유카시디게라 추출물,mapped,16,[]
+yuccaschidigera extract,Yuccaschidigera Extract,유카시디게라 추출물,mapped,9,[]
+zedoary,zedoary,,review,3,[]
+zinc proteinate,zinc proteinate,,review,5,[]
+zn (zinc),Zn (zinc),,review,9,[]
+가공소금,가공소금,,review,10,[]
+가금 지방,가금 지방,,review,1,[]
+가금지방,가금지방,,review,1,[]
+가수분해 계육분,가수분해 계육분,,review,1,"[""chicken""]"
+가수분해 닭살코기,가수분해 닭살코기,,review,1,"[""chicken""]"
+가수분해 물메기,가수분해 물메기,,review,1,"[""fish""]"
+가수분해 밀웜,가수분해 밀웜,,review,1,[]
+가수분해 소고기,가수분해 소고기,,review,1,"[""beef""]"
+가수분해 양고기,가수분해 양고기,,review,2,"[""lamb""]"
+가수분해 연어,가수분해 연어,,review,1,"[""fish""]"
+가수분해 연어고기,가수분해 연어고기,,review,1,"[""fish""]"
+가수분해 연어살코기,가수분해 연어살코기,,review,1,"[""fish""]"
+가수분해 오리고기,가수분해 오리고기,,review,1,"[""duck""]"
+가수분해 유기농 콩 단백질,가수분해 유기농 콩 단백질,,review,1,[]
+가수분해 초록입 홍합 복합물,가수분해 초록입 홍합 복합물,,review,1,"[""shellfish""]"
+가수분해 초록입홍합 복합물,가수분해 초록입홍합 복합물,,review,1,"[""shellfish""]"
+가수분해 초록입홍합복합물(콘드로이친과 콜라겐의 원료),가수분해 초록입홍합복합물(콘드로이친과 콜라겐의 원료),,review,2,"[""shellfish""]"
+가수분해 칠면조,가수분해 칠면조,,review,1,"[""turkey""]"
+가수분해 효모(만난올리고당의 원료),가수분해 효모(만난올리고당의 원료)   (0.20%),,review,5,[]
+가수분해닭고기분,가수분해닭고기분,,review,1,"[""chicken""]"
+가수분해닭고기분(천연향미제),가수분해닭고기분(천연향미제),,review,26,"[""chicken""]"
+가수분해닭고기분말,가수분해닭고기분말,,review,1,"[""chicken""]"
+가수분해닭고기분말(향미제),가수분해닭고기분말(향미제),,review,7,"[""chicken""]"
+가수분해대두단백,가수분해대두단백,,review,6,"[""soy""]"
+가수분해연어,가수분해연어,,review,9,"[""fish""]"
+가수분해연어분,가수분해연어분,,review,1,"[""fish""]"
+가수분해연어분말,가수분해연어분말,,review,1,"[""fish""]"
+가수분해효모(만난올리고당의 원료),가수분해효모(만난올리고당의 원료),,review,1,[]
+"각종 비타민 (비타민 c, 비타민 e, 비타민 a, 비타민 d3, 비타민 b1, 비타민 b2, 비타민 b6, 비타민 b12, 비오틴, 엽산, 판토텐산, 나이아신) 과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간) / 유기농 원료 총 함량","각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신) 과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간) / 유기농 원료 총 함량 95.61%",,review,1,[]
+"각종 비타민 (비타민 c, 비타민 e, 비타민 a, 비타민 d3, 비타민 b1, 비타민 b2, 비타민 b6, 비타민 b12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간)","각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간)",,review,1,[]
+"각종 비타민 (비타민 c, 비타민 e, 비타민 a, 비타민 d3, 비타민 b1, 비타민 b2, 비타민 b6, 비타민 b12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간)","각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간)",,review,1,[]
+"각종 비타민 (비타민 c, 비타민 e, 비타민 a, 비타민 d3, 비타민 b1, 비타민 b2, 비타민 b6, 비타민 b12, 비오틴, 엽산, 판토텐산, 나이아신, 콜린) 과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간, 칼륨) / 유기농 원료 총 함량","각종 비타민 (비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신, 콜린) 과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간, 칼륨) / 유기농 원료 총 함량 70.34%",,review,1,[]
+"각종 비타민 (비타민 e, 비타민 a, 비타민 d3, 비타민 b1, 비타민 b2, 비타민 b6, 비타민 b12, 비오틴, 엽산, 판토텐산, 나이아신) 과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간)","각종 비타민 (비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신) 과 미네랄 (철, 아연, 구리, 셀레늄, 아이오딘, 망간)",,review,1,[]
+"각종 비타민(비타민 a, 비타민 d3, 비타민 e, 염화콜린, 비오틴, 비타민 b1, 비타민 b2, 니코틴산아미드, 판토텐산칼슘, 비타민 b6, 엽산, 비타민 b12)","각종 비타민(비타민 A, 비타민 D3, 비타민 E, 염화콜린, 비오틴, 비타민 B1, 비타민 B2, 니코틴산아미드, 판토텐산칼슘, 비타민 B6, 엽산, 비타민 B12)",,review,1,[]
+"각종 비타민(비타민 c, 비타민 e, 비타민 a , 비타민 d3, 비타민 b1, 비타민 b2, 비타민 b6, 비타민 b12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간) 유기농 원료 총 함량","각종 비타민(비타민 C, 비타민 E, 비타민 A , 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간) 유기농 원료 총 함량 71.58%",,review,1,[]
+"각종 비타민(비타민 c, 비타민 e, 비타민 a ,비타민 d3, 비타민 b1, 비타민 b2, 비타민 b6, 비타민 b12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간)","각종 비타민(비타민 C, 비타민 E, 비타민 A ,비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간)",,review,1,[]
+"각종 비타민(비타민 c, 비타민 e, 비타민 a, 비타민 d3, 비타민 b1, 비타민 b2, 비타민 b6, 비타민 b12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간) 유기농 원료 총 함량","각종 비타민(비타민 C, 비타민 E, 비타민 A, 비타민 D3, 비타민 B1, 비타민 B2, 비타민 B6, 비타민 B12, 비오틴, 엽산, 판토텐산, 나이아신)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간) 유기농 원료 총 함량 70.43%",,review,1,[]
+"각종 비타민(비타민a, 비타민d3, 비타민e, 염화콜린, 비오틴, 비타민 b1, 비타민b2, 니코틴산아미드, 판토텐산칼슘, 비타민b6, 엽산, 비타민b12)","각종 비타민(비타민A, 비타민D3, 비타민E, 염화콜린, 비오틴, 비타민 B1, 비타민B2, 니코틴산아미드, 판토텐산칼슘, 비타민B6, 엽산, 비타민B12)",,review,1,[]
+"각종 비타민(비타민c, 비타민e, 비타민a, 비타민d3, 비타민b1, 비타민b2, 비타민b6, 비타민b12, 비오틴, 엽산, 판토텐산, 나이아신, 콜린)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간, 칼륨)","각종 비타민(비타민C, 비타민E, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산, 판토텐산, 나이아신, 콜린)과 미네랄(철, 아연, 구리, 셀레늄, 아이오딘, 망간, 칼륨)",,review,1,[]
+"각종 비타민(비타민c, 비타민e, 비타민a, 비타민d3, 비타민b1, 비타민b2, 비타민b6, 비타민b12, 판토텐산칼슘, 나이아신, 비오틴, 엽산, 콜린)과 미네랄(철, 구리, 아연, 셀레늄, 망간, 아이오딘, 칼륨) / 유기농 원료 총 함량","각종 비타민(비타민C, 비타민E, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 판토텐산칼슘, 나이아신, 비오틴, 엽산, 콜린)과 미네랄(철, 구리, 아연, 셀레늄, 망간, 아이오딘, 칼륨) / 유기농 원료 총 함량 70.34%",,review,1,[]
+각종 비타민과 미네랄,각종 비타민과 미네랄,,review,4,[]
+감귤,감귤,,review,1,[]
+감귤박,감귤박,,review,1,[]
+감귤펄프,감귤펄프,,review,3,[]
+"감미료 합제(트레할로스, 소르비톨, 캐롭)","감미료 합제(트레할로스, 소르비톨, 캐롭)",,review,3,[]
+"감미료합제(트레할로스, 소르비톨, 케롭)","감미료합제(트레할로스, 소르비톨, 케롭)",,review,2,[]
+감자,감자,감자,mapped,7,[]
+강황,강황,,review,5,[]
+강황 첨가제(kg당) 기술적 첨가제: 채소 기름에서 추출한 토코페롤 추출물: 121mg,강황 첨가제(kg당) 기술적 첨가제: 채소 기름에서 추출한 토코페롤 추출물: 121mg,,review,1,[]
+강황분말,강황분말,,review,3,[]
+거위고기,거위고기(26%),,review,1,[]
+건조 사과,건조 사과,,review,2,[]
+건조 치커리 뿌리,건조 치커리 뿌리,치커리 뿌리 건조물,mapped,1,[]
+건조 크릴새우,건조 크릴새우,,review,1,"[""shellfish""]"
+건조사탕무박,건조사탕무박,,review,1,[]
+건조크릴,건조크릴,,review,4,"[""shellfish""]"
+계란,계란(4%),달걀,mapped,3,"[""egg""]"
+계란분말,계란분말,계란분말,mapped,31,"[""egg""]"
+계유,계유,닭기름,mapped,16,"[""chicken""]"
+계육분,계육분,,review,19,"[""chicken""]"
+고구마,고구마,고구마,mapped,21,[]
+고등어,고등어(7%),,review,1,"[""fish""]"
+고수,고수,고수,mapped,12,[]
+곡류,곡류,,review,3,[]
+곡류(쌀),곡류(쌀),,review,1,[]
+곡류(콘그릿츠),곡류(콘그릿츠),,review,6,[]
+공액리놀레산(cla),공액리놀레산(CLA),,review,6,[]
+"과실 및 과채추출물(마키베리, 아사이베리, 아로니아)","과실 및 과채추출물(마키베리, 아사이베리, 아로니아)",,review,3,[]
+"과일&야채믹스(토마토, 비트, 브로콜리, 바나나, 사과, 오렌지, 망고, 당근)","과일&야채믹스(토마토, 비트, 브로콜리, 바나나, 사과, 오렌지, 망고, 당근)",,review,17,[]
+구리,구리,,review,21,[]
+구리 단백질 화합물: 11mg,구리 단백질 화합물: 11mg,,review,1,[]
+구연산,구연산,,review,9,[]
+귀리,귀리,귀리,mapped,3,[]
+귀리섬유,귀리섬유,,review,1,[]
+귀리식이섬유,귀리식이섬유,,review,3,[]
+글루코사민,글루코사민,글루코사민,mapped,34,[]
+글리세린,글리세린,,review,5,[]
+글리세린 지방산 에스테르,글리세린 지방산 에스테르,글리세린지방산에스테르,mapped,2,[]
+글리세린지방산에스테르,글리세린지방산에스테르,글리세린지방산에스테르,mapped,28,[]
+금잔화 분말,금잔화 분말,,review,13,[]
+금잔화 추출물(루테인의 원료),금잔화 추출물(루테인의 원료),,review,5,[]
+금잔화분말,금잔화분말,,review,2,[]
+금잔화추출물,금잔화추출물,,review,2,[]
+"기능성원료 합제(자일로올리고당, 알로에베라, 헥사메타인산염, 오메가-3 지방산(dha+epa), 불활성효모(맥주건조효모))","기능성원료 합제(자일로올리고당, 알로에베라, 헥사메타인산염, 오메가-3 지방산(DHA+EPA), 불활성효모(맥주건조효모))",,review,2,[]
+낙산나트륨,낙산나트륨,,review,2,[]
+난각분말,난각분말,,review,5,[]
+녹두,녹두,,review,2,[]
+녹차추출물,녹차추출물,녹차추출물,mapped,39,[]
+녹차추출물치커리이눌린,녹차추출물치커리이눌린,,review,1,[]
+니아신: 100mg,니아신: 100mg,,review,1,[]
+니아신: 200mg,니아신: 200mg,,review,1,[]
+단백질,단백질 27%,,review,1,[]
+단호박,단호박,단호박,mapped,14,[]
+단호박분말,단호박분말,,review,14,[]
+달맞이꽃 씨,달맞이꽃 씨,,review,6,[]
+달맞이꽃씨,달맞이꽃씨,,review,6,[]
+달맞이꽃종자,달맞이꽃종자,,review,1,[]
+닭간,닭간,닭간,mapped,27,"[""chicken""]"
+닭고기,닭고기(14%),닭고기,mapped,33,"[""chicken""]"
+닭고기 지방,닭고기 지방(6%),,review,5,"[""chicken""]"
+닭고기(뼈 바른 신선한 닭고기),닭고기(뼈 바른 신선한 닭고기),,review,5,"[""chicken""]"
+닭고기가수분해단백질분말,닭고기가수분해단백질분말,,review,15,"[""chicken""]"
+닭고기분,닭고기분,,review,3,"[""chicken""]"
+닭고기분말,닭고기분말,,review,7,"[""chicken""]"
+닭기름,닭기름,닭기름,mapped,35,"[""chicken""]"
+닭기름(계유),닭기름(계유),,review,2,"[""chicken""]"
+닭염통,닭염통,,review,3,"[""chicken""]"
+당근,당근,당근,mapped,38,[]
+대두박,대두박,대두박,mapped,27,"[""soy""]"
+대두유,대두유,대두유,mapped,47,"[""soy""]"
+돈지방,돈지방,,review,1,[]
+동결 건조 닭고기 및 간,동결 건조 닭고기 및 간,,review,1,"[""chicken""]"
+동결 건조 대구 및 간,동결 건조 대구 및 간,,review,1,"[""fish""]"
+"동물성 유도단백질(닭, 칠면조)","동물성 유도단백질(닭, 칠면조)",,review,14,"[""chicken"", ""turkey""]"
+"동물성 유도단백질(닭, 칠면조, 돼지)","동물성 유도단백질(닭, 칠면조, 돼지)",,review,6,"[""chicken"", ""turkey"", ""pork""]"
+"동물성 유지(닭, 오리)","동물성 유지(닭, 오리)",,review,5,"[""chicken"", ""duck""]"
+"동물성 지방 (닭, 오리)","동물성 지방 (닭, 오리)",,review,5,"[""chicken"", ""duck""]"
+"동물성 지방(닭, 오리)","동물성 지방(닭, 오리)",,review,1,"[""chicken"", ""duck""]"
+"동물성 지방(닭, 오리, 돼지)","동물성 지방(닭, 오리, 돼지)",,review,12,"[""chicken"", ""duck"", ""pork""]"
+"동물성 지방(닭, 칠면조)","동물성 지방(닭, 칠면조)",,review,1,"[""chicken"", ""turkey""]"
+"동물성 지방(닭, 칠면조, 오리)","동물성 지방(닭, 칠면조, 오리)",,review,1,"[""chicken"", ""duck"", ""turkey""]"
+"동물성단백질(건조 분쇄된 소, 연어, 닭, 오리)","동물성단백질(건조 분쇄된 소, 연어, 닭, 오리)",,review,4,"[""chicken"", ""duck"", ""fish""]"
+"동물성단백질(건조 분쇄된 양, 닭, 오리)","동물성단백질(건조 분쇄된 양, 닭, 오리)",,review,4,"[""chicken"", ""duck""]"
+"동물성단백질(건조 분쇄된 연어, 흰살생선, 크릴, 닭)","동물성단백질(건조 분쇄된 연어, 흰살생선, 크릴, 닭)",,review,4,"[""chicken"", ""fish"", ""shellfish""]"
+"동물성단백질(건조 분쇄된 오리, 닭, 양)","동물성단백질(건조 분쇄된 오리, 닭, 양)",,review,4,"[""chicken"", ""duck""]"
+"동물성단백질(생닭고기, 닭고기분, 생연어, 가수분해연어)","동물성단백질(생닭고기, 닭고기분, 생연어, 가수분해연어)",,review,1,"[""chicken"", ""fish""]"
+"동물성단백질(생연어, 가수분해연어, 생닭고기, 닭고기분)","동물성단백질(생연어, 가수분해연어, 생닭고기, 닭고기분)",,review,1,"[""chicken"", ""fish""]"
+"동물성단백질(소, 돼지)","동물성단백질(소, 돼지)",,review,1,"[""pork""]"
+"동물성유지(닭,오리,돼지)","동물성유지(닭,오리,돼지)",,review,1,"[""chicken"", ""duck"", ""pork""]"
+"동물성유지(돼지,닭,오리)","동물성유지(돼지,닭,오리)",,review,1,"[""chicken"", ""duck"", ""pork""]"
+"동물성지방(닭, 칠면조, 오리)","동물성지방(닭, 칠면조, 오리)",,review,1,"[""chicken"", ""duck"", ""turkey""]"
+동물성지방(소),동물성지방(소),,review,2,[]
+동물성혼합유지,동물성혼합유지,,review,3,[]
+돼지간,돼지간,,review,9,"[""pork""]"
+돼지고기,돼지고기,돼지고기,mapped,5,"[""pork""]"
+들깨,들깨,,review,1,[]
+라벤더,라벤더,,review,6,[]
+라이신,라이신,,review,2,[]
+레시틴,레시틴,,review,7,[]
+렌틸,렌틸,렌틸콩,mapped,14,[]
+렌틸 섬유질,렌틸 섬유질,,review,3,[]
+렌틸섬유질,렌틸섬유질,,review,1,[]
+렌틸콩,렌틸콩,렌틸콩,mapped,31,[]
+로즈마리 추출물,로즈마리 추출물,로즈마리 추출물,mapped,5,[]
+로즈마리추출물,로즈마리추출물,로즈마리 추출물,mapped,41,[]
+로즈힙,로즈힙,,review,2,[]
+로즈힙 첨가제(kg당) 기술적 첨가제: 채소 기름에서 추출한 토코페롤 추출물: 121mg,로즈힙 첨가제(kg당) 기술적 첨가제: 채소 기름에서 추출한 토코페롤 추출물: 121mg,,review,3,[]
+로즈힙. 첨가제(kg당): 기술적 첨가제: 채소 기름에서 추출한 토코페롤 추출물: 308mg,로즈힙. 첨가제(kg당): 기술적 첨가제: 채소 기름에서 추출한 토코페롤 추출물: 308mg,,review,1,[]
+"마리골드추출물(루테인, 제아잔틴 공급원)","마리골드추출물(루테인, 제아잔틴 공급원)",,review,1,[]
+마시멜로우 뿌리,마시멜로우 뿌리,,review,6,[]
+마키베리분말,마키베리분말,,review,2,[]
+말린 치커리 뿌리,말린 치커리 뿌리,,review,4,[]
+말린 해조류,말린 해조류,,review,6,[]
+망간,망간,,review,21,[]
+망고,망고,,review,2,[]
+맥주 효모,맥주 효모,맥주효모,mapped,1,[]
+맥주효모,맥주효모,맥주효모,mapped,60,[]
+메치오닌,메치오닌,,review,1,[]
+메티오닌,메티오닌,메티오닌,mapped,14,[]
+모하비유카,모하비유카,,review,2,[]
+뮤코다당 단백,뮤코다당 단백,,review,2,[]
+뮤코다당단백 (콘드로이틴의 원료). 아미노산제 합제,뮤코다당단백 (콘드로이틴의 원료). 아미노산제 합제,,review,1,[]
+뮤코다당단백(콘드로이틴의 원료),뮤코다당단백(콘드로이틴의 원료),,review,10,[]
+미광량물질류합제,미광량물질류합제,,review,1,[]
+미광량물질류합제(미네랄),미광량물질류합제(미네랄),,review,2,[]
+"미광량물질류합제(황산제일철,산화아연)","미광량물질류합제(황산제일철,산화아연)",,review,1,[]
+"미네랄 (요오드, 아연, 망간, 구리, 철, 셀레늄)","미네랄 (요오드, 아연, 망간, 구리, 철, 셀레늄)",,review,1,[]
+"미네랄 합제(철, 구리, 망간, 아연, 아이오딘, 셀레늄)","미네랄 합제(철, 구리, 망간, 아연, 아이오딘, 셀레늄)",,review,2,[]
+"미네랄(요오드, 아연, 망간, 구리, 철, 셀레늄)","미네랄(요오드, 아연, 망간, 구리, 철, 셀레늄)",,review,1,[]
+"미량광물질류 합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄)","미량광물질류 합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄)",,review,13,[]
+미량광물질류합제,미량광물질류합제,,review,6,[]
+미량광물질류합제(미네랄),미량광물질류합제(미네랄),,review,31,[]
+"미량광물질류합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄)","미량광물질류합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄)",,review,18,[]
+"미량광물질류합제(철분, 아연, 망간, 구리, 요오드, 코발트, 셀레늄)","미량광물질류합제(철분, 아연, 망간, 구리, 요오드, 코발트, 셀레늄)",,review,1,[]
+"미량광물질류합제(황산제일철, 산화아연)","미량광물질류합제(황산제일철, 산화아연)",,review,1,[]
+"미량광물질류합제(황산제일철,산화 아연)","미량광물질류합제(황산제일철,산화 아연)",,review,1,[]
+"미량광물질류합제(황산제일철,산화아연)","미량광물질류합제(황산제일철,산화아연)",,review,12,[]
+"미량광물질류합제(황산제일철,산화아연,황산구리)","미량광물질류합제(황산제일철,산화아연,황산구리)",,review,2,[]
+밀,밀,밀,mapped,16,"[""wheat""]"
+밀 글루텐,밀 글루텐,,review,21,"[""wheat""]"
+밀(소맥),밀(소맥),,review,1,"[""wheat""]"
+밀가루,밀가루,,review,9,"[""wheat""]"
+밀글루텐,밀글루텐,,review,5,"[""wheat""]"
+밀크시슬,밀크시슬,,review,6,[]
+바나나,바나나,,review,6,[]
+바나나분말,바나나분말,,review,2,[]
+박류,박류,,review,3,[]
+"베리믹스(마키베리, 아사이베리, 아로니아)","베리믹스(마키베리, 아사이베리, 아로니아)",,review,14,[]
+베타카로틴,베타카로틴,,review,19,[]
+병아리콩,병아리콩,병아리콩,mapped,48,[]
+보리,보리,보리,mapped,19,[]
+보리지유,보리지유(0.1%),,review,14,[]
+보스웰리아,보스웰리아,,review,2,[]
+부티르산,부티르산,,review,2,[]
+분말 셀룰로스,분말 셀룰로스,,review,1,[]
+분말 셀룰로오스,분말 셀룰로오스,,review,3,[]
+분말셀룰로스,분말셀룰로스,,review,4,[]
+분말셀룰로오스,분말셀룰로오스,,review,8,[]
+브로컬리,브로컬리,,review,8,[]
+브로콜리,브로콜리,,review,21,[]
+블루베리,블루베리,블루베리,mapped,20,[]
+블루베리분말,블루베리분말.,,review,17,[]
+비타민 a,비타민 A,,review,14,[]
+비타민 a: 3750 iu,비타민 A: 3750 IU,,review,1,[]
+비타민 a: 5625 iu,비타민 A: 5625 IU,,review,1,[]
+비타민 a: 7500 iu,비타민 A: 7500 IU,,review,1,[]
+비타민 b12: 0.1mg,비타민 B12: 0.1mg,,review,1,[]
+비타민 b12: 0.2mg,비타민 B12: 0.2mg,,review,1,[]
+비타민 b1: 100mg,비타민 B1: 100mg,,review,1,[]
+비타민 b1: 25mg,비타민 B1: 25mg,,review,3,[]
+비타민 b1: 50mg,비타민 B1: 50mg,,review,1,[]
+비타민 b2: 10mg,비타민 B2: 10mg,,review,1,[]
+비타민 b2: 20mg,비타민 B2: 20mg,,review,1,[]
+비타민 b5: 8mg,비타민 B5: 8mg,,review,4,[]
+비타민 b6: 17.5mg,비타민 B6: 17.5mg,,review,1,[]
+비타민 b6: 35mg,비타민 B6: 35mg,,review,1,[]
+비타민 b6: 7.5mg,비타민 B6: 7.5mg,,review,3,[]
+비타민 b9: 7mg,비타민 B9: 7mg,,review,1,[]
+비타민 c,비타민 C,비타민 C,mapped,22,[]
+비타민 d3,비타민 D3,,review,14,[]
+비타민 d3 1000 iu,비타민 D3 1000 IU,,review,1,[]
+비타민 d3 750 iu,비타민 D3 750 IU,,review,1,[]
+비타민 d: 500 iu,비타민 D: 500 IU,,review,1,[]
+비타민 e,비타민 E,비타민 E,mapped,6,[]
+비타민 e: 100 iu. 동물 기술적 첨가제: 엔테로코커스 페이시움 ncimb 10415 2.2x10^6 cfu,비타민 E: 100 IU. 동물 기술적 첨가제: 엔테로코커스 페이시움 NCIMB 10415 2.2x10^6 CFU,,review,1,[]
+비타민 e: 450 iu. 동물 기술적 첨가제: 4b1707 엔테로코커스 페이시움 ncimb 10415 1x10^9 cfu,비타민 E: 450 IU. 동물 기술적 첨가제: 4b1707 엔테로코커스 페이시움 NCIMB 10415 1x10^9 CFU,,review,1,[]
+비타민 e: 475 iu,비타민 E: 475 IU,,review,1,[]
+비타민 e: 50 iu. 동물 기술적 첨가제: 4b1707 엔테로코커스 페이시움 ncimb 10415 2.2x10^6 cfu,비타민 E: 50 IU. 동물 기술적 첨가제: 4b1707 엔테로코커스 페이시움 NCIMB 10415 2.2x10^6 CFU,,review,1,[]
+비타민 e: 60 iu. 동물 기술적 첨가제: 4b1707 엔테로코커스 페이시움 ncimb 10415 2.2x10^6 cfu,비타민 E: 60 IU. 동물 기술적 첨가제: 4b1707 엔테로코커스 페이시움 NCIMB 10415 2.2x10^6 CFU,,review,1,[]
+비타민a,비타민A,,review,6,[]
+비타민c,비타민C,비타민 C,mapped,2,[]
+비타민d3,비타민D3,,review,7,[]
+비타민e,비타민E,비타민 E,mapped,14,[]
+"비타민류합제(비타민e,비타민c)","비타민류합제(비타민E,비타민C)",,review,3,[]
+비타민제 합제,비타민제 합제,비타민제 합제,mapped,5,[]
+"비타민제 합제(비타민a, b1, b2, b5, b6, b12, d3, e, 엽산, 나이아신, 바이오틴)","비타민제 합제(비타민A, B1, B2, B5, B6, B12, D3, E, 엽산, 나이아신, 바이오틴)",,review,2,[]
+"비타민제 합제(비타민e, 나이아신, 판토텐산, 비타민a, 비타민d3, 비타민b1, 비타민b2, 비타민b6, 비타민b12, 비오틴, 엽산)","비타민제 합제(비타민E, 나이아신, 판토텐산, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산)",,review,13,[]
+"비타민제(비타민e,비타민c)","비타민제(비타민E,비타민C)",,review,13,[]
+비타민제합제,비타민제합제,비타민제 합제,mapped,41,[]
+"비타민제합제(비타민 e, 나이아신, 판토텐산, 비타민a, 비타민d3, 비타민b1, 비타민b2, 비타민b6, 비타민b12, 비오틴, 엽산)","비타민제합제(비타민 E, 나이아신, 판토텐산, 비타민A, 비타민D₃, 비타민B₁, 비타민B₂, 비타민B₆, 비타민B₁₂, 비오틴, 엽산)",,review,1,[]
+"비타민제합제(비타민a, d3, e, b1, b2, b6, b12, 비오틴, 엽산, 판토텐산, 나이아신)","비타민제합제(비타민A, D3, E, B1, B2, B6, B12, 비오틴, 엽산, 판토텐산, 나이아신)",,review,18,[]
+"비타민합제(비타민e,비타민 c)가공소금","비타민합제(비타민E,비타민 C)가공소금",,review,1,[]
+비타밀제합제,비타밀제합제,,review,1,[]
+비트,비트,,review,2,[]
+비트식이섬유,비트식이섬유,,review,34,[]
+비트펄프,비트펄프,비트펄프,mapped,38,[]
+"뼈를 발라낸 살코기 (가수분해 닭 살코기, 가수분해 연어 살코기, 닭고기 분말)","뼈를 발라낸 살코기 (가수분해 닭 살코기, 가수분해 연어 살코기, 닭고기 분말)",,review,1,"[""chicken"", ""fish""]"
+"뼈를 발라낸 살코기 (가수분해 닭 살코기, 가수분해 연어 살코기, 닭고기분말)","뼈를 발라낸 살코기 (가수분해 닭 살코기, 가수분해 연어 살코기, 닭고기분말)",,review,1,"[""chicken"", ""fish""]"
+"뼈를 발라낸 살코기 (가수분해 오리 살코기, 닭 살코기 분말)","뼈를 발라낸 살코기 (가수분해 오리 살코기, 닭 살코기 분말)",,review,1,"[""chicken"", ""duck""]"
+사과,사과,사과,mapped,29,[]
+사탕무 펄프,사탕무 펄프,,review,5,[]
+사탕무박,사탕무박,비트펄프,mapped,38,[]
+사탕무박(비트펄프),사탕무박(비트펄프),,review,2,[]
+산미제,산미제,,review,6,[]
+산미제(소르빈산칼륨),산미제(소르빈산칼륨),,review,3,[]
+산화마그네슘,산화마그네슘,,review,5,[]
+생 가자미류,생 가자미류(4%),,review,2,[]
+생 대구류,생 대구류(4%),,review,3,"[""fish""]"
+생 민물고기*,생 민물고기*(6%),,review,1,[]
+생 칠면조,생 칠면조(9%),,review,1,"[""turkey""]"
+생 칠면조 간,생 칠면조 간(0.5%),,review,4,"[""turkey""]"
+생 칠면조 내장,생 칠면조 내장(0.5%),,review,1,"[""turkey""]"
+생 통고등어,생 통고등어(11%),,review,1,"[""fish""]"
+생 통대구류,생 통대구류(4.5%),,review,1,"[""fish""]"
+생 통우럭,생 통우럭(4.5%),,review,1,[]
+생 통청어,생 통청어(14%),,review,1,"[""fish""]"
+생선기름(오메가3오일),생선기름(오메가3오일),,review,19,"[""fish""]"
+생선분말,생선분말,,review,3,"[""fish""]"
+생선분말(대구),생선분말(대구),,review,1,"[""fish""]"
+생선오일,생선오일,어유,mapped,6,"[""fish""]"
+설탕,설탕,,review,5,[]
+셀레늄,셀레늄,,review,21,[]
+셀룰로오스,셀룰로오스,,review,2,[]
+셀룰로오스(정제섬유소),셀룰로오스(정제섬유소),,review,16,[]
+소고기,소고기,소고기,mapped,5,"[""beef""]"
+소금,소금,소금,mapped,5,[]
+소기름,소기름,,review,17,"[""beef""]"
+소르빈산칼륨,소르빈산칼륨,소르빈산칼륨,mapped,27,[]
+소르빈산칼륨 - 항산화제,소르빈산칼륨 - 항산화제.,,review,1,[]
+소맥분,소맥분,,review,9,"[""wheat""]"
+소맥피,소맥피,,review,20,"[""wheat""]"
+"습윤제(글리세린, 트레할로스)","습윤제(글리세린, 트레할로스)",,review,2,[]
+시금치,시금치,시금치,mapped,12,[]
+시트르산: 40mg. 감각 첨가제: 로즈마리 추출물: 105mg. 영양 첨가제: 아연 단백질 화합물: 150mg,시트르산: 40mg. 감각 첨가제: 로즈마리 추출물: 105mg. 영양 첨가제: 아연 단백질 화합물: 150mg,,review,1,[]
+시트르산: 40mg. 감각 첨가제: 로즈마리 추출물: 80mg. 영양 첨가제: 콜린 클로라이드(콜린): 700mg,시트르산: 40mg. 감각 첨가제: 로즈마리 추출물: 80mg. 영양 첨가제: 콜린 클로라이드(콜린): 700mg,,review,3,[]
+시트르산: 40mg. 감각 첨가제: 로즈마리 추출물: 80mg. 영양 첨가제: 콜린 클로라이드: 700mg,시트르산: 40mg. 감각 첨가제: 로즈마리 추출물: 80mg. 영양 첨가제: 콜린 클로라이드: 700mg,,review,1,[]
+식물성 유지,식물성 유지,,review,5,[]
+식물성유지,식물성유지,,review,1,[]
+식염,식염,,review,1,[]
+식이유황,식이유황,,review,3,[]
+식이유황(msm),식이유황(MSM),,review,1,[]
+신선한 계란,신선한 계란(4%),,review,2,"[""egg""]"
+신선한 닭고기,신선한 닭고기(14%),,review,14,"[""chicken""]"
+"신선한 닭고기 내장(간, 심장)","신선한 닭고기 내장(간, 심장)(4%)",,review,5,"[""chicken""]"
+신선한 비트 그린,신선한 비트 그린,,review,6,[]
+신선한 순무 그린,신선한 순무 그린,,review,6,[]
+신선한 시금치,신선한 시금치,,review,6,[]
+신선한 케일,신선한 케일,,review,6,[]
+신선한 통당근,신선한 통당근,,review,6,[]
+신선한 통땅콩호박,신선한 통땅콩호박,,review,6,[]
+신선한 통배,신선한 통배,,review,6,[]
+신선한 통블루베리,신선한 통블루베리,,review,3,[]
+신선한 통사과,신선한 통사과,,review,6,[]
+신선한 통새스커툰 베리,신선한 통새스커툰 베리,,review,3,[]
+신선한 통주키니,신선한 통주키니,,review,6,[]
+신선한 통크랜베리,신선한 통크랜베리,,review,3,[]
+신선한 통호박,신선한 통호박,,review,6,[]
+쌀,쌀,쌀,mapped,61,[]
+쌀(백미),쌀(백미),,review,2,[]
+쌀(현미),쌀(현미),,review,2,[]
+쌀가루,쌀가루,,review,4,[]
+씨벅턴 열매,씨벅턴 열매,,review,4,[]
+씨벅턴열매,씨벅턴열매,,review,9,[]
+아마,아마,,review,1,[]
+아마씨,아마씨,아마씨,mapped,16,[]
+아마인,아마인,아마씨,mapped,36,[]
+아마종실,아마종실,,review,12,[]
+아미노산제 합제,아미노산제 합제,,review,18,[]
+아미노산제 합제(l-카르니틴 포함: 200mg) 비타민a,아미노산제 합제(L-카르니틴 포함: 200mg) 비타민A,,review,1,[]
+아미종실,아미종실,,review,1,[]
+아사이베리분말,아사이베리분말.,,review,2,[]
+아스코르브산: 0.15mg. 동물 기술적 첨가제: 4b1707 엔테로코커스 페이시움 ncimb 10415 1x10^9 cfu,아스코르브산: 0.15mg. 동물 기술적 첨가제: 4b1707 엔테로코커스 페이시움 NCIMB 10415 1x10^9 CFU,,review,1,[]
+아스코르빈산,아스코르빈산,,review,1,[]
+아스코르빈산 (비타민 c의 원료),아스코르빈산 (비타민 C의 원료),,review,2,[]
+아연,아연,,review,21,[]
+알긴산 올리고당,알긴산 올리고당,,review,1,[]
+알칼리성 프로테아제(단백질분해효소),알칼리성 프로테아제(단백질분해효소),,review,4,[]
+양고기,양고기,양고기,mapped,4,"[""lamb""]"
+양고기분말,양고기분말,,review,3,"[""lamb""]"
+양육분,양육분,,review,1,"[""lamb""]"
+양조효모,양조효모,,review,6,[]
+어분,어분,,review,4,[]
+어유,어유,어유,mapped,38,"[""fish""]"
+연어,연어,연어,mapped,8,"[""fish""]"
+연어 오일,연어 오일,,review,1,"[""fish""]"
+연어분말,연어분말 14.54%,,review,1,"[""fish""]"
+염화칼륨,염화칼륨,염화칼륨,mapped,86,[]
+염화콜린,염화콜린,염화콜린,mapped,77,[]
+엽산: 3.5mg,엽산: 3.5mg,,review,1,[]
+오렌지,오렌지,,review,2,[]
+오리간,오리간,,review,1,"[""duck""]"
+오리고기,오리고기,오리고기,mapped,2,"[""duck""]"
+오리고기분,오리고기분,,review,3,"[""duck""]"
+오리고기분말,오리고기분말,,review,3,"[""duck""]"
+오리염통,오리염통,,review,1,"[""duck""]"
+오리육분,오리육분,,review,1,"[""duck""]"
+오메가3오일,오메가3오일,,review,18,[]
+옥분,옥분,,review,1,[]
+옥수수,옥수수,옥수수,mapped,35,"[""corn""]"
+옥수수 글루텐,옥수수 글루텐,,review,16,"[""corn""]"
+옥수수가루,옥수수가루,,review,12,"[""corn""]"
+옥수수글루텐,옥수수글루텐,,review,4,"[""corn""]"
+옥수수글루텐박,옥수수글루텐박,,review,5,"[""corn""]"
+옥수수단백박,옥수수단백박,,review,1,"[""corn""]"
+옥수수단백질박,옥수수단백질박,,review,7,"[""corn""]"
+완두,완두,완두,mapped,25,[]
+완두 파우더,완두 파우더,,review,1,[]
+완두단백,완두단백,,review,1,[]
+완두전분,완두전분,완두전분,mapped,28,[]
+완두콩,완두콩,완두,mapped,14,[]
+완두콩 단백질,완두콩 단백질,,review,1,[]
+완두콩 섬유질,완두콩 섬유질,,review,2,[]
+완두콩녹말,완두콩녹말,,review,5,[]
+완두콩단백,완두콩단백,,review,1,[]
+완두콩단백질,완두콩단백질,완두단백질,mapped,27,[]
+완두콩식이섬유,완두콩식이섬유,,review,2,[]
+완두콩전분,완두콩전분,,review,1,[]
+요오드,요오드,,review,21,[]
+우엉 뿌리,우엉 뿌리,,review,6,[]
+유기 고구마,유기 고구마,,review,1,[]
+유기 녹두,유기 녹두,,review,1,[]
+유기 보리,유기 보리,,review,1,[]
+유기 아마씨,유기 아마씨,,review,1,[]
+유기 완두,유기 완두,,review,1,[]
+유기 해바라기씨,유기 해바라기씨,,review,1,[]
+유기 현미,유기 현미,,review,1,[]
+유기농 감자,유기농 감자,,review,1,[]
+유기농 고구마,유기농 고구마,,review,6,[]
+유기농 녹두,유기농 녹두,,review,6,[]
+유기농 옥수수,유기농 옥수수,,review,3,"[""corn""]"
+유기농 완두,유기농 완두,,review,1,[]
+유기농 완두콩,유기농 완두콩,,review,5,[]
+유기농 콩분말,유기농 콩분말,,review,1,[]
+유기농 통 귀리,유기농 통 귀리,,review,3,[]
+유기농 통 보리,유기농 통 보리,,review,1,[]
+유기농 통 아마씨,유기농 통 아마씨,,review,4,[]
+유기농 통귀리,유기농 통귀리,,review,2,[]
+유기농 통보리,유기농 통보리,,review,5,[]
+유기농 통아마씨,유기농 통아마씨,,review,2,[]
+유기농 해바라기씨,유기농 해바라기씨,,review,5,[]
+유기농 해바라기씨분말,유기농 해바라기씨분말,,review,1,[]
+유기농 현미,유기농 현미,,review,6,[]
+"유기태미네랄합제(망간, 철, 아연, 구리, 코발트, 요오드, 셀레늄)","유기태미네랄합제(망간, 철, 아연, 구리, 코발트, 요오드, 셀레늄)",,review,2,[]
+"유도 단백질(닭, 칠면조, 어류)","유도 단백질(닭, 칠면조, 어류)",,review,5,"[""chicken"", ""turkey""]"
+유도단백질(가수분해단백질 닭),유도단백질(가수분해단백질 닭),,review,2,"[""chicken""]"
+"유도단백질(닭, 칠면조)","유도단백질(닭, 칠면조)",,review,1,"[""chicken"", ""turkey""]"
+"유도단백질(닭,칠면조)","유도단백질(닭,칠면조)",,review,1,"[""chicken"", ""turkey""]"
+"유도단백질(닭,칠면조,돼지)","유도단백질(닭,칠면조,돼지)",,review,1,"[""chicken"", ""turkey"", ""pork""]"
+유산균,유산균,,review,9,[]
+유산균 건조분말,유산균 건조분말,,review,2,[]
+"유산균(bacillus subtilis, bacillus licheniformis, aspergillus oryzae, lactobacillus acidophilus, streptococcus thermophilus, saccharomyces cerevisiae)","유산균(Bacillus subtilis, Bacillus licheniformis, Aspergillus oryzae, Lactobacillus acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae)",,review,4,[]
+유산균건조분말,유산균건조분말,,review,1,[]
+유익균 합제,유익균 합제,,review,2,[]
+유익균 합제(bacillus subtillis + bacillus licheniformis-(2.56 x 109cfu/g)),유익균 합제(Bacillus Subtillis + Bacillus Licheniformis-(2.56 x 109CFU/g)),,review,2,[]
+"유익균(bacillus subtilis, bacillus licheniformis)","유익균(Bacillus subtilis, Bacillus licheniformis)",,review,3,[]
+유익균합제,유익균합제,,review,4,[]
+유카 추출물,유카 추출물,유카추출물,mapped,2,[]
+유카시디게라 추출물,유카시디게라 추출물,유카시디게라 추출물,mapped,10,[]
+유카추출물,유카추출물,유카추출물,mapped,38,[]
+육골분,육골분,,review,1,[]
+육분,육분,,review,2,[]
+"육분 (닭, 오리)","육분 (닭, 오리)",,review,5,"[""chicken"", ""duck""]"
+"육분 24.87%(닭,오리)","육분 24.87%(닭,오리)",,review,1,"[""chicken"", ""duck""]"
+육분(닭),육분(닭),,review,5,"[""chicken""]"
+"육분(닭, 오리)","육분(닭, 오리)",,review,11,"[""chicken"", ""duck""]"
+"육분(닭, 칠면조, 오리)","육분(닭, 칠면조, 오리)",,review,3,"[""chicken"", ""duck"", ""turkey""]"
+"육분(닭,오리)","육분(닭,오리)",,review,2,"[""chicken"", ""duck""]"
+육분(돼지),육분(돼지),,review,1,"[""pork""]"
+이눌린,이눌린,이눌린,mapped,1,[]
+인산 칼슘,인산 칼슘,,review,2,[]
+인산이칼슘,인산이칼슘,,review,3,[]
+인산칼슘,인산칼슘,인산칼슘,mapped,33,[]
+정제닭기름,정제닭기름,닭기름,mapped,18,"[""chicken""]"
+정제대두유,정제대두유,,review,1,"[""soy""]"
+정제소금,정제소금,정제소금,mapped,67,[]
+정제어유,정제어유,,review,18,"[""fish""]"
+젖산,젖산,,review,17,[]
+제삼인산나트륨,제삼인산나트륨,,review,1,[]
+제올라이트,제올라이트,제올라이트,mapped,29,[]
+제이인산칼슘,제이인산칼슘,제이인산칼슘,mapped,40,[]
+제일인산염,제일인산염,,review,1,[]
+제일인산칼슘,제일인산칼슘,제일인산칼슘,mapped,8,[]
+젤라틴,젤라틴,,review,7,[]
+조섬유,조섬유 1.5%,,review,1,[]
+조지방,조지방 18%,,review,1,[]
+조회분,조회분 7.9%,,review,1,[]
+주정박(ddgs),주정박(DDGS),,review,2,[]
+차 카테킨,차 카테킨,,review,2,[]
+차전자피,차전자피,,review,2,[]
+차전자피식이섬유,차전자피식이섬유,,review,6,[]
+참치분말,참치분말,,review,1,"[""fish""]"
+천연착향료,천연착향료,,review,12,[]
+천연착향료(가수분해닭),천연착향료(가수분해닭),,review,1,"[""chicken""]"
+천연착향료(가수분해한닭향),천연착향료(가수분해한닭향),,review,1,"[""chicken""]"
+천연착향료(닭간),천연착향료(닭간),,review,8,"[""chicken""]"
+천연착향료(닭간향),천연착향료(닭간향),,review,2,"[""chicken""]"
+천연착향료(돼지간),천연착향료(돼지간),,review,7,"[""pork""]"
+천연착향료(돼지간향),천연착향료(돼지간향),,review,1,"[""pork""]"
+천연토코페롤,천연토코페롤,,review,19,[]
+"천연항산화제(로즈마리추출물, 비타민 e, 구연산, 플라보노이드)","천연항산화제(로즈마리추출물, 비타민 E, 구연산, 플라보노이드)",,review,16,[]
+"천연항산화제(로즈마리추출물, 비타민e, 구연산, 플라보노이드)","천연항산화제(로즈마리추출물, 비타민E, 구연산, 플라보노이드)",,review,2,[]
+"천연항산화제(비타민e, 로즈마리추출물)","천연항산화제(비타민E, 로즈마리추출물)",,review,1,[]
+천연향료,천연향료,,review,6,[]
+천연향료(닭간),천연향료(닭간),,review,6,"[""chicken""]"
+천연향료(돼지간),천연향료(돼지간),,review,4,"[""pork""]"
+천연향료(돼지고기),천연향료(돼지고기),,review,2,"[""pork""]"
+천연향미제,천연향미제,,review,1,[]
+천일염,천일염,천일염,mapped,14,[]
+철,철,,review,21,[]
+청보리멸,청보리멸(7%),,review,1,[]
+청어,청어(3%),,review,7,"[""fish""]"
+초록입홍합분말,초록입홍합분말,,review,1,"[""shellfish""]"
+치커리 펄프,치커리 펄프,,review,3,[]
+치커리이눌린,치커리이눌린,치커리이눌린,mapped,35,[]
+치커리추출물(이눌린공급원),치커리추출물(이눌린공급원),,review,2,[]
+치킨윙팁,치킨윙팁,,review,2,[]
+칠면조,칠면조(6.5%),칠면조고기,mapped,5,"[""turkey""]"
+칠면조고기,칠면조고기(10%),칠면조고기,mapped,1,"[""turkey""]"
+카놀라유,카놀라유,카놀라유,mapped,36,[]
+카모마일,카모마일,,review,2,[]
+칼슘-d-판토텐산: 30mg,칼슘-D-판토텐산: 30mg,,review,1,[]
+칼슘-d-판토텐산: 60mg,칼슘-D-판토텐산: 60mg,,review,1,[]
+커큐민,커큐민,,review,2,[]
+케일,케일,,review,9,[]
+코코넛분말,코코넛분말,,review,1,[]
+코코넛분말(mct 공급원),코코넛분말(MCT 공급원),,review,2,[]
+코코넛분말(mct),코코넛분말(MCT),,review,3,[]
+콘글루텐,콘글루텐,,review,6,[]
+콘드로이친,콘드로이친,,review,6,[]
+콘드로이친(뮤코다당단백),콘드로이친(뮤코다당단백),,review,2,[]
+콜린,콜린,,review,2,[]
+크랜베리,크랜베리,크랜베리,mapped,7,[]
+크렌베리,크렌베리,,review,1,[]
+크릴오일,크릴오일,,review,2,"[""shellfish""]"
+클리놉틸로라이트,클리놉틸로라이트,,review,2,[]
+클리놉틸로라이트 탄닌,클리놉틸로라이트 탄닌,,review,1,[]
+키토산,키토산,,review,2,[]
+타우린,타우린,타우린,mapped,69,[]
+타우린 *배합비 기준,타우린 *배합비 기준,,review,2,[]
+타피오카,타피오카,,review,5,[]
+타피오카전분,타피오카전분,타피오카전분,mapped,29,[]
+탄닌,탄닌,,review,6,[]
+탄산칼슘,탄산칼슘,탄산칼슘,mapped,85,[]
+토마토,토마토,,review,2,[]
+토마토분말,토마토분말,,review,5,[]
+토코페롤,토코페롤,,review,20,[]
+통 귀리,통 귀리,,review,1,[]
+통 아마씨,통 아마씨,,review,2,[]
+통강낭콩,통강낭콩,,review,2,[]
+통귀리,통귀리,귀리,mapped,12,[]
+통노란완두콩,통노란완두콩,,review,6,[]
+통녹렌틸콩,통녹렌틸콩,,review,6,[]
+통밀,통밀,밀,mapped,9,"[""wheat""]"
+통병아리콩,통병아리콩,,review,6,[]
+통보리,통보리,보리,mapped,1,[]
+통블루베리,통블루베리,,review,3,[]
+통새스커툰 베리,통새스커툰 베리,,review,3,[]
+통수수,통수수,,review,9,[]
+통아마씨,통아마씨,,review,3,[]
+통옥수수,통옥수수,옥수수,mapped,15,"[""corn""]"
+통완두콩,통완두콩,,review,6,[]
+통적렌틸콩,통적렌틸콩,,review,6,[]
+통크랜베리,통크랜베리,,review,3,[]
+트립토판,트립토판,,review,1,[]
+페누그릭추출물,페누그릭추출물,,review,2,[]
+페뉴그릭추출물,페뉴그릭추출물,페뉴그릭추출물,mapped,25,[]
+포스트바이오틱스 (유익균 합제),포스트바이오틱스 (유익균 합제),,review,1,[]
+폴리인산나트륨,폴리인산나트륨,,review,6,[]
+프락토 올리고당,프락토 올리고당,프락토올리고당,mapped,8,[]
+프락토올리고당,프락토올리고당,프락토올리고당,mapped,26,[]
+프락토올리고당 (fos),프락토올리고당 (FOS),,review,1,[]
+프락토올리고당(fos),프락토올리고당(FOS),,review,5,[]
+프럭토올리고당,프럭토올리고당,,review,3,[]
+프로바이오틱스,프로바이오틱스,,review,3,[]
+"프로바이오틱스(bacillus subtilis, bacillus licheniformis)","프로바이오틱스(Bacillus subtilis, Bacillus licheniformis)",,review,6,[]
+"프로바이오틱스(bacillus subtilis, bacillus licheniformis, aspergillus oryzae, lactobacillus acidophilus, streptococcus thermophilus, saccharomyces cerevisiae)","프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergillus oryzae, Lactobacillus acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae)",,review,2,[]
+프로비타민a(베타-카로틴),프로비타민A(베타-카로틴),,review,3,[]
+프로비타민a(베타카로틴),프로비타민A(베타카로틴),,review,5,[]
+프로테아제(단백질분해효소),프로테아제(단백질분해효소),,review,20,[]
+프리바이오틱스 (mos),프리바이오틱스 (MOS),,review,1,[]
+프리바이오틱스(fos),프리바이오틱스(FOS),,review,2,[]
+프리바이오틱스(mos),프리바이오틱스(MOS),,review,1,[]
+"프리바이오틱스(이눌린, 프락토올리고당)","프리바이오틱스(이눌린, 프락토올리고당)",,review,1,[]
+"프리바이오틱스(치커리 이눌린, 프락토올리고당)","프리바이오틱스(치커리 이눌린, 프락토올리고당)",,review,1,[]
+"프리바이오틱스(치커리이눌린, 프락토올리고당)","프리바이오틱스(치커리이눌린, 프락토올리고당)",,review,7,[]
+피쉬 오일,피쉬 오일(4%),,review,8,[]
+피쉬오일,피쉬오일,,review,2,[]
+피칸 껍질,피칸 껍질,,review,1,[]
+피칸껍질,피칸껍질,,review,4,[]
+"한약제제추출물(당귀, 천궁, 백작약, 숙지황)","한약제제추출물(당귀, 천궁, 백작약, 숙지황)",,review,2,[]
+항산화제,항산화제,,review,21,[]
+항산화제 반려동물에게 적절한 급여량을 측정해보세요. 반려동물의 건강을 위한 맞춤 사료 급여량 측정을 위해 반려동물의 정보가 필요합니다. 2분 계산하기 cookie settings 고양이 고양이 체중관리 어린 고양이 고양이에 대한 모든 것 건식 제품 습식 제품 노령묘 제품 소화기계 관리 피모관리 고양이 제품 강아지 강아지 체중관리 어린 강아지 강아지에 대한 모든 것 건식 제품 습식 제품 노령견 제품 소화기계 관리 피모관리 강아지 제품 구입처 동물병원 찾기 온라인 매장 찾기r 로얄캐닌 온라인 소매점 자주 묻는 질문 자주 묻는 질문 로얄캐닌 소개 지속 가능성 품질과 식품 안전 뉴스 자주 묻는 질문 영양에 대한 접근 방식 커리어 opens in a new window 맨 위로 로얄캐닌과 상담하세요 월요일 - 금요일: 오전 9시 ~ 오후 6시 (점심시간 12시 ~ 1시) 080-041-5161 문의하기,항산화제 반려동물에게 적절한 급여량을 측정해보세요. 반려동물의 건강을 위한 맞춤 사료 급여량 측정을 위해 반려동물의 정보가 필요합니다. 2분 계산하기 Cookie Settings 고양이 고양이 체중관리 어린 고양이 고양이에 대한 모든 것 건식 제품 습식 제품 노령묘 제품 소화기계 관리 피모관리 고양이 제품 강아지 강아지 체중관리 어린 강아지 강아지에 대한 모든 것 건식 제품 습식 제품 노령견 제품 소화기계 관리 피모관리 강아지 제품 구입처 동물병원 찾기 온라인 매장 찾기r 로얄캐닌 온라인 소매점 자주 묻는 질문 자주 묻는 질문 로얄캐닌 소개 지속 가능성 품질과 식품 안전 뉴스 자주 묻는 질문 영양에 대한 접근 방식 커리어 Opens in a new window 맨 위로 로얄캐닌과 상담하세요 월요일 - 금요일: 오전 9시 ~ 오후 6시 (점심시간 12시 ~ 1시) 080-041-5161 문의하기,,review,1,[]
+"항산화제(비타민e, 로즈마리추출물)","항산화제(비타민E, 로즈마리추출물)",,review,10,[]
+해바라기씨,해바라기씨,,review,2,[]
+해바라기유,해바라기유,,review,1,[]
+해조분,해조분,,review,2,[]
+해조분말,해조분말,,review,5,[]
+해조유(dha의 원료),해조유(DHA의 원료),,review,6,[]
+해조유(epa+dha의 원료),해조유(EPA+DHA의 원료),,review,5,[]
+햄프씨드오일,햄프씨드오일,,review,1,[]
+현미,현미,현미,mapped,20,[]
+호로파씨,호로파씨,,review,1,[]
+호박,호박,호박,mapped,5,[]
+혼합광물질류 합제,혼합광물질류 합제,,review,26,[]
+혼합광물질류 합제(폴리인산나트륨 포함(0.35%)),혼합광물질류 합제(폴리인산나트륨 포함(0.35%)),,review,2,[]
+혼합인산칼슘,혼합인산칼슘,,review,2,[]
+홍국쌀 분말,홍국쌀 분말,,review,2,[]
+홍국쌀분말,홍국쌀분말,,review,3,[]
+홍삼,홍삼,,review,10,[]
+효모,효모,,review,9,[]
+효모 추출물(베타글루칸의 원료),효모 추출물(베타글루칸의 원료),,review,5,[]
+효모(만난올리고당 및 베타글루칸의 원료),효모(만난올리고당 및 베타글루칸의 원료),,review,3,[]
+효모(만난올리고당의 원료),효모(만난올리고당의 원료),,review,2,[]
+효모추출물,효모추출물,,review,12,[]
+"효소제 합제(브로멜라인, 피타아제, 키시라나제)","효소제 합제(브로멜라인, 피타아제, 키시라나제)",,review,2,[]
+후코이단,후코이단,,review,1,[]
+후코이단 (미역추출물),후코이단 (미역추출물),,review,2,[]
+후코이단(미역 추출물),후코이단(미역 추출물),,review,1,[]
+흰색생선분말(대구),흰색생선분말(대구),,review,5,"[""fish""]"
