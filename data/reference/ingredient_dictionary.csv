@@ -45,7 +45,7 @@ chicken broth,chicken broth (4%),,review,2,"[""chicken""]"
 chicken fat,chicken fat (1%),닭기름,mapped,16,"[""chicken""]"
 chicken heart,chicken heart,,review,1,"[""chicken""]"
 chicken liver,chicken liver,닭간,mapped,1,"[""chicken""]"
-chicken meal,chicken meal,,review,3,"[""chicken""]"
+chicken meal,chicken meal,닭고기분,mapped,3,"[""chicken""]"
 chicken meat,Chicken Meat,닭고기,mapped,1,"[""chicken""]"
 chicken meat meal,chicken meat meal (9%),,review,2,"[""chicken""]"
 chickpeas,chickpeas,병아리콩,mapped,3,[]
@@ -373,7 +373,7 @@ zn (zinc),Zn (zinc),,review,9,[]
 가공소금,가공소금,,review,10,[]
 가금 지방,가금 지방,,review,1,[]
 가금지방,가금지방,,review,1,[]
-가수분해 계육분,가수분해 계육분,,review,1,"[""chicken""]"
+가수분해 계육분,가수분해 계육분,가수분해 닭고기분,mapped,1,"[""chicken""]"
 가수분해 닭살코기,가수분해 닭살코기,,review,1,"[""chicken""]"
 가수분해 물메기,가수분해 물메기,,review,1,"[""fish""]"
 가수분해 밀웜,가수분해 밀웜,,review,1,[]
@@ -429,7 +429,7 @@ zn (zinc),Zn (zinc),,review,9,[]
 계란,계란(4%),달걀,mapped,3,"[""egg""]"
 계란분말,계란분말,계란분말,mapped,31,"[""egg""]"
 계유,계유,닭기름,mapped,17,"[""chicken""]"
-계육분,계육분,,review,20,"[""chicken""]"
+계육분,계육분,닭고기분,mapped,20,"[""chicken""]"
 고구마,고구마,고구마,mapped,21,[]
 고등어,고등어(7%),,review,1,"[""fish""]"
 고수,고수,고수,mapped,12,[]
@@ -638,7 +638,7 @@ zn (zinc),Zn (zinc),,review,9,[]
 생 통대구류,생 통대구류(4.5%),,review,1,"[""fish""]"
 생 통우럭,생 통우럭(4.5%),,review,1,[]
 생 통청어,생 통청어(14%),,review,1,"[""fish""]"
-생선기름(오메가3오일),생선기름(오메가3오일),,review,19,"[""fish""]"
+생선기름(오메가3오일),생선기름(오메가3오일),어유(오메가3오일),mapped,19,"[""fish""]"
 생선분말,생선분말,,review,3,"[""fish""]"
 생선분말(대구),생선분말(대구),,review,1,"[""fish""]"
 생선오일,생선오일,어유,mapped,6,"[""fish""]"
@@ -648,11 +648,11 @@ zn (zinc),Zn (zinc),,review,9,[]
 셀룰로오스(정제섬유소),셀룰로오스(정제섬유소),,review,16,[]
 소고기,소고기,소고기,mapped,5,"[""beef""]"
 소금,소금,소금,mapped,5,[]
-소기름,소기름,,review,17,"[""beef""]"
+소기름,소기름,소기름,mapped,17,"[""beef""]"
 소르빈산칼륨,소르빈산칼륨,소르빈산칼륨,mapped,33,[]
 소르빈산칼륨 - 항산화제,소르빈산칼륨 - 항산화제.,,review,1,[]
 소맥분,소맥분,,review,9,"[""wheat""]"
-소맥피,소맥피,,review,20,"[""wheat""]"
+소맥피,소맥피,밀기울,mapped,20,"[""wheat""]"
 "습윤제(글리세린, 트레할로스)","습윤제(글리세린, 트레할로스)",,review,2,[]
 시금치,시금치,시금치,mapped,12,[]
 시트르산: 40mg. 감각 첨가제: 로즈마리 추출물: 105mg. 영양 첨가제: 아연 단백질 화합물: 150mg,시트르산: 40mg. 감각 첨가제: 로즈마리 추출물: 105mg. 영양 첨가제: 아연 단백질 화합물: 150mg,,review,1,[]
@@ -722,7 +722,7 @@ zn (zinc),Zn (zinc),,review,9,[]
 오메가3오일,오메가3오일,,review,18,[]
 옥분,옥분,,review,1,[]
 옥수수,옥수수,옥수수,mapped,39,"[""corn""]"
-옥수수 글루텐,옥수수 글루텐,,review,18,"[""corn""]"
+옥수수 글루텐,옥수수 글루텐,옥수수 글루텐,mapped,18,"[""corn""]"
 옥수수가루,옥수수가루,,review,14,"[""corn""]"
 옥수수글루텐,옥수수글루텐,,review,4,"[""corn""]"
 옥수수글루텐박,옥수수글루텐박,,review,5,"[""corn""]"
@@ -798,7 +798,7 @@ zn (zinc),Zn (zinc),,review,9,[]
 정제닭기름,정제닭기름,닭기름,mapped,18,"[""chicken""]"
 정제대두유,정제대두유,,review,1,"[""soy""]"
 정제소금,정제소금,정제소금,mapped,68,[]
-정제어유,정제어유,,review,18,"[""fish""]"
+정제어유,정제어유,정제어유,mapped,18,"[""fish""]"
 젖산,젖산,,review,18,[]
 제삼인산나트륨,제삼인산나트륨,,review,1,[]
 제올라이트,제올라이트,제올라이트,mapped,35,[]

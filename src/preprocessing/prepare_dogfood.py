@@ -107,6 +107,13 @@ ALIASES = {
     "블랙베리": ("blackberries",),
     "카놀라유(혼합 토코페롤로 보존)": ("canola oil (preserved with mixed tocopherols)",),
     "코코넛오일(혼합 토코페롤로 보존)": ("coconut oil (preserved with mixed tocopherols)",),
+    "밀기울": ("소맥피", "wheat bran"),
+    "닭고기분": ("계육분", "chicken meal"),
+    "가수분해 닭고기분": ("가수분해 계육분", "hydrolyzed chicken meal"),
+    "어유(오메가3오일)": ("생선기름(오메가3오일)",),
+    "정제어유": ("정제어유",),
+    "소기름": ("소기름", "beef fat"),
+    "옥수수 글루텐": ("옥수수 글루텐", "corn gluten"),
 }
 # Positive declarations only. This dictionary does not infer allergic reactions.
 ALLERGENS = {
