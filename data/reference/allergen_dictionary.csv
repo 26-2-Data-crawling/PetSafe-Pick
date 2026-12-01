@@ -23,6 +23,7 @@ pork,돈육,positive_literal
 pork,돈지방,positive_literal
 pork,pork,positive_literal
 fish,어유,positive_literal
+fish,어류,positive_literal
 fish,생선,positive_literal
 fish,연어,positive_literal
 fish,청어,positive_literal
