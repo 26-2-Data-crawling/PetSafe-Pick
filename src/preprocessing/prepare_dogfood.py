@@ -41,7 +41,7 @@ ALIASES = {
     "달걀": ("달걀", "계란", "egg", "eggs", "whole egg", "whole dried egg"),
     "아마씨": ("아마씨", "아마인", "flaxseed", "flax seed", "flax seeds", "linseed"),
     "비트펄프": ("비트펄프", "사탕무박", "beet pulp"),
-    "어유": ("어유", "생선오일", "생선기름", "fish oil"),
+    "어유": ("어유", "생선오일", "생선기름", "fish oil", "피쉬 오일", "피쉬오일"),
     "대두유": ("대두유", "soy oil", "soya oil", "soybean oil"),
     "대두박": ("대두박", "soybean meal", "soy bean meal", "soya meal"),
     "계란분말": ("계란분말", "달걀분말", "egg powder", "dried egg powder"),
@@ -134,14 +134,15 @@ ALIASES = {
 }
 # Positive declarations only. This dictionary does not infer allergic reactions.
 ALLERGENS = {
-    "chicken": ("닭", "계육", "계유", "chicken"),
+    "chicken": ("닭", "계육", "계유", "치킨윙팁", "chicken"),
     "duck": ("오리", "duck"),
     "turkey": ("칠면조", "turkey"),
     "beef": ("소고기", "쇠고기", "우육", "소기름", "beef", "bovine"),
     "lamb": ("양고기", "양육", "lamb", "mutton"),
-    "pork": ("돼지", "돈육", "pork"),
+    "pork": ("돼지", "돈육", "돈지방", "pork"),
     "fish": ("어유", "생선", "연어", "청어", "송어", "대구", "참치", "고등어", "물메기",
-             "fish", "salmon", "herring", "trout", "cod", "tuna", "pollock", "catfish", "mackerel", "hake", "sardine", "anchovy"),
+             "피쉬 오일", "피쉬오일", "whitefish", "fish", "salmon", "herring", "trout", "cod",
+             "tuna", "pollock", "catfish", "mackerel", "hake", "sardine", "anchovy"),
     "egg": ("달걀", "계란", "난황", "난백", "egg", "eggs"),
     "dairy": ("우유", "유청", "치즈", "카제인", "milk", "whey", "cheese", "casein"),
     "wheat": ("밀", "통밀", "소맥", "wheat"),

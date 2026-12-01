@@ -2,6 +2,7 @@
 chicken,닭,positive_literal
 chicken,계육,positive_literal
 chicken,계유,positive_literal
+chicken,치킨윙팁,positive_literal
 chicken,chicken,positive_literal
 duck,오리,positive_literal
 duck,duck,positive_literal
@@ -19,6 +20,7 @@ lamb,lamb,positive_literal
 lamb,mutton,positive_literal
 pork,돼지,positive_literal
 pork,돈육,positive_literal
+pork,돈지방,positive_literal
 pork,pork,positive_literal
 fish,어유,positive_literal
 fish,생선,positive_literal
@@ -29,6 +31,9 @@ fish,대구,positive_literal
 fish,참치,positive_literal
 fish,고등어,positive_literal
 fish,물메기,positive_literal
+fish,피쉬 오일,positive_literal
+fish,피쉬오일,positive_literal
+fish,whitefish,positive_literal
 fish,fish,positive_literal
 fish,salmon,positive_literal
 fish,herring,positive_literal
