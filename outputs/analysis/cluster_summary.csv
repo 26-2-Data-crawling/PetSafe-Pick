@@ -1,0 +1,8 @@
+﻿,,crude_protein,crude_protein,crude_fat,crude_fat,crude_fiber,crude_fiber,moisture,moisture,calcium,calcium,phosphorus,phosphorus
+,,count,mean,count,mean,count,mean,count,mean,count,mean,count,mean
+cluster,cluster_name,,,,,,,,,,,,
+0,저지방·고섬유형,18,27.44,18,9.94,18,7.89,18,12.0,18,1.21,18,0.99
+1,고단백·고무기질형,17,30.12,17,15.79,17,4.66,17,11.76,17,1.45,17,1.03
+2,일반 균형형,67,24.14,67,13.04,67,4.79,67,10.79,67,0.86,67,0.6
+3,고수분·저지방형,7,20.79,7,8.29,7,2.47,7,25.0,7,1.05,7,0.64
+4,초고단백·고지방·저수분형,5,46.2,5,26.4,5,3.4,5,6.0,5,1.0,5,0.88
