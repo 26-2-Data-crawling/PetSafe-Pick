@@ -1,0 +1,7 @@
+﻿step,added_ingredient,avoid_ingredients,candidate_count,candidate_ratio,marginal_reduction
+0,None,None,212,1.0,0.0
+1,fish,fish,58,0.27358490566037735,154.0
+2,chicken,"fish, chicken",30,0.14150943396226415,28.0
+3,duck,"fish, chicken, duck",30,0.14150943396226415,0.0
+4,soy,"fish, chicken, duck, soy",29,0.13679245283018868,1.0
+5,turkey,"fish, chicken, duck, soy, turkey",26,0.12264150943396226,3.0
