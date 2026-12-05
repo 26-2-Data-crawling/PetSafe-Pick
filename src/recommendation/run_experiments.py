@@ -7,6 +7,9 @@
   같은군집       : B의 영양 군집이 같은 비율 (영양 반영 정도)
   생애주기일치   : 둘 다 생애주기가 있고 같은 비율
   영양근거컬럼수 : 추천에 쓰인 영양 비교 컬럼 수 평균
+  평균점수       : 추천된 후보의 평균 점수 (같은 방식끼리 비교할 때만 의미 있음)
+브랜드 상한(cap): 한 브랜드에서 최대 cap개까지만 추천. 같은브랜드 비율은 구조상 낮아지므로
+                  평균점수·같은군집·생애주기일치가 얼마나 손해를 보는지를 함께 본다.
 실행: python src/recommendation/run_experiments.py   (프로젝트 폴더에서)
 """
 import os
@@ -22,14 +25,17 @@ CLUSTER_PATH = "outputs/analysis/dogfood_clusters.csv"
 OUT = "outputs/recommendation/comparison.csv"
 
 
-def top_neighbors(S, n=5):
+def top_neighbors(S, n=5, brand=None, cap=None):
     S = S.copy()
     np.fill_diagonal(S, -np.inf)
-    return np.argsort(-S, axis=1)[:, :n]
+    order = np.argsort(-S, axis=1)[:, : len(S) - 1]      # 자기 자신(-inf)은 맨 뒤라 제외
+    if cap is None:
+        return order[:, :n]
+    return np.array([R.select_top(o, brand, n, cap) for o in order])
 
 
-def metrics(df, S, cnt, cluster, ko, n=5):
-    top = top_neighbors(S, n)
+def metrics(df, S, cnt, cluster, ko, n=5, cap=None):
+    top = top_neighbors(S, n, df["brand"].values, cap)
     rows, nb = np.repeat(np.arange(len(df)), n), top.ravel()
     brand, st = df["brand"].values, df["life_stage"].values
     both = pd.notna(st[rows]) & pd.notna(st[nb])
@@ -41,20 +47,21 @@ def metrics(df, S, cnt, cluster, ko, n=5):
         "같은군집": (c0[ok] == c1[ok]).mean() if ok.any() else np.nan,
         "생애주기일치": (st[rows][both] == st[nb][both]).mean() if both.any() else np.nan,
         "영양근거컬럼수": cnt[rows, nb].mean(),
+        "평균점수": S[rows, nb].mean(),
     }
     bad = tot = 0
     for i, pid in enumerate(df["product_id"]):
         avoid = df.loc[i, "declared_allergens"][:1]       # 제품이 가진 알레르기 하나를 회피로 설정
         if not avoid:
             continue
-        for p in R.recommend(df, S, pid, avoid, n)["product_id"]:
+        for p in R.recommend(df, S, pid, avoid, n, max_per_brand=cap)["product_id"]:
             tot += 1
             bad += bool(set(df.loc[df["product_id"] == p, "declared_allergens"].iloc[0]) & set(avoid))
     out["알레르기위반율"] = bad / tot if tot else np.nan
     return out
 
 
-def run(encode_fn=None, alphas=(0.3, 0.5, 0.7), beta=0.2, save=True):
+def run(encode_fn=None, alphas=(0.3, 0.5, 0.7), beta=0.2, caps=(2, 3), save=True):
     df = R.load_data()
     ko = df["ingredients_raw"].str.contains("[가-힣]").values
     cl = pd.read_csv(CLUSTER_PATH, encoding="utf-8-sig").set_index("product_id")["cluster"]
@@ -66,7 +73,12 @@ def run(encode_fn=None, alphas=(0.3, 0.5, 0.7), beta=0.2, save=True):
     for a in alphas:
         exps[f"R2 alpha={a}"] = R.score_matrix("R2", df, s1, nut, st, alpha=a)
         exps[f"R3 alpha={a} beta={beta}"] = R.score_matrix("R3", df, s1, nut, st, alpha=a, beta=beta)
-    res = pd.DataFrame({k: metrics(df, S, cnt, cluster, ko) for k, S in exps.items()}).T
+    exps = {k: (S, None) for k, S in exps.items()}
+    base = f"R3 alpha=0.5 beta={beta}"
+    S_final = R.score_matrix("R3", df, s1, nut, st, alpha=0.5, beta=beta)
+    for c in caps:
+        exps[f"{base} + 브랜드최대{c}"] = (S_final, c)
+    res = pd.DataFrame({k: metrics(df, S, cnt, cluster, ko, cap=c) for k, (S, c) in exps.items()}).T
     if save:
         os.makedirs(os.path.dirname(OUT), exist_ok=True)
         res.to_csv(OUT, encoding="utf-8-sig")

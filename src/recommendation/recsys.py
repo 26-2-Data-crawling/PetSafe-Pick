@@ -117,19 +117,64 @@ def allowed(df, avoid):
     return ~df["declared_allergens"].apply(lambda L: bool(set(L) & set(avoid))).values
 
 
-def recommend(df, S, current_id, avoid=(), top_n=5, cnt=None):
+# 공통 원료 설명에서 뺄 첨가물·영양강화제 (비타민, 미네랄, 아미노산, 보존·항산화제, 유산균 등)
+ADDITIVE_PAT = re.compile(
+    r"비타민|vitamin|미네랄|mineral|광물|메티오닌|methionine|라이신|lysine|카르니틴|carnitine|타우린|taurine|"
+    r"글루코사민|glucosamine|콘드로이틴|chondroitin|추출물|extract|토코페롤|tocopherol|항산화|antioxidant|"
+    r"소금|\bsalt\b|염화|chloride|인산|phosphate|황산|sulfate|sulphate|산화|oxide|탄산|carbonate|킬레이트|chelate|"
+    r"프로테이네이트|proteinate|요오드|iodide|iodate|셀레|selen|비오틴|biotin|엽산|folic|콜린|choline|"
+    r"유산균|lactobacillus|bifidobacterium|enterococcus|발효물|효소|enzyme|향미|flavor|flavour|보존|preserv|"
+    r"색소|ascorbic|아스코르브|구연산|citric|아연|zinc|구리|copper|망간|manganese|철분|\biron\b|"
+    r"^(dl|l)-|^\d+[a-z]\d+"
+)
+
+
+def is_additive(name):
+    return bool(ADDITIVE_PAT.search(str(name).lower()))
+
+
+def main_common(cur_doc, cand_doc, k=4):
+    """현재 사료의 원재료 순서(앞쪽=함량이 큰 원료)를 따라, 첨가물을 뺀 공통 원료를 최대 k개 돌려준다."""
+    cand = set(cand_doc)
+    out = []
+    for t in cur_doc:
+        if t in cand and t not in out and not is_additive(t):
+            out.append(t)
+        if len(out) == k:
+            break
+    return out
+
+
+def select_top(order, brands, n, cap=None):
+    """점수 내림차순 위치 배열 order에서 n개를 고른다.
+    cap이 있으면 같은 브랜드를 cap개까지만 담고, 그래도 n개가 안 차면 건너뛴 후보를 순서대로 채운다."""
+    if cap is None:
+        return list(order[:n])
+    pick, skipped, cnt = [], [], {}
+    for j in order:
+        b = brands[j]
+        if cnt.get(b, 0) < cap:
+            pick.append(j)
+            cnt[b] = cnt.get(b, 0) + 1
+            if len(pick) == n:
+                return pick
+        else:
+            skipped.append(j)
+    return pick + skipped[: n - len(pick)]
+
+
+def recommend(df, S, current_id, avoid=(), top_n=5, cnt=None, max_per_brand=None):
+    """max_per_brand: 한 브랜드에서 최대 몇 개까지 추천할지 (None이면 제한 없음)."""
     i = df.index[df["product_id"] == current_id][0]
     s = pd.Series(S[i], index=df.index).drop(i)
-    s = s[allowed(df, avoid)[s.index]]
-    top = s.sort_values(ascending=False).head(top_n)
-    cur = set(df.loc[i, "ingredient_standardized"]) - {None}
-    out = df.loc[top.index, ["product_id", "brand", "product_name", "life_stage"]].copy()
-    out["score"] = top.round(3).values
-    out["공통원료"] = [", ".join(sorted(cur & (set(df.loc[j, "ingredient_standardized"]) - {None}))[:4])
-                    for j in top.index]
-    out["원재료파싱"] = df.loc[top.index, "ingredient_parse_status"].values
+    s = s[allowed(df, avoid)[s.index]].sort_values(ascending=False)
+    picked = select_top(s.index.values, df["brand"].values, top_n, max_per_brand)
+    out = df.loc[picked, ["product_id", "brand", "product_name", "life_stage"]].copy()
+    out["score"] = s.loc[picked].round(3).values
+    out["공통원료"] = [", ".join(main_common(df.at[i, "doc"], df.at[j, "doc"])) for j in picked]
+    out["원재료파싱"] = df.loc[picked, "ingredient_parse_status"].values
     if cnt is not None:
-        out["영양근거"] = cnt[i, top.index].astype(int)
+        out["영양근거"] = cnt[i, picked].astype(int)
     return out.reset_index(drop=True)
 
 
