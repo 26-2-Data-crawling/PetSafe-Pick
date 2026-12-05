@@ -21,11 +21,32 @@ NUTRI_COLS = ["crude_protein", "crude_fat", "crude_fiber", "crude_ash", "moistur
 MODEL_NAME = "paraphrase-multilingual-MiniLM-L12-v2"
 
 
-def load_data(path=PATH):
+def _base_name(name):
+    """제품명에서 생산일 표기와 용량 표기를 뺀 이름."""
+    n = re.sub(r"\[\s*\d+\s*/\s*\d+\s*생산\s*\]", "", str(name))
+    n = re.sub(r"\d+(\.\d+)?\s*(kg|g)\b", "", n, flags=re.I)
+    return re.sub(r"\s+", " ", n).strip().lower()
+
+
+def drop_same_product(d):
+    """같은 제품이 생산일·용량 표기만 달리 여러 줄로 있는 경우 한 줄만 남긴다.
+    같은 브랜드에서 생산일·용량을 뺀 제품명이 같을 때만 같은 제품으로 본다. 이름이 다르면 별개 제품이다.
+    생산일 표기가 없는 이름을 대표로 남기고, 합쳐진 개수는 '동일제품수'에 기록한다."""
+    key = d["brand"].fillna("") + "#" + d["product_name"].map(_base_name)
+    d = d.assign(_k=key, 동일제품수=key.groupby(key).transform("size"))
+    dated = d["product_name"].str.contains(r"\[\s*\d+\s*/\s*\d+\s*생산\s*\]").astype(int)
+    keep = d.assign(_d=dated).sort_values("_d", kind="stable").drop_duplicates("_k").index
+    return d.loc[sorted(keep)].drop(columns="_k")
+
+
+def load_data(path=PATH, dedupe=True):
     d = pd.read_csv(path, encoding="utf-8-sig")
     for c in ("ingredient_tokens", "ingredient_standardized", "declared_allergens"):
         d[c] = d[c].apply(json.loads)
-    d = d[d["ingredients_raw"].notna()].reset_index(drop=True)   # 원재료 없는 제품은 후보 제외
+    d = d[d["ingredients_raw"].notna()]                      # 원재료 없는 제품은 후보 제외
+    if dedupe:
+        d = drop_same_product(d)
+    d = d.reset_index(drop=True)
     d["doc"] = [make_doc(t, s) for t, s in zip(d["ingredient_tokens"], d["ingredient_standardized"])]
     return d
 
@@ -187,3 +208,46 @@ def violation_rate(df, S, avoid, top_n=5):
             tot += 1
             bad += bool(set(df.loc[df["product_id"] == p, "declared_allergens"].iloc[0]) & set(avoid))
     return bad, tot
+
+
+# ---------- 최종 추천 함수 (Streamlit 등에서 호출) ----------
+FINAL_ALPHA, FINAL_BETA, FINAL_MAX_PER_BRAND = 0.5, 0.2, 3
+ALLERGEN_NOTE = "선언된 원재료 기준이며 미함유를 보증하지 않음"
+
+
+def build_model(encode_fn=None, path=PATH):
+    """최종 방식(R3: 원재료 의미 + 영양 + 생애주기)의 점수표를 한 번 만들어 둔다. 앱에서는 캐시해서 쓴다."""
+    df = load_data(path)
+    nut, cnt = nutrition_sim(df)
+    S = score_matrix("R3", df, sim_r1(df, encode_fn=encode_fn), nut, stage_match(df),
+                     alpha=FINAL_ALPHA, beta=FINAL_BETA)
+    return {"df": df, "S": S, "cnt": cnt}
+
+
+def _reliability(parse_status, n_nutri):
+    notes = []
+    if parse_status != "parsed":
+        notes.append("원재료 출처 검토 필요")
+    if n_nutri < 3:
+        notes.append("영양 비교 근거 부족")
+    return ", ".join(notes) if notes else "특이사항 없음"
+
+
+def get_recommendations(model, product_id, avoid=(), top_n=5, max_per_brand=FINAL_MAX_PER_BRAND):
+    """현재 사료(product_id)를 대체할 후보를 돌려준다.
+    avoid: 회피할 알레르기 그룹 목록 (예: ["chicken", "egg"]). 가능한 값은 ALLERGENS 참고.
+    반환 열: product_id, brand, product_name, life_stage, score, 공통원료, 원재료파싱, 영양근거,
+             신뢰도, 알레르기안내
+    후보가 top_n보다 적으면 있는 만큼만 돌려준다."""
+    df = model["df"]
+    avoid = tuple(avoid)
+    bad = [a for a in avoid if a not in ALLERGENS]
+    if bad:
+        raise ValueError(f"알 수 없는 알레르기 그룹: {bad}. 가능한 값: {ALLERGENS}")
+    if product_id not in set(df["product_id"]):
+        raise ValueError(f"추천 대상에 없는 제품입니다: {product_id}")
+    rec = recommend(df, model["S"], product_id, avoid, top_n, model["cnt"], max_per_brand)
+    rec["신뢰도"] = [_reliability(p, n) for p, n in zip(rec["원재료파싱"], rec["영양근거"])]
+    rec["알레르기안내"] = ALLERGEN_NOTE
+    return rec
+
