@@ -10,7 +10,7 @@ from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 
-from part_a_common import DOMAINS, ROOT, korean_percentages, percent, product, record, save, validate_url
+from part_a_common import DOMAINS, KOREAN_FIELDS, ROOT, korean_percentages, percent, product, record, save, validate_url
 
 NAMES = {"royalcanin": "Royal Canin", "nowfresh": "NOW FRESH", "naturalcore": "Natural Core"}
 FIELDS = {"crude protein": "crude_protein", "crude fat": "crude_fat",
@@ -106,23 +106,36 @@ def nowfresh(soup, row, logs):
 
 def royalcanin(soup, row, logs):
     text = soup.get_text(" ", strip=True)
+    # 일부 공식 페이지에서는 원료와 등록성분량 제목이 뒤바뀌어 있다.
+    swapped = re.search(
+        r"사용한 원료의 명칭\s*((?:조?단백질?|조지방)\s*\d[^※]*?)"
+        r"등록\s*성분량\s*(.+?)(?=※|급여\s*가이드|$)", text, re.S
+    )
+    if swapped:
+        text = (text[:swapped.start()] + "사용한 원료의 명칭 " + swapped[2]
+                + " 등록성분량 " + swapped[1] + text[swapped.end():])
     ingredients = re.search(
         r"사용한 원료의 명칭\s*[:：]?\s*(.*?)\s*(?=※|등록\s*성분량|ADDITIVES\s*\(|"
         r"ANALYTICAL CONSTITUENTS|급여\s*가이드|FEEDING INSTRUCTIONS|$)", text, re.S | re.I
     )
     if ingredients:
         row["ingredients_raw"] = ingredients[1].strip()
-    section = re.search(r"등록\s*성분량\s*(.*?)(?=※|급여\s*가이드|$)", text, re.S)
-    if section:
-        korean_percentages(row, logs, section[1], "official_html")
-    elif analytical := re.search(
-        r"ANALYTICAL CONSTITUENTS\s*:\s*(.*?)(?=FEEDING INSTRUCTIONS|급여\s*가이드|$)", text, re.S | re.I
+    fields = {**KOREAN_FIELDS, "단백질": "crude_protein", "지방": "crude_fat", "NFE": "carbohydrate"}
+    labels = "|".join(sorted(fields, key=len, reverse=True))
+    for section in re.finditer(r"등록\s*성분량\s*(.*?)(?=※|급여\s*가이드|사용한 원료|등록\s*성분량|RSA|$)", text, re.S):
+        for label, value, bound in re.findall(
+            rf"(?<![가-힣])({labels})\s*[:：]?\s*(\d+(?:\.\d+)?)\s*%\s*(이상|이하)?", section[1]
+        ):
+            percent(row, logs, fields[label], label, value, {"이상": "MIN", "이하": "MAX", "": ""}[bound], "official_html")
+    if analytical := re.search(
+        r"ANALYTICAL CONSTITU[EA]NTS\s*:\s*(.*?)(?=RSA|FEEDING INSTRUCTIONS|급여\s*가이드|$)", text, re.S | re.I
     ):
         fields = {"crude ash": "crude_ash", "crude fibre": "crude_fiber",
                   "crude fibres": "crude_fiber", "crude fiber": "crude_fiber",
                   "crude fibers": "crude_fiber", "crude protein": "crude_protein",
-                  "crude fat": "crude_fat", "moisture": "moisture"}
-        labels = "|".join([*sorted(fields, key=len, reverse=True), "protein", "fat content"])
+                  "crude fat": "crude_fat", "moisture": "moisture",
+                  "protein": "crude_protein", "fat content": "crude_fat"}
+        labels = "|".join(sorted(fields, key=len, reverse=True))
         for label, value in re.findall(rf"\b({labels})\s*:\s*(\d+(?:\.\d+)?)\s*%", analytical[1], re.I):
             percent(row, logs, fields.get(label.lower()), label, value, "", "official_html")
 
