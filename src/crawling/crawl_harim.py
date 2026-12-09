@@ -9,6 +9,11 @@ from bs4 import BeautifulSoup
 
 import json
 
+from urllib.parse import urljoin
+
+from selenium import webdriver
+from selenium.webdriver.chrome.options import Options
+
 
 REFERENCE_PATH = Path("data/reference/harim_volume_result.csv")
 RAW_OUTPUT_PATH = Path("data/raw/harim_raw.csv")
@@ -148,6 +153,93 @@ def extract_option_sizes(soup):
 
     return list(dict.fromkeys(sizes))
 
+def extract_nutrition_text(soup, page_text):
+    # 1차: 기존 텍스트 패턴
+    patterns = [
+        r"영양\s*정보\s*:?\s*(.*?)(?=\s*-\s*일일\s*권장\s*급여량)",
+        r"영양\s*정보\s*:?\s*(.*?)(?=일일\s*권장\s*급여량)",
+        r"영양정보\s*:?\s*(.*?)(?=일일\s*권장\s*급여량)",
+    ]
+
+    for pattern in patterns:
+        match = re.search(pattern, page_text or "", re.DOTALL)
+        if match:
+            value = re.sub(r"\s+", " ", match.group(1)).strip()
+
+            if value:
+                return value, "regex(page_text)"
+
+    # 2차: 영양성분 키워드가 포함된 HTML 요소 탐색
+    nutrition_keywords = [
+        "조단백질",
+        "조지방",
+        "조섬유",
+        "조회분",
+        "칼슘",
+        "인",
+        "수분",
+    ]
+
+    candidates = []
+
+    for tag in soup.find_all(["div", "p", "span", "td", "li"]):
+        value = tag.get_text(" ", strip=True)
+
+        if not value:
+            continue
+
+        keyword_count = sum(
+            keyword in value
+            for keyword in nutrition_keywords
+        )
+
+        if keyword_count >= 3:
+            candidates.append(
+                (keyword_count, len(value), value)
+            )
+
+    if candidates:
+        candidates.sort(
+            key=lambda x: (x[0], x[1]),
+            reverse=True,
+        )
+
+        return candidates[0][2], "html_keyword_fallback"
+
+    return "", "not_found"
+
+def extract_detail_image_urls_with_selenium(url):
+    options = Options()
+    options.add_argument("--headless=new")
+
+    driver = webdriver.Chrome(options=options)
+
+    try:
+        driver.get(url)
+        time.sleep(3)
+
+        detail_html = driver.execute_script(
+            "return document.querySelector('#prdDetail')?.innerHTML || ''"
+        )
+
+        image_paths = re.findall(
+            r'["\']([^"\']*/bb/[^"\']+\.(?:jpg|jpeg|png|gif))["\']',
+            detail_html,
+            flags=re.IGNORECASE,
+        )
+
+        image_paths = list(dict.fromkeys(image_paths))
+
+        image_urls = [
+            urljoin(url, path)
+            for path in image_paths
+        ]
+
+        return image_urls
+
+    finally:
+        driver.quit()
+
 
 def crawl_product(row):
     url = row["url"]
@@ -238,16 +330,11 @@ def crawl_product(row):
         else None
     )
 
-    nutrition_match = re.search(
-    	r"영양\s*정보:\s*(.*?)\s*-\s*일일\s*권장\s*급여량",
-    	text,
-    	re.DOTALL,
-    )
-
-    nutrition_text = (
-    	nutrition_match.group(1).strip()
-    	if nutrition_match
-    	else ""
+    nutrition_text, nutrition_extraction_method = (
+        extract_nutrition_text(
+            soup,
+            text,
+        )
     )
 
     ingredients_match = re.search(
@@ -400,7 +487,7 @@ def crawl_product(row):
             "original_unit": "",
             "condition": "",
             "nutrition_basis": "Unknown",
-            "extraction_method": "html",
+            "extraction_method": nutrition_extraction_method,
             "verified": False,
             "note": "nutrition detail unavailable in HTML",
         })
@@ -429,7 +516,7 @@ def crawl_product(row):
                 "original_unit": unit,
                 "condition": condition,
                 "nutrition_basis": "Unknown",
-                "extraction_method": "regex(html)",
+                "extraction_method": nutrition_extraction_method,
                 "verified": False,
                 "note": "",
             })

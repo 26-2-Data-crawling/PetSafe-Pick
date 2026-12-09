@@ -257,12 +257,24 @@ def build(root):
     merged, metadata, ids, conflict, source_counts = [], defaultdict(list), {}, set(), {}
     raw_rows, ingredient_failed = 0, set()
     for path in sources:
+        log = path.with_name(path.name.replace("_raw.csv", "_collection_log.csv"))
+        if path.name == "royalcanin_raw.csv":
+            path = path.with_name("royalcanin_raw_fix.csv")
+            log = log.with_name("royalcanin_collection_log_fix.csv")
+        elif path.name == "harim_raw.csv":
+            path = root / "data/processed/harim_nutrition_fixed.csv"
+            _, evidence = read_csv(path.with_name("harim_nutrition_evidence.csv"))
+            for item in evidence:
+                if item["status"] == "verified_filled":
+                    metadata[item["product_id"], "kcal_per_kg"].append({
+                        "normalized_value": item["kcal_per_kg"], "original_unit": "kcal/kg",
+                        "condition": "", "nutrition_basis": "Unknown", "verified": "True",
+                    })
         header, rows = read_csv(path)
         if header != columns:
             raise ValueError(f"RAW columns differ from schema: {path}")
         raw_rows += len(rows)
         source_counts[path.stem] = len(rows)
-        log = path.with_name(path.name.replace("_raw.csv", "_collection_log.csv"))
         if log.exists():
             _, logs = read_csv(log)
             for entry in logs:
@@ -333,6 +345,8 @@ def build(root):
                 issues.add(f"unverified_basis:{field}")
             if field in percentage or field in {"kcal_per_kg", "kcal_per_cup"}:
                 groups[field, basis, tuple(conditions)].append((key, number))
+        if not info:
+            continue
         if all(row[x] is not None for x in ("price", "weight_g", "price_per_100g")):
             if not math.isclose(row["price"] / row["weight_g"] * 100, row["price_per_100g"], abs_tol=.05, rel_tol=.005):
                 issues.add("price_weight_mismatch")
