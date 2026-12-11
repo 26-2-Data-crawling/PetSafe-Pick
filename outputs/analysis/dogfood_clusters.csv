@@ -1,115 +1,165 @@
-﻿product_id,brand,product_name,life_stage,crude_protein,crude_fat,crude_fiber,moisture,calcium,phosphorus,cluster,cluster_name
-acana_ap-ds-aca-freshwater-fish,ACANA,Freshwater Fish Recipe Dry Dog Food,all,29.0,17.0,6.0,12.0,1.2,1.0,1,고단백·고무기질형
-acana_ap-ds-aca-light-fit,ACANA,Light & Fit Recipe Dry Dog Food,adult,33.0,10.0,8.0,12.0,1.1,0.9,0,저지방·고섬유형
-acana_ap-ds-aca-meadowlands-dog,ACANA,"Highest Protein, Meadowland Recipe Dry Dog Food",all,33.0,17.0,6.0,12.0,1.4,1.0,1,고단백·고무기질형
-acana_ap-ds-aca-puppy-junior,ACANA,Puppy & Junior Recipe Dry Dog Food,puppy,31.0,19.0,5.0,12.0,1.2,1.0,1,고단백·고무기질형
-acana_ap-ds-aca-wild-atlantic-dog,ACANA,"Highest Protein, Wild Atlantic Recipe Dry Dog Food",all,33.0,17.0,6.0,12.0,1.3,1.1,1,고단백·고무기질형
-acana_ap-ns-aca-adult-small,ACANA,Adult Small Breed Recipe 건식 반려견 사료,adult,31.0,17.0,5.0,12.0,1.4,1.1,1,고단백·고무기질형
-acana_ap-ns-aca-adult,ACANA,Adult Dog Recipe Dry Dog Food,adult,29.0,17.0,5.0,12.0,1.3,1.0,1,고단백·고무기질형
-acana_ap-ns-aca-light-fit,ACANA,Light & Fit Recipe 건식 반려견 사료,,35.0,11.0,8.0,12.0,1.4,1.0,0,저지방·고섬유형
-acana_ap-ns-aca-pacifica,ACANA,"Highest Protein, Pacifica™ 건식 반려견 사료",all,35.0,17.0,6.0,12.0,1.3,1.0,1,고단백·고무기질형
-acana_ap-ns-aca-puppy-junior,ACANA,Puppy Recipe Dry Dog Food,puppy,33.0,20.0,5.0,12.0,1.5,1.1,1,고단백·고무기질형
-acana_ap-ns-aca-puppy-large,ACANA,Puppy Large Breed Recipe 건식 반려견 사료,puppy,33.0,15.0,6.0,12.0,1.4,1.0,1,고단백·고무기질형
-acana_ap-ns-aca-puppy-small,ACANA,Puppy Small Breed Recipe 건식 반려견 사료,puppy,33.0,20.0,5.0,12.0,1.5,1.1,1,고단백·고무기질형
-acana_ap-ns-aca-wild-prairie,ACANA,"Highest Protein, Wild Prairie™ 건식 반려견 사료",all,35.0,17.0,6.0,12.0,1.5,1.1,1,고단백·고무기질형
-anf_anf-6free-gold-indoor-dog-beef-salmon,ANF,ANF 식스프리골드 인도어 독 소고기&연어,adult,27.5,9.5,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-gold-indoor-dog-duck-salmon,ANF,ANF 식스프리골드 인도어 독 오리고기&연어,adult,27.5,9.5,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-gold-indoor-dog-lamb-rice,ANF,ANF 식스프리골드 인도어 독 양고기&쌀,adult,27.5,9.5,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-gold-indoor-dog-salmon-whitefish,ANF,ANF 식스프리골드 인도어 독 연어&흰살생선,adult,27.5,9.5,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-indoor-dog-beef,ANF,ANF 식스프리 인도어 독 소고기,adult,26.0,10.0,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-indoor-dog-duck,ANF,ANF 식스프리 인도어 독 오리고기,adult,26.0,10.0,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-indoor-dog-lamb,ANF,ANF 식스프리 인도어 독 양고기,adult,26.0,10.0,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-indoor-dog-salmon,ANF,ANF 식스프리 인도어 독 연어,adult,26.0,10.0,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-plus-indoor-dog-beef-salmon,ANF,ANF 식스프리플러스 인도어 독 소고기&연어,adult,27.0,10.0,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-plus-indoor-dog-duck-salmon,ANF,ANF 식스프리플러스 인도어 독 오리고기&연어,adult,27.0,10.0,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-plus-indoor-dog-lamb-rice,ANF,ANF 식스프리플러스 인도어 독 양고기&쌀,adult,27.0,10.0,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-plus-indoor-dog-salmon-whitefish,ANF,ANF 식스프리플러스 인도어 독 연어&흰살생선,adult,27.0,10.0,8.0,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-s-indoor-dog-beef,ANF,ANF 식스프리에스 인도어 독 소고기,adult,26.0,10.0,7.5,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-s-indoor-dog-duck,ANF,ANF 식스프리에스 인도어 독 오리고기,adult,26.0,10.0,7.5,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-s-indoor-dog-lamb,ANF,ANF 식스프리에스 인도어 독 양고기,adult,26.0,10.0,7.5,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-6free-s-indoor-dog-salmon,ANF,ANF 식스프리에스 인도어 독 연어,adult,26.0,10.0,7.5,12.0,1.2,1.0,0,저지방·고섬유형
-anf_anf-advantage-dog-canine,ANF,ANF 어드밴티지 독 캐나인,all,25.0,16.0,2.9,12.0,1.9,1.1,1,고단백·고무기질형
-anf_anf-holistic-dog-lamb-rice-medium-bite,ANF,ANF 홀리스틱 독 램앤라이스 미디움바이트,all,21.5,10.5,3.9,12.0,0.9,0.75,2,일반 균형형
-anf_anf-holistic-dog-lamb-rice-senior,ANF,ANF 홀리스틱 독 램앤라이스 시니어,all,21.5,8.5,3.7,12.0,1.05,0.8,2,일반 균형형
-anf_anf-holistic-dog-lamb-rice-small-bite,ANF,ANF 홀리스틱 독 램앤라이스 스몰바이트,all,22.5,10.5,4.0,12.0,1.0,0.8,2,일반 균형형
-anf_anf-lamb28-dog,ANF,ANF 램28 독,all,28.0,12.0,4.0,12.0,2.6,1.4,1,고단백·고무기질형
-anf_anf-life-stage-dog-3-adult,ANF,ANF 독 3단계 어덜트,adult,26.0,12.0,2.4,10.0,1.0,0.7,2,일반 균형형
-anf_anf-life-stage-dog-4-adult,ANF,ANF 독 4단계 어덜트,adult,20.0,8.0,1.8,25.0,1.1,0.6,3,고수분·저지방형
-anf_anf-life-stage-dog-5-aging,ANF,ANF 독 5단계 에이징,senior,20.0,7.5,2.5,25.0,0.9,0.6,3,고수분·저지방형
-anf_anf-life-stage-dog-6-aging,ANF,ANF 독 6단계 에이징,senior,18.5,6.5,2.9,25.0,0.98,0.5,3,고수분·저지방형
-anf_anf-soft-dog-soft-chicken,ANF,ANF 독 소프트 치킨,all,21.0,9.0,3.0,25.0,1.0,0.6,3,고수분·저지방형
-anf_anf-soft-dog-soft-salmon,ANF,ANF 독 소프트 연어,all,22.0,10.0,3.0,25.0,1.0,0.6,3,고수분·저지방형
-anf_anf-vetter-plus-dog-adult-7-plus,ANF,ANF 베터플러스 독 어덜트 7+,adult,21.0,9.0,1.7,25.0,1.3,0.8,3,고수분·저지방형
-anf_anf-vetter-plus-dog-aging-11-plus,ANF,ANF 베터플러스 독 에이징 11+,senior,23.0,8.0,2.4,25.0,1.1,0.8,3,고수분·저지방형
-anf_anf-vetter-plus-dog-allergy-care,ANF,ANF 베터플러스 독 알러지 케어,adult,25.0,11.0,3.5,9.2,1.2,0.8,2,일반 균형형
-anf_anf-vetter-plus-dog-digestive-care,ANF,ANF 베터플러스 독 다이제스티브 케어,adult,27.0,15.0,2.6,9.5,1.4,0.8,1,고단백·고무기질형
-anf_anf-vetter-plus-dog-joint-care,ANF,ANF 베터플러스 독 조인트 케어,adult,25.0,11.0,3.1,12.0,1.2,1.0,1,고단백·고무기질형
-anf_anf-vetter-plus-dog-weight-care,ANF,ANF 베터플러스 독 웨이트 케어,adult,27.0,11.0,3.8,8.4,1.3,0.8,1,고단백·고무기질형
-harim_1303,Harim Pet Food,더리얼 그레인프리 오븐베이크드 소고기 어덜트,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_1307,Harim Pet Food,더리얼 그레인프리 오븐베이크드 양고기 어덜트,adult,25.0,15.0,4.0,10.0,1.0,0.7,2,일반 균형형
-harim_1305,Harim Pet Food,더리얼 그레인프리 오븐베이크드 연어 어덜트,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_1304,Harim Pet Food,더리얼 그레인프리 오븐베이크드 소고기 시니어,senior,24.0,14.0,4.0,10.0,0.9,0.7,2,일반 균형형
-harim_1293,Harim Pet Food,더리얼 그레인프리 크런치 닭고기 시니어,senior,24.0,14.0,4.0,10.0,0.7,0.6,2,일반 균형형
-harim_1296,Harim Pet Food,더리얼 그레인프리 크런치 소고기 시니어,senior,24.0,14.0,4.0,10.0,0.9,0.7,2,일반 균형형
-harim_1291,Harim Pet Food,더리얼 그레인프리 크런치 닭고기 퍼피,puppy,27.0,17.0,4.0,10.0,1.0,0.8,2,일반 균형형
-harim_1297,Harim Pet Food,더리얼 그레인프리 크런치 돼지고기 어덜트,adult,25.0,15.0,4.0,10.0,1.0,0.7,2,일반 균형형
-harim_1306,Harim Pet Food,더리얼 그레인프리 오븐베이크드 돼지고기 어덜트,adult,25.0,15.0,4.0,10.0,1.0,0.7,2,일반 균형형
-harim_1300,Harim Pet Food,더리얼 그레인프리 오븐베이크드 닭고기 퍼피,puppy,27.0,17.0,4.0,10.0,1.0,0.8,2,일반 균형형
-harim_1301,Harim Pet Food,더리얼 그레인프리 오븐베이크드 닭고기 어덜트,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_1302,Harim Pet Food,더리얼 그레인프리 오븐베이크드 닭고기 시니어,senior,24.0,14.0,4.0,10.0,0.7,0.6,2,일반 균형형
-harim_1265,Harim Pet Food,밥이보약 DOG 탄탄한 성장,,27.0,16.0,4.0,10.0,1.0,0.9,2,일반 균형형
-harim_1712,Harim Pet Food,밥이보약 DOG 든든한면역,,23.0,11.0,4.0,10.0,0.9,0.7,2,일반 균형형
-harim_1479,Harim Pet Food,더리얼로우 닭고기 시니어,senior,45.0,25.0,3.5,6.0,0.9,0.8,4,초고단백·고지방·저수분형
-harim_1480,Harim Pet Food,더리얼로우 닭고기 어덜트,adult,46.0,27.0,3.5,6.0,1.0,0.9,4,초고단백·고지방·저수분형
-harim_1481,Harim Pet Food,더리얼로우 닭고기 퍼피,puppy,48.0,28.0,3.0,6.0,1.2,1.0,4,초고단백·고지방·저수분형
-harim_1478,Harim Pet Food,더리얼로우 돼지고기 어덜트,adult,45.0,23.0,3.5,6.0,0.9,0.8,4,초고단백·고지방·저수분형
-harim_1295,Harim Pet Food,더리얼 그레인프리 크런치 연어 어덜트,adult,24.0,14.0,4.0,10.0,0.7,0.6,2,일반 균형형
-harim_1298,Harim Pet Food,더리얼 그레인프리 크런치 양고기 어덜트,adult,25.0,15.0,4.0,10.0,1.0,0.7,2,일반 균형형
-harim_1261,Harim Pet Food,밥이보약 DOG 튼튼한 관절,,24.0,12.0,4.0,10.0,0.9,0.8,2,일반 균형형
-harim_1477,Harim Pet Food,더리얼로우 오리 어덜트,adult,47.0,29.0,3.5,6.0,1.0,0.9,4,초고단백·고지방·저수분형
-harim_1263,Harim Pet Food,밥이보약 DOG 건강한 장,,22.0,8.0,4.0,10.0,0.9,0.7,2,일반 균형형
-harim_1260,Harim Pet Food,밥이보약 DOG 활기찬 노후,senior,22.0,12.0,4.0,10.0,0.8,0.7,2,일반 균형형
-harim_1038,Harim Pet Food,[12/04생산] 가장맛있는시간30일 스마트 발란스 UP 다이어트 500g,adult,23.0,7.0,6.0,10.0,0.9,0.7,2,일반 균형형
-harim_816,Harim Pet Food,[12/07생산] 가장맛있는시간30일 그레인프리 오븐베이크드 돼지고기 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_739,Harim Pet Food,[12/09생산] 가장맛있는시간30일 그레인프리 크런치 닭고기 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_817,Harim Pet Food,[12/23생산] 가장맛있는시간30일 그레인프리 크런치 돼지고기 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_742,Harim Pet Food,[12/01생산] 가장맛있는시간30일 그레인프리 크런치 연어 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_737,Harim Pet Food,[12/01생산] 가장맛있는시간30일 그레인프리 오븐베이크드 연어 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_741,Harim Pet Food,[11/30생산] 가장맛있는시간30일 그레인프리 크런치 소고기 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_736,Harim Pet Food,[11/30생산] 가장맛있는시간30일 그레인프리 오븐베이크드 소고기 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_734,Harim Pet Food,[12/02생산] 가장맛있는시간30일 그레인프리 오븐베이크드 닭고기 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_819,Harim Pet Food,[12/02생산] 가장맛있는시간30일 그레인프리 크런치 양고기 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_818,Harim Pet Food,[12/03생산] 가장맛있는시간30일 그레인프리 오븐베이크드 양고기 어덜트 500g,adult,25.0,15.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_735,Harim Pet Food,[12/04생산] 가장맛있는시간30일 그레인프리 오븐베이크드 닭고기 시니어 500g,senior,24.0,14.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_733,Harim Pet Food,[12/04생산] 가장맛있는시간30일 그레인프리 오븐베이크드 닭고기 퍼피 500g,puppy,27.0,17.0,5.0,10.0,1.0,0.8,2,일반 균형형
-harim_740,Harim Pet Food,[12/04생산] 가장맛있는시간30일 그레인프리 크런치 닭고기 시니어 500g,senior,24.0,14.0,5.0,10.0,0.7,0.6,2,일반 균형형
-harim_738,Harim Pet Food,[12/28생산] 가장맛있는시간30일 그레인프리 크런치 닭고기 퍼피 500g,puppy,27.0,17.0,5.0,10.0,1.0,0.8,2,일반 균형형
-naturalcore_97,Natural Core,에코밸류 S1 멀티프로테인,,24.0,12.0,4.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_95,Natural Core,에코밸류 S2 램,,24.0,12.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_15,Natural Core,에코1 램,all,24.0,12.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_21,Natural Core,에코2 덕,,24.0,12.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_32,Natural Core,에코10 베지테리안,,22.0,10.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_24,Natural Core,에코4 S/D 덕,,19.0,8.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_25,Natural Core,에코5a 퍼피(양고기),puppy,28.0,15.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_26,Natural Core,에코5b 퍼피(살몬),puppy,30.0,15.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_27,Natural Core,에코6 살몬,,23.0,12.0,6.0,10.0,1.0,0.5,2,일반 균형형
-naturalcore_30,Natural Core,에코9a 시니어 덕,senior,19.0,8.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_31,Natural Core,에코9b 시니어 살몬,senior,21.0,7.0,6.0,10.0,1.0,0.5,2,일반 균형형
-naturalcore_577,Natural Core,센시티브케어 베지,,22.0,10.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_579,Natural Core,센시티브케어 밀웜,,24.0,13.0,6.0,12.0,0.9,0.7,2,일반 균형형
-naturalcore_881,Natural Core,센시티브케어 바다 물메기,,24.0,13.0,6.0,12.0,1.0,0.8,2,일반 균형형
-naturalcore_1673,Natural Core,어드밴티지 살몬 2kg,,24.0,12.0,3.0,14.0,1.1,0.9,2,일반 균형형
-naturalcore_1676,Natural Core,어드밴티지 덕 앤 치킨 2kg,,25.1,10.5,1.9,14.0,1.3,0.9,1,고단백·고무기질형
-naturalcore_969,Natural Core,에코플러스1 그레인프리 치킨&연어 2kg,,24.0,12.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_968,Natural Core,에코플러스4 유기농 70% 오리 2kg,,24.0,12.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_971,Natural Core,에코플러스3 유기농 70% 연어 2kg,,24.0,12.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_975,Natural Core,에코플러스6 유기농 70% 소 2kg,,24.0,12.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_977,Natural Core,에코플러스5 유기농 70% 양 2kg,all,24.0,12.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_100,Natural Core,강아지 베네 M50 치킨&연어,,24.0,12.0,4.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_1486,Natural Core,강아지 베네 M50 칠면조&연어 2kg,,24.0,12.0,6.0,12.0,0.9,0.7,2,일반 균형형
-naturalcore_101,Natural Core,강아지 베네 M32 7.2kg,,23.0,12.0,6.0,12.0,0.9,0.4,2,일반 균형형
-naturalcore_105,Natural Core,허브 2 살몬 6kg,,23.0,10.0,6.0,12.0,0.9,0.4,2,일반 균형형
-royalcanin_2210,Royal Canin,치와와 어덜트,adult,26.0,14.0,3.0,10.5,0.6,0.48,2,일반 균형형
-royalcanin_2442,Royal Canin,독 더마컴포트 미디엄,,22.0,15.0,2.4,10.5,0.63,0.48,2,일반 균형형
-royalcanin_1221,Royal Canin,미니 덴탈 케어,,21.0,14.0,3.1,10.5,0.96,0.64,2,일반 균형형
-royalcanin_1255,Royal Canin,포메라니안   어덜트,adult,24.0,14.0,2.6,10.5,0.6,0.48,2,일반 균형형
+﻿product_id,brand,product_name,life_stage,crude_protein,crude_fat,crude_fiber,calcium,phosphorus,cluster,cluster_name,cluster_model,analysis_version
+acana_ap-ds-aca-freshwater-fish,ACANA,Freshwater Fish Recipe Dry Dog Food,all,29.0,17.0,6.0,1.2,1.0,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ds-aca-light-fit,ACANA,Light & Fit Recipe Dry Dog Food,adult,33.0,10.0,8.0,1.1,0.9,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ds-aca-meadowlands-dog,ACANA,"Highest Protein, Meadowland Recipe Dry Dog Food",all,33.0,17.0,6.0,1.4,1.0,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ds-aca-puppy-junior,ACANA,Puppy & Junior Recipe Dry Dog Food,puppy,31.0,19.0,5.0,1.2,1.0,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ds-aca-wild-atlantic-dog,ACANA,"Highest Protein, Wild Atlantic Recipe Dry Dog Food",all,33.0,17.0,6.0,1.3,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ns-aca-adult-small,ACANA,Adult Small Breed Recipe 건식 반려견 사료,adult,31.0,17.0,5.0,1.4,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ns-aca-adult,ACANA,Adult Dog Recipe Dry Dog Food,adult,29.0,17.0,5.0,1.3,1.0,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ns-aca-light-fit,ACANA,Light & Fit Recipe 건식 반려견 사료,,35.0,11.0,8.0,1.4,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ns-aca-pacifica,ACANA,"Highest Protein, Pacifica™ 건식 반려견 사료",all,35.0,17.0,6.0,1.3,1.0,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ns-aca-puppy-junior,ACANA,Puppy Recipe Dry Dog Food,puppy,33.0,20.0,5.0,1.5,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ns-aca-puppy-large,ACANA,Puppy Large Breed Recipe 건식 반려견 사료,puppy,33.0,15.0,6.0,1.4,1.0,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ns-aca-puppy-small,ACANA,Puppy Small Breed Recipe 건식 반려견 사료,puppy,33.0,20.0,5.0,1.5,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+acana_ap-ns-aca-wild-prairie,ACANA,"Highest Protein, Wild Prairie™ 건식 반려견 사료",all,35.0,17.0,6.0,1.5,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-gold-indoor-dog-beef-salmon,ANF,ANF 식스프리골드 인도어 독 소고기&연어,adult,27.5,9.5,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-gold-indoor-dog-duck-salmon,ANF,ANF 식스프리골드 인도어 독 오리고기&연어,adult,27.5,9.5,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-gold-indoor-dog-lamb-rice,ANF,ANF 식스프리골드 인도어 독 양고기&쌀,adult,27.5,9.5,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-gold-indoor-dog-salmon-whitefish,ANF,ANF 식스프리골드 인도어 독 연어&흰살생선,adult,27.5,9.5,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-indoor-dog-beef,ANF,ANF 식스프리 인도어 독 소고기,adult,26.0,10.0,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-indoor-dog-duck,ANF,ANF 식스프리 인도어 독 오리고기,adult,26.0,10.0,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-indoor-dog-lamb,ANF,ANF 식스프리 인도어 독 양고기,adult,26.0,10.0,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-indoor-dog-salmon,ANF,ANF 식스프리 인도어 독 연어,adult,26.0,10.0,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-plus-indoor-dog-beef-salmon,ANF,ANF 식스프리플러스 인도어 독 소고기&연어,adult,27.0,10.0,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-plus-indoor-dog-duck-salmon,ANF,ANF 식스프리플러스 인도어 독 오리고기&연어,adult,27.0,10.0,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-plus-indoor-dog-lamb-rice,ANF,ANF 식스프리플러스 인도어 독 양고기&쌀,adult,27.0,10.0,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-plus-indoor-dog-salmon-whitefish,ANF,ANF 식스프리플러스 인도어 독 연어&흰살생선,adult,27.0,10.0,8.0,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-s-indoor-dog-beef,ANF,ANF 식스프리에스 인도어 독 소고기,adult,26.0,10.0,7.5,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-s-indoor-dog-duck,ANF,ANF 식스프리에스 인도어 독 오리고기,adult,26.0,10.0,7.5,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-s-indoor-dog-lamb,ANF,ANF 식스프리에스 인도어 독 양고기,adult,26.0,10.0,7.5,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-6free-s-indoor-dog-salmon,ANF,ANF 식스프리에스 인도어 독 연어,adult,26.0,10.0,7.5,1.2,1.0,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+anf_anf-advantage-dog-canine,ANF,ANF 어드밴티지 독 캐나인,all,25.0,16.0,2.9,1.9,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-holistic-dog-lamb-rice-medium-bite,ANF,ANF 홀리스틱 독 램앤라이스 미디움바이트,all,21.5,10.5,3.9,0.9,0.75,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-holistic-dog-lamb-rice-senior,ANF,ANF 홀리스틱 독 램앤라이스 시니어,all,21.5,8.5,3.7,1.05,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-holistic-dog-lamb-rice-small-bite,ANF,ANF 홀리스틱 독 램앤라이스 스몰바이트,all,22.5,10.5,4.0,1.0,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-lamb28-dog,ANF,ANF 램28 독,all,28.0,12.0,4.0,2.6,1.4,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-life-stage-dog-3-adult,ANF,ANF 독 3단계 어덜트,adult,26.0,12.0,2.4,1.0,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-life-stage-dog-4-adult,ANF,ANF 독 4단계 어덜트,adult,20.0,8.0,1.8,1.1,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-life-stage-dog-5-aging,ANF,ANF 독 5단계 에이징,senior,20.0,7.5,2.5,0.9,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-life-stage-dog-6-aging,ANF,ANF 독 6단계 에이징,senior,18.5,6.5,2.9,0.98,0.5,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-soft-dog-soft-chicken,ANF,ANF 독 소프트 치킨,all,21.0,9.0,3.0,1.0,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-soft-dog-soft-salmon,ANF,ANF 독 소프트 연어,all,22.0,10.0,3.0,1.0,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-vetter-plus-dog-adult-7-plus,ANF,ANF 베터플러스 독 어덜트 7+,adult,21.0,9.0,1.7,1.3,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-vetter-plus-dog-aging-11-plus,ANF,ANF 베터플러스 독 에이징 11+,senior,23.0,8.0,2.4,1.1,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-vetter-plus-dog-allergy-care,ANF,ANF 베터플러스 독 알러지 케어,adult,25.0,11.0,3.5,1.2,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-vetter-plus-dog-digestive-care,ANF,ANF 베터플러스 독 다이제스티브 케어,adult,27.0,15.0,2.6,1.4,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-vetter-plus-dog-joint-care,ANF,ANF 베터플러스 독 조인트 케어,adult,25.0,11.0,3.1,1.2,1.0,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+anf_anf-vetter-plus-dog-weight-care,ANF,ANF 베터플러스 독 웨이트 케어,adult,27.0,11.0,3.8,1.3,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1303,Harim Pet Food,더리얼 그레인프리 오븐베이크드 소고기 어덜트,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1307,Harim Pet Food,더리얼 그레인프리 오븐베이크드 양고기 어덜트,adult,25.0,15.0,4.0,1.0,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1305,Harim Pet Food,더리얼 그레인프리 오븐베이크드 연어 어덜트,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1304,Harim Pet Food,더리얼 그레인프리 오븐베이크드 소고기 시니어,senior,24.0,14.0,4.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1293,Harim Pet Food,더리얼 그레인프리 크런치 닭고기 시니어,senior,24.0,14.0,4.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1296,Harim Pet Food,더리얼 그레인프리 크런치 소고기 시니어,senior,24.0,14.0,4.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1291,Harim Pet Food,더리얼 그레인프리 크런치 닭고기 퍼피,puppy,27.0,17.0,4.0,1.0,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1297,Harim Pet Food,더리얼 그레인프리 크런치 돼지고기 어덜트,adult,25.0,15.0,4.0,1.0,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1306,Harim Pet Food,더리얼 그레인프리 오븐베이크드 돼지고기 어덜트,adult,25.0,15.0,4.0,1.0,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1300,Harim Pet Food,더리얼 그레인프리 오븐베이크드 닭고기 퍼피,puppy,27.0,17.0,4.0,1.0,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1301,Harim Pet Food,더리얼 그레인프리 오븐베이크드 닭고기 어덜트,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1302,Harim Pet Food,더리얼 그레인프리 오븐베이크드 닭고기 시니어,senior,24.0,14.0,4.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1265,Harim Pet Food,밥이보약 DOG 탄탄한 성장,,27.0,16.0,4.0,1.0,0.9,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_531,Harim Pet Food,밥이보약 DOG 알맞은 체중,,23.0,7.0,6.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1258,Harim Pet Food,밥이보약 DOG 빛나는 피모,,24.0,12.0,4.0,0.9,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1712,Harim Pet Food,밥이보약 DOG 든든한면역,,23.0,11.0,4.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1289,Harim Pet Food,더리얼 크런치 오리 퍼피,puppy,28.0,18.0,5.0,1.0,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1479,Harim Pet Food,더리얼로우 닭고기 시니어,senior,45.0,25.0,3.5,0.9,0.8,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1480,Harim Pet Food,더리얼로우 닭고기 어덜트,adult,46.0,27.0,3.5,1.0,0.9,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1481,Harim Pet Food,더리얼로우 닭고기 퍼피,puppy,48.0,28.0,3.0,1.2,1.0,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1478,Harim Pet Food,더리얼로우 돼지고기 어덜트,adult,45.0,23.0,3.5,0.9,0.8,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1290,Harim Pet Food,더리얼 크런치 연어 시니어,senior,24.0,14.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1287,Harim Pet Food,더리얼 크런치 오리 어덜트,adult,26.0,16.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1283,Harim Pet Food,더리얼 크런치 닭고기 퍼피,puppy,28.0,18.0,5.0,1.0,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1286,Harim Pet Food,더리얼 크런치 소고기 어덜트,adult,26.0,16.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1288,Harim Pet Food,더리얼 크런치 연어 어덜트,adult,26.0,16.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1284,Harim Pet Food,더리얼 크런치 닭고기 어덜트,adult,26.0,16.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1285,Harim Pet Food,더리얼 크런치 닭고기 시니어,senior,24.0,14.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1295,Harim Pet Food,더리얼 그레인프리 크런치 연어 어덜트,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1298,Harim Pet Food,더리얼 그레인프리 크런치 양고기 어덜트,adult,25.0,15.0,4.0,1.0,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1261,Harim Pet Food,밥이보약 DOG 튼튼한 관절,,24.0,12.0,4.0,0.9,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1267,Harim Pet Food,밥이보약 DOG 튼튼한관절 라지바이트,,24.0,12.0,4.0,0.9,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1477,Harim Pet Food,더리얼로우 오리 어덜트,adult,47.0,29.0,3.5,1.0,0.9,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1263,Harim Pet Food,밥이보약 DOG 건강한 장,,22.0,8.0,4.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1266,Harim Pet Food,밥이보약 DOG 토탈웰빙 라지바이트,,23.0,11.0,4.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1264,Harim Pet Food,밥이보약 DOG 토탈웰빙,,23.0,11.0,4.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1260,Harim Pet Food,밥이보약 DOG 활기찬 노후,senior,22.0,12.0,4.0,0.8,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1038,Harim Pet Food,[12/04생산] 가장맛있는시간30일 스마트 발란스 UP 다이어트 500g,adult,23.0,7.0,6.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_816,Harim Pet Food,[12/07생산] 가장맛있는시간30일 그레인프리 오븐베이크드 돼지고기 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_739,Harim Pet Food,[12/09생산] 가장맛있는시간30일 그레인프리 크런치 닭고기 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_744,Harim Pet Food,[12/10생산] 가장맛있는시간30일 스마트 발란스 시니어 500g,senior,22.0,12.0,4.0,0.8,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_817,Harim Pet Food,[12/23생산] 가장맛있는시간30일 그레인프리 크런치 돼지고기 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_742,Harim Pet Food,[12/01생산] 가장맛있는시간30일 그레인프리 크런치 연어 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_737,Harim Pet Food,[12/01생산] 가장맛있는시간30일 그레인프리 오븐베이크드 연어 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_741,Harim Pet Food,[11/30생산] 가장맛있는시간30일 그레인프리 크런치 소고기 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_736,Harim Pet Food,[11/30생산] 가장맛있는시간30일 그레인프리 오븐베이크드 소고기 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_734,Harim Pet Food,[12/02생산] 가장맛있는시간30일 그레인프리 오븐베이크드 닭고기 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_819,Harim Pet Food,[12/02생산] 가장맛있는시간30일 그레인프리 크런치 양고기 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_818,Harim Pet Food,[12/03생산] 가장맛있는시간30일 그레인프리 오븐베이크드 양고기 어덜트 500g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_735,Harim Pet Food,[12/04생산] 가장맛있는시간30일 그레인프리 오븐베이크드 닭고기 시니어 500g,senior,24.0,14.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_733,Harim Pet Food,[12/04생산] 가장맛있는시간30일 그레인프리 오븐베이크드 닭고기 퍼피 500g,puppy,27.0,17.0,5.0,1.0,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_740,Harim Pet Food,[12/04생산] 가장맛있는시간30일 그레인프리 크런치 닭고기 시니어 500g,senior,24.0,14.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_688,Harim Pet Food,더리얼 크런치 슈퍼푸드 오리 어덜트 1.6kg,adult,26.0,16.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_517,Harim Pet Food,더리얼 그레인프리 크런치 소고기 어덜트 200g,adult,25.0,15.0,5.0,0.7,0.6,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_738,Harim Pet Food,[12/28생산] 가장맛있는시간30일 그레인프리 크런치 닭고기 퍼피 500g,puppy,27.0,17.0,5.0,1.0,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+harim_1976,Harim Pet Food,[빠른배송] 밥이보약 DOG 든든한 면역 2kg (단독 구매 전용),,23.0,11.0,4.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-adult-large-breed-dry,Hill's Science Diet,"어덜트 라지브리드 (치킨, 보리)",adult,23.9,14.7,2.1,0.75,0.56,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-adult-light-small-paws-breed-dry,Hill's Science Diet,어덜트 라이트 스몰 앤 미니 치킨밀 & 보리 & 현미 레시피,adult,24.9,8.2,12.2,1.06,0.7,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-adult-oral-care-dry,Hill's Science Diet,"어덜트 오랄 케어 치킨, 현미 & 보리 레시피",adult,24.7,15.8,10.1,0.88,0.7,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-adult-perfect-digestion-salmon-oats-rice-dry,Hill's Science Diet,"어덜트 퍼펙트 다이제스천(연어, 통귀리, 현미)",adult,25.0,15.5,2.5,0.88,0.73,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-adult-perfect-digestion-small-bites-dry,Hill's Science Diet,"어덜트 퍼펙트 다이제스천 스몰 바이트(치킨, 현미, 통귀리)",adult,25.0,14.5,2.1,0.95,0.75,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-adult-salmon-brown-rice-dry,Hill's Science Diet,어덜트 연어 & 현미 레시피,adult,25.0,15.5,3.7,0.99,0.71,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-adult-sensitive-stomach-skin-small-mini-chicken-dry,Hill's Science Diet,어덜트 센서티브 스토막&스킨 스몰&미니 치킨 레시피,adult,25.9,15.8,1.2,0.97,0.79,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-adult-small-bites-dry,Hill's Science Diet,어덜트 스몰 바이트 치킨&보리,adult,24.0,15.1,1.7,0.76,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-adult-small-paws-breed-dry,Hill's Science Diet,어덜트 스몰 앤 미니 치킨 & 현미 레시피,adult,25.0,15.3,1.5,0.84,0.76,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-canine-adult-sensitive-stomach-skin-chicken-dry,Hill's Science Diet,어덜트 센서티브 스토막 앤 스킨,adult,25.0,16.8,1.4,0.95,0.78,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-mature-adult-7-perfect-digestion-small-bites-dry,Hill's Science Diet,"어덜트 7+ 퍼펙트 다이제스천 스몰 바이트(치킨, 통귀리, 현미)",,21.0,13.0,2.2,0.92,0.65,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-mature-adult-large-breed-dry,Hill's Science Diet,"어덜트 6+ 라지 브리드 치킨밀, 보리 & 쌀 레시피",,18.7,13.5,2.4,1.15,0.68,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-mature-adult-small-bites-dry,Hill's Science Diet,"어덜트 7+ 스몰 바이트 (치킨, 밀, 보리)",,19.0,13.7,2.4,1.18,0.69,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-oral-adult-oral-care-small-mini-dry,Hill's Science Diet,어덜트 오랄 케어 스몰 & 미니 치킨 & 보리 레시피,adult,25.2,16.4,10.0,0.72,0.62,2,고섬유·저지방형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-puppy-large-breed-dry,Hill's Science Diet,퍼피 라지 브리드 치킨 & 현미,puppy,26.3,15.4,2.4,1.16,0.95,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-puppy-sensitive-stomach-skin-salmon-brown-rice-dry,Hill's Science Diet,퍼피 센서티브 스토막 & 스킨 연어 & 현미 레시피,puppy,30.7,19.8,1.4,1.18,0.91,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-puppy-small-bites-dry,Hill's Science Diet,퍼피 스몰 바이트 치킨&보리 레시피,puppy,27.8,19.0,2.5,1.54,1.26,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-puppy-small-paws-breed-dry,Hill's Science Diet,퍼피 스몰&미니 치킨 & 현미 레시피,puppy,28.9,19.7,2.3,1.58,1.31,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+hills_science-diet-senior-11-small-paws-dry,Hill's Science Diet,"어덜트 11+ 스몰 앤 미니 치킨, 현미 & 보리 레시피",,22.5,17.9,1.8,0.89,0.68,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_97,Natural Core,에코밸류 S1 멀티프로테인,,24.0,12.0,4.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_95,Natural Core,에코밸류 S2 램,,24.0,12.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_15,Natural Core,에코1 램,all,24.0,12.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_21,Natural Core,에코2 덕,,24.0,12.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_32,Natural Core,에코10 베지테리안,,22.0,10.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_24,Natural Core,에코4 S/D 덕,,19.0,8.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_25,Natural Core,에코5a 퍼피(양고기),puppy,28.0,15.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_26,Natural Core,에코5b 퍼피(살몬),puppy,30.0,15.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_27,Natural Core,에코6 살몬,,23.0,12.0,6.0,1.0,0.5,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_30,Natural Core,에코9a 시니어 덕,senior,19.0,8.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_31,Natural Core,에코9b 시니어 살몬,senior,21.0,7.0,6.0,1.0,0.5,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_577,Natural Core,센시티브케어 베지,,22.0,10.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_579,Natural Core,센시티브케어 밀웜,,24.0,13.0,6.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_881,Natural Core,센시티브케어 바다 물메기,,24.0,13.0,6.0,1.0,0.8,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_1673,Natural Core,어드밴티지 살몬 2kg,,24.0,12.0,3.0,1.1,0.9,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_1676,Natural Core,어드밴티지 덕 앤 치킨 2kg,,25.1,10.5,1.9,1.3,0.9,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_969,Natural Core,에코플러스1 그레인프리 치킨&연어 2kg,,24.0,12.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_968,Natural Core,에코플러스4 유기농 70% 오리 2kg,,24.0,12.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_971,Natural Core,에코플러스3 유기농 70% 연어 2kg,,24.0,12.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_975,Natural Core,에코플러스6 유기농 70% 소 2kg,,24.0,12.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_977,Natural Core,에코플러스5 유기농 70% 양 2kg,all,24.0,12.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_100,Natural Core,강아지 베네 M50 치킨&연어,,24.0,12.0,4.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_1486,Natural Core,강아지 베네 M50 칠면조&연어 2kg,,24.0,12.0,6.0,0.9,0.7,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_101,Natural Core,강아지 베네 M32 7.2kg,,23.0,12.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+naturalcore_105,Natural Core,허브 2 살몬 6kg,,23.0,10.0,6.0,0.9,0.4,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+orijen_fittrim,ORIJEN,Fit & Trim,adult,40.0,13.0,8.0,1.4,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+orijen_original,ORIJEN,Original,all,38.0,18.0,5.0,1.4,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+orijen_puppy,ORIJEN,Puppy,puppy,38.0,20.0,5.0,1.4,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+orijen_puppylrg,ORIJEN,Puppy Large,puppy,38.0,16.0,6.0,1.3,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+orijen_senior,ORIJEN,Senior,senior,38.0,15.0,6.0,1.3,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+orijen_sixfish,ORIJEN,Six Fish,all,38.0,18.0,5.0,1.5,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+orijen_small-breed,ORIJEN,Small Breed,all,39.0,18.0,4.0,1.4,1.1,1,고단백·고지방·고미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_3007,Royal Canin,맥시 어덜트,adult,24.0,15.0,2.3,0.93,0.65,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_3001,Royal Canin,미니 어덜트,adult,25.0,14.0,2.4,0.96,0.72,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_2434,Royal Canin,미니 인도어 어덜트,adult,19.0,12.0,2.8,0.76,0.56,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_2435,Royal Canin,미니 인도어 시니어,senior,22.0,12.0,2.8,0.64,0.48,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_2447,Royal Canin,미니 다이제스티브 케어,,28.0,20.0,2.8,0.65,0.57,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_1003,Royal Canin,엑스스몰 어덜트,adult,22.0,16.0,2.5,0.73,0.56,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_2441,Royal Canin,미니 더마컴포트,,23.5,15.0,2.4,0.48,0.48,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_2210,Royal Canin,치와와 어덜트,adult,26.0,14.0,3.0,0.6,0.48,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_2442,Royal Canin,독 더마컴포트 미디엄,,22.0,15.0,2.4,0.63,0.48,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_1221,Royal Canin,미니 덴탈 케어,,21.0,14.0,3.1,0.96,0.64,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
+royalcanin_1255,Royal Canin,포메라니안   어덜트,adult,24.0,14.0,2.6,0.6,0.48,0,일반·저미네랄형,PCA4_KMeans_k3,final_2026_12
