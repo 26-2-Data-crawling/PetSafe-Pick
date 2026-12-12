@@ -1,13 +1,3 @@
-"""PetSafe Pick - 본 크롤링 통합본 (V3 RAW 33컬럼)
-
-필요: 같은 폴더에 site_test.py (URL 수집/robots/렌더링 함수를 가져다 씁니다)
-실행: python crawl_raw.py acana --render   (아카나: 동적/Playwright)
-      python crawl_raw.py anf               (ANF: 정적/requests)
-결과: data/raw/{사이트}/{사이트}.csv  (utf-8-sig)
-      data/raw/{사이트}/html/*.html (원본 저장: 파싱을 고칠 때 다시 접속하지 않고 재사용)
-
-요청 간격은 5초 이상, robots.txt 규칙을 따른다.
-"""
 import argparse
 import re
 import sys
