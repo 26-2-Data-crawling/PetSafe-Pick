@@ -142,28 +142,32 @@ conda create -n petsafe python=3.11 -y
 conda activate petsafe
 ```
 
-### 3. 공통 라이브러리 설치
+### 3. 웹 실행 의존성 설치
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Playwright 브라우저 설치 (필요 시)
+### 4. Streamlit 실행
+
+프로젝트 루트에서 실행합니다. 첫 추천 모델 준비 시 Hugging Face에서 다국어 MiniLM 모델을 내려받을 수 있도록 인터넷 연결이 필요합니다.
+
+```bash
+streamlit run app/app.py
+```
+
+현재 먹는 사료를 선택하고, 필요하면 피하고 싶은 원료를 선택합니다. R3는 현재 사료와 원재료·영양성분이 비슷하고 제품에 표시된 생애주기가 일치하는 후보에 높은 점수를 부여해 최대 3개를 보여줍니다.
+
+### 5. Playwright 브라우저 설치 (크롤링 시)
 
 ```bash
 python -m playwright install chromium
 ```
 
-### 5. OCR 라이브러리 설치 (필요 시)
+### 6. OCR 라이브러리 설치 (필요 시)
 
 ```bash
 pip install -r requirements-ocr.txt
-```
-
-### 6. Streamlit 실행 (구현 완료 후)
-
-```bash
-streamlit run app/app.py
 ```
 
 ## 🤝 협업 규칙

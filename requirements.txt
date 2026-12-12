@@ -1,0 +1,5 @@
+numpy
+pandas
+scikit-learn
+sentence-transformers
+streamlit>=1.51,<2
