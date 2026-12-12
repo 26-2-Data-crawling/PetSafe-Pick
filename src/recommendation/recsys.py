@@ -142,7 +142,7 @@ def allowed(df, avoid):
 ADDITIVE_PAT = re.compile(
     r"비타민|vitamin|미네랄|mineral|광물|메티오닌|methionine|라이신|lysine|카르니틴|carnitine|타우린|taurine|"
     r"글루코사민|glucosamine|콘드로이틴|chondroitin|추출물|extract|토코페롤|tocopherol|항산화|antioxidant|"
-    r"소금|\bsalt\b|염화|chloride|인산|phosphate|황산|sulfate|sulphate|산화|oxide|탄산|carbonate|킬레이트|chelate|"
+    r"소금|천일염|해염|\bsalt\b|염화|chloride|인산|phosphate|황산|sulfate|sulphate|산화|oxide|탄산|carbonate|킬레이트|chelate|"
     r"프로테이네이트|proteinate|요오드|iodide|iodate|셀레|selen|비오틴|biotin|엽산|folic|콜린|choline|"
     r"유산균|lactobacillus|bifidobacterium|enterococcus|발효물|효소|enzyme|향미|flavor|flavour|보존|preserv|"
     r"색소|ascorbic|아스코르브|구연산|citric|아연|zinc|구리|copper|망간|manganese|철분|\biron\b|"
@@ -237,7 +237,7 @@ def get_recommendations(model, product_id, avoid=(), top_n=5, max_per_brand=FINA
     """현재 사료(product_id)를 대체할 후보를 돌려준다.
     avoid: 회피할 알레르기 그룹 목록 (예: ["chicken", "egg"]). 가능한 값은 ALLERGENS 참고.
     반환 열: product_id, brand, product_name, life_stage, score, 공통원료, 원재료파싱, 영양근거,
-             신뢰도, 알레르기안내
+             신뢰도, 알레르기안내, url
     후보가 top_n보다 적으면 있는 만큼만 돌려준다."""
     df = model["df"]
     avoid = tuple(avoid)
@@ -249,5 +249,6 @@ def get_recommendations(model, product_id, avoid=(), top_n=5, max_per_brand=FINA
     rec = recommend(df, model["S"], product_id, avoid, top_n, model["cnt"], max_per_brand)
     rec["신뢰도"] = [_reliability(p, n) for p, n in zip(rec["원재료파싱"], rec["영양근거"])]
     rec["알레르기안내"] = ALLERGEN_NOTE
+    rec["url"] = rec["product_id"].map(df.set_index("product_id")["url"])
     return rec
 
