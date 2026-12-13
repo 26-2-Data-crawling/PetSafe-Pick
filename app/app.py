@@ -1,3 +1,4 @@
+from html import escape
 import logging
 from pathlib import Path
 import sys
@@ -23,6 +24,7 @@ ALLERGEN_LABELS = {
 STAGE_LABELS = {
     "puppy": "퍼피용", "adult": "성견용", "senior": "시니어용", "all": "전연령용",
 }
+RANK_COLORS = ("#FFE5DF", "#E8EFFF", "#E0F4EA")
 
 
 @st.cache_resource(show_spinner=False)
@@ -39,15 +41,33 @@ def render_results(results):
     if len(results) < TOP_N:
         st.info(f"선택한 조건에서 추천 후보 {len(results)}개를 찾았어요.")
 
-    for item in results.to_dict("records"):
+    for rank, item in enumerate(results.to_dict("records"), start=1):
         with st.container(border=True):
+            st.html(
+                '<span style="display:inline-block;border-radius:999px;padding:0.25rem 0.75rem;'
+                f'font-weight:700;color:#252525;background:{RANK_COLORS[rank - 1]}">{rank}위</span>'
+            )
             st.subheader(item["product_name"], anchor=False)
             life_stage = STAGE_LABELS.get(item["life_stage"], "생애주기 미확인")
-            st.caption(f"{item['brand']} · {life_stage}")
-            common = item["공통원료"] or "표시할 공통 원료 없음"
-            st.text(f"공통 원료  {common}")
-            st.text(f"영양 비교  {item['영양근거']}개 항목")
-            st.caption(f"데이터 검토 상태 · {item['신뢰도']}")
+            st.html(
+                '<span style="display:inline-block;border-radius:0.4rem;padding:0.15rem 0.55rem;'
+                'background:#E4F3F1;color:#145B52;font-weight:700">'
+                f'{escape(item["brand"])}</span> · {life_stage}'
+            )
+            common = item["공통원료"]
+            nutrition_count = item["영양근거"]
+            st.text(f"공통원료: {common or '확인된 공통원료 없음'}")
+
+            ingredient_reason = (
+                "지금 사료와 공통으로 쓰인 원료가 있고" if common else "지금 사료와 원재료 구성을 비교하고"
+            )
+            if nutrition_count >= 2:
+                st.write(f"{ingredient_reason}, 영양성분 {nutrition_count}개를 함께 비교해 추천했어요.")
+            else:
+                st.write("영양성분 정보가 적어 지금 사료와의 원재료 유사도와 생애주기 표기를 바탕으로 골랐어요.")
+
+            if item["원재료파싱"] != "parsed":
+                st.caption("원료 표기는 제조사 제품 페이지나 포장 라벨에서 한 번 더 확인해 주세요.")
 
             url = item["url"]
             if isinstance(url, str):
