@@ -60,6 +60,11 @@ def render_results(results):
                     st.link_button("제품 상세 보기", url)
 
 
+def reset_product_selection():
+    st.session_state.pop("current_product", None)
+    st.session_state.pop("recommendations", None)
+
+
 def main():
     st.set_page_config(page_title="PetSafe Pick", page_icon="🐾", layout="centered")
     st.title("PetSafe Pick")
@@ -74,6 +79,16 @@ def main():
         return
 
     catalog = model["df"].sort_values(["brand", "product_name", "product_id"])
+    all_brands = "전체 브랜드"
+    brand = st.selectbox(
+        "현재 사료 브랜드",
+        [all_brands, *catalog["brand"].dropna().unique()],
+        key="current_brand",
+        on_change=reset_product_selection,
+    )
+    if brand != all_brands:
+        catalog = catalog[catalog["brand"] == brand]
+
     labels = (catalog["brand"] + " · " + catalog["product_name"]).copy()
     duplicate_labels = labels.duplicated(keep=False)
     labels.loc[duplicate_labels] += " (" + catalog.loc[duplicate_labels, "product_id"] + ")"
@@ -83,6 +98,7 @@ def main():
         product_id = st.selectbox(
             "현재 먹는 사료 (필수)", list(product_labels),
             index=None, placeholder="브랜드나 제품명으로 검색", format_func=product_labels.__getitem__,
+            key="current_product",
         )
         avoid = st.multiselect(
             "피하고 싶은 원료 (선택)", ALLERGENS,
