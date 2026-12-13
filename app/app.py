@@ -1,6 +1,7 @@
 from html import escape
 import logging
 from pathlib import Path
+import re
 import sys
 from urllib.parse import urlsplit
 
@@ -25,6 +26,11 @@ STAGE_LABELS = {
     "puppy": "퍼피용", "adult": "성견용", "senior": "시니어용", "all": "전연령용",
 }
 RANK_COLORS = ("#FFE5DF", "#E8EFFF", "#E0F4EA")
+PRODUCTION_DATE_PREFIX = re.compile(r"^\s*\[\s*\d{1,2}\s*/\s*\d{1,2}\s*생산\s*\]\s*")
+
+
+def display_product_name(name: str) -> str:
+    return PRODUCTION_DATE_PREFIX.sub("", name)
 
 
 @st.cache_resource(show_spinner=False)
@@ -47,7 +53,7 @@ def render_results(results):
                 '<span style="display:inline-block;border-radius:999px;padding:0.25rem 0.75rem;'
                 f'font-weight:700;color:#252525;background:{RANK_COLORS[rank - 1]}">{rank}위</span>'
             )
-            st.subheader(item["product_name"], anchor=False)
+            st.subheader(display_product_name(item["product_name"]), anchor=False)
             life_stage = STAGE_LABELS.get(item["life_stage"], "생애주기 미확인")
             st.html(
                 '<span style="display:inline-block;border-radius:0.4rem;padding:0.15rem 0.55rem;'
@@ -109,7 +115,7 @@ def main():
     if brand != all_brands:
         catalog = catalog[catalog["brand"] == brand]
 
-    labels = (catalog["brand"] + " · " + catalog["product_name"]).copy()
+    labels = catalog["brand"] + " · " + catalog["product_name"].map(display_product_name)
     duplicate_labels = labels.duplicated(keep=False)
     labels.loc[duplicate_labels] += " (" + catalog.loc[duplicate_labels, "product_id"] + ")"
     product_labels = dict(zip(catalog["product_id"], labels))
