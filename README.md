@@ -32,6 +32,8 @@ python -m streamlit run app/app.py
 
 수집 범위는 ANF, 아카나, 하림펫푸드, 힐스 사이언스 다이어트, 오리젠, 로얄캐닌, 나우 프레쉬, 네츄럴코어의 일반 반려견 건식 주식 사료입니다. 습식, 간식, 영양제, 처방식, 고양이 사료 및 용량만 다른 중복 제품은 수집 범위에서 제외했습니다.
 
+로얄캐닌은 한국 사이트맵에서 상품 상세 페이지를 찾아 원재료와 영양성분을 추출했습니다. 나우 프레쉬는 상세 HTML에서 원재료와 보증성분을 읽었습니다. 네츄럴코어는 이미지로 제공된 제품 라벨을 OCR로 읽고 원본과 대조했습니다. [브랜드별 수집 노트북](notebooks/crawling)
+
 **영양성분 군집 분석**은 조단백, 조지방, 조섬유, 칼슘, 인을 표준화한 뒤 PCA 4차원과 K-means(`k=3`)를 적용했습니다. 군집은 일반·저미네랄형 115개, 고단백·고지방·고미네랄형 28개, 고섬유·저지방형 21개입니다. 이 결과는 사료의 영양 특성을 해석하고 추천 결과를 비교할 때 참고했습니다. [최종 분석 노트북](notebooks/analysis/dogfood_clustering_final.ipynb) · [군집 요약](outputs/analysis/cluster_summary.csv)
 
 ## 추천 방식
@@ -71,7 +73,7 @@ PetSafe-Pick/
 ├── outputs/
 │   ├── analysis/          # 군집 분석 결과표와 시각화
 │   └── recommendation/    # 추천 방식 비교 결과표
-├── docs/                  # 데이터 스키마와 수집 재현 안내
+├── docs/                  # RAW·전처리 데이터 스키마
 └── tests/                 # 수집 및 데이터 처리 검증 테스트
 ```
 
@@ -85,7 +87,6 @@ PetSafe-Pick/
 | [`outputs/analysis/dogfood_clusters.csv`](outputs/analysis/dogfood_clusters.csv) | 제품별 최종 군집 |
 | [`outputs/recommendation/comparison.csv`](outputs/recommendation/comparison.csv) | 추천 방식 비교 결과 |
 | [RAW 스키마](docs/raw_schema.txt) · [전처리 스키마](docs/processed_schema.md) | 데이터 구조, 원재료 표준화, 결측 및 검증 기준 |
-| [A 파트 크롤링 재현 안내](docs/crawling_reproduction.md) | 저장 HTML, OCR, 상품 목록 및 사이트맵 처리 절차 |
 
 주요 기술은 Python, Pandas, scikit-learn, Sentence Transformers, Streamlit입니다. 수집 단계에서는 Requests, BeautifulSoup, Playwright와 PaddleOCR을 사용했습니다.
 
