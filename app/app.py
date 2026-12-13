@@ -86,9 +86,13 @@ def render_results(results):
                     st.link_button("제품 상세 보기", url)
 
 
+def clear_recommendations():
+    st.session_state.pop("recommendations", None)
+
+
 def reset_product_selection():
     st.session_state.pop("current_product", None)
-    st.session_state.pop("recommendations", None)
+    clear_recommendations()
 
 
 def main():
@@ -106,13 +110,9 @@ def main():
 
     catalog = model["df"].sort_values(["brand", "product_name", "product_id"])
     all_brands = "전체 브랜드"
-    brand = st.selectbox(
-        "현재 사료 브랜드",
-        [all_brands, *catalog["brand"].dropna().unique()],
-        key="current_brand",
-        on_change=reset_product_selection,
-    )
-    if brand != all_brands:
+    brands = [all_brands, *catalog["brand"].dropna().unique()]
+    brand = st.session_state.get("brand_filter")
+    if brand in brands[1:]:
         catalog = catalog[catalog["brand"] == brand]
 
     labels = catalog["brand"] + " · " + catalog["product_name"].map(display_product_name)
@@ -120,21 +120,26 @@ def main():
     labels.loc[duplicate_labels] += " (" + catalog.loc[duplicate_labels, "product_id"] + ")"
     product_labels = dict(zip(catalog["product_id"], labels))
 
-    with st.form("recommendation_query", border=True):
+    with st.container(border=True):
         product_id = st.selectbox(
             "현재 먹는 사료 (필수)", list(product_labels),
             index=None, placeholder="브랜드나 제품명으로 검색", format_func=product_labels.__getitem__,
-            key="current_product",
+            key="current_product", on_change=clear_recommendations,
+        )
+        st.pills(
+            "현재 사료 브랜드", brands, default=all_brands, label_visibility="collapsed",
+            key="brand_filter", on_change=reset_product_selection,
         )
         avoid = st.multiselect(
             "피하고 싶은 원료 (선택)", ALLERGENS,
             placeholder="피하고 싶은 원료를 선택하세요", format_func=ALLERGEN_LABELS.__getitem__,
+            key="avoid_allergens", on_change=clear_recommendations,
         )
         st.caption("회피 원료는 제품에 명시된 정보를 기준으로 확인하며, 미함유를 보증하지 않습니다.")
-        submitted = st.form_submit_button("사료 추천 받기", type="primary", width="stretch")
+        submitted = st.button("사료 추천 받기", type="primary", width="stretch")
 
     if submitted:
-        st.session_state.pop("recommendations", None)
+        clear_recommendations()
         if product_id is None:
             st.warning("현재 먹는 사료를 선택해 주세요.")
         else:
